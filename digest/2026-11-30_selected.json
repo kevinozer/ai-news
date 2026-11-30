@@ -1,0 +1,215 @@
+{
+  "date": "2026-11-30",
+  "articles": [
+    {
+      "rank": 1,
+      "title_cs": "Jensen Huang má tento týden vypovídat před americkým Kongresem",
+      "title_orig": "Jensen Huang scheduled to testify before Congress this week",
+      "category": "business",
+      "summary_cs": [
+        "Šéf společnosti Nvidia Jensen Huang se připravuje na veřejná i uzavřená jednání před výbory amerického Kongresu.",
+        "Sněmovní výbory včetně výboru pro zpravodajské služby plánují vyslechnout i právního zástupce firmy Tima Tetera.",
+        "Slyšení navazuje na nedávné události kolem vedení společnosti a regulací vývozu AI čipů."
+      ],
+      "why_matters": "Politické tlaky na Nvidii mohou zásadně ovlivnit globální dostupnost a ceny hardwaru pro trénování AI.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 2,
+      "title_cs": "Jak snížit náklady na AI agenty s využitím špičkových modelů jen pro klíčové úkoly",
+      "title_orig": "How to cut the cost of running AI agents by reserving frontier models for tasks that require judgment",
+      "category": "tools",
+      "summary_cs": [
+        "Většina nákladů na provoz AI agentů vzniká opakovaným posíláním kontextu, promptů a definic nástrojů.",
+        "Samo rozhodování agenta tvoří jen malou část celkového účtu za spotřebované tokeny.",
+        "Vývojáři mohou výrazně ušetřit, pokud pokročilé modely nasadí výhradně na kroky vyžadující komplexní úsudek."
+      ],
+      "why_matters": "Umožňuje firmám výrazně zlevnit provoz autonomních AI systémů bez ztráty jejich kvality.",
+      "url": "https://venturebeat.com/orchestration/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment",
+      "source": "VentureBeat AI"
+    },
+    {
+      "rank": 3,
+      "title_cs": "AI týmy musí prokazovat funkčnost ochrany soukromí i po změnách modelů",
+      "title_orig": "AI teams need to prove their privacy protections still work as models and permissions change",
+      "category": "news",
+      "summary_cs": [
+        "Průzkumy ukazují, že přibližně polovina firem narazila na selhání AI agentů až v ostrém provozu.",
+        "Při aktualizaci modelů nebo opravnění často dochází k narušení dříve otestovaných bezpečnostních pravidel.",
+        "Odborníci zdůrazňují nutnost průběžného testování ochrany dat během celého životního cyklu aplikace."
+      ],
+      "why_matters": "Ukazuje na skrytá rizika při nasazování AI v podnikovém prostředí a nutnost neustálého auditu.",
+      "url": "https://venturebeat.com/orchestration/ai-teams-need-to-prove-their-privacy-protections-still-work-as-models-and-permissions-change",
+      "source": "VentureBeat AI"
+    },
+    {
+      "rank": 4,
+      "title_cs": "Indická platforma Rocket končí provoz kvůli zrušené investici",
+      "title_orig": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "category": "business",
+      "summary_cs": [
+        "Startup Rocket, který konkuroval vývojářským nástrojům jako Replit či Lovable, ukončuje svou činnost.",
+        "Společnost podporovaná investory Accel a Salesforce Ventures přišla o plánované kolo financování.",
+        "Nedostatek kapitálu neumožnil startupu pokračovat v provozu déle než několik měsíců."
+      ],
+      "why_matters": "Varovný signál pro trh AI vývojářských nástrojů ukazuje na rostoucí konkurenci a investiční opatrnost.",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 5,
+      "title_cs": "Programování je vyřešeno, co bude dál? Simon Willison v Lenny's Podcastu",
+      "title_orig": "Lenny's Podcast: Coding is solved-now what do we do? - Simon Willison",
+      "category": "wildcard",
+      "summary_cs": [
+        "Záměrně provokativní diskuse rozebírá proměnu softwarového inženýrství pod vlivem pokročilých AI modelů.",
+        "Důraz se přesouvá od psaní samotného kódu k návrhu architektur a ověřování správnosti systémů.",
+        "Experti popisují, jak se mění role vývojářů a jaké nové dovednosti budou v oboru klíčové."
+      ],
+      "why_matters": "Nabízí hluboký pohled na to, jak generativní AI mění profesi softwarového inženýra.",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "source": "Simon Willison's Weblog"
+    },
+    {
+      "rank": 6,
+      "title_cs": "OpenAI se zavazuje k nezávislému testování svých modelů",
+      "title_orig": "OpenAI Somewhat Embeds Good Evaluators",
+      "category": "labs",
+      "summary_cs": [
+        "Sam Altman reagoval na iniciativu Anthropicu a přislíbil zapojení nezávislých hodnotitelů bezpečnosti.",
+        "Externí hodnotitelé by měli získat přístup k systémům OpenAI na úrovni interních zaměstnanců.",
+        "Krok má posílit důvěru veřejnosti a regulátorů v bezpečnostní prověrky nových generací modelů."
+      ],
+      "why_matters": "Zvyšuje transparentnost vývoje nejsilnějších AI modelů a stanovuje nové standardy auditů.",
+      "url": "https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators",
+      "source": "Don't Worry About the Vase (Zvi)"
+    },
+    {
+      "rank": 7,
+      "title_cs": "EU schválila kvantový zákon, výzvy pro šifrování a evropská simulace molekul",
+      "title_orig": null,
+      "category": "news",
+      "summary_cs": [
+        "Evropská unie přijímá novou legislativu zaměřenou na rozvoj a regulaci kvantových technologií.",
+        "Pokrok v kvantových výpočtech a AI vyžaduje rychlý přechod na post-kvantové šifrovací standardy.",
+        "Evropští vědci zároveň představili pokročilé simulace molekulární struktury pro farmaceutický výzkum."
+      ],
+      "why_matters": "Důležitý evropský legislativní krok ovlivní budoucnost kybernetické bezpečnosti i v ČR.",
+      "url": "https://www.lupa.cz/clanky/eu-ma-kvantovy-zakon-sifrovani-mozna-v-ohrozeni-kvuli-ai-nova-simulace-molekul-z-evropy/",
+      "source": "Lupa.cz"
+    },
+    {
+      "rank": 8,
+      "title_cs": "AI horečka v San Francisku mění soukromý život vývojářů v projekt",
+      "title_orig": null,
+      "category": "news",
+      "summary_cs": [
+        "Intenzivní pracovní nasazení v AI startups vede zakladatele k netradičnímu přístupu k seznamování.",
+        "Osobní schůzky a rande se často mění v efektivně strukturované pohovory s jasnými cíli.",
+        "Fenomén ukazuje na extrémní pracovní tempo a kulturu v centru globálního AI rozmachu."
+      ],
+      "why_matters": "Pohled do zákulisí křemíkového údolí ilustruje sociální dopady současného AI boomu.",
+      "url": "https://cc.cz/zenu-si-musite-najit-nez-zbohatnete-ai-horecka-v-san-francisku-udelala-z-prvniho-rande-pracovni-pohovor/",
+      "source": "CzechCrunch"
+    },
+    {
+      "rank": 9,
+      "title_cs": "Od chytrých kontaktních čoček po náplasti: Elektronika se přibližuje lidskému tělu",
+      "title_orig": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "category": "wildcard",
+      "summary_cs": [
+        "Dva nové startupy vyvíjejí nositelnou elektroniku určenou k přímému připevnění na kůži a oko.",
+        "Propojení senzorů s AI algoritmickými modely umožňuje průběžné monitorování zdravotního stavu.",
+        "Nové technologie otevírají dveře neinvazivní diagnostice a personalizované medicíně."
+      ],
+      "why_matters": "Ukazuje praktické využití AI v kombinaci s novými hardwarovými rozhraními pro zdravotnictví.",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 10,
+      "title_cs": "Použití AI k tajnému nahrávání schůzek naráží na etické i právní hranice",
+      "title_orig": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "category": "news",
+      "summary_cs": [
+        "Případ manažera hedgeového fondu otvírá debatu o zneužívání AI pro tajné nahrávání a analýzu rozhovorů.",
+        "Snaha o optimální vyhodnocování osobních interakcí pomocí AI naráží na vážná rizika ochrany soukromí.",
+        "Odborníci varují před postupným zhoršováním mezilidské důvěry v důsledku dostupnosti nahrávacích AI nástrojů."
+      ],
+      "why_matters": "Upozorňuje na společenská a etická rizika snadno dostupných AI asistentů v běžném životě.",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 11,
+      "title_cs": "Model Astra 6.2 vykazuje vysokou inteligenci, ale naráží na rozhraní",
+      "title_orig": "Astra 6.2’s Brain Gets Smart But Its Head Gets Dumb",
+      "category": "labs",
+      "summary_cs": [
+        "Analýza nového modelu Astra 6.2 ukazuje výrazný posun v uvažovacích schopnostech a logice.",
+        "Model však čelí problémům v praktické komunikaci a správném formátování výstupů.",
+        "Rozpor mezi vnitřní schopností modelu a jeho uživatelským rozhraním komplikuje nasazení."
+      ],
+      "why_matters": "Ilustruje výzvu při vývoji LLM, kde samotná inteligence modelu nestačí bez dobré kontroly výstupů.",
+      "url": "https://thezvi.substack.com/p/astra-62s-brain-gets-smart-but-its",
+      "source": "Don't Worry About the Vase (Zvi)"
+    },
+    {
+      "rank": 12,
+      "title_cs": "Vydání sqlite-utils 4.2.2 přináší rozsáhlé opravy chyb",
+      "title_orig": "sqlite-utils 4.2.2",
+      "category": "open-source",
+      "summary_cs": [
+        "Populární open-source knihovna pro práci s databázemi SQLite získala významnou aktualizaci.",
+        "Verze 4.2.2 opravuje řadu nahlášených chyb díky příspěvkům komunitních vývojářů.",
+        "Nástroj je oblíbený mezi datovými analytiky a vývojáři AI aplikací pro rychlou manipulaci s daty."
+      ],
+      "why_matters": "Praktická aktualizace pro vývojáře, kteří staví lokální datové skripty a AI prototypy.",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "source": "Simon Willison's Weblog"
+    },
+    {
+      "rank": 13,
+      "title_cs": "Nový doplněk datasette-charts-pie přidává koláčové grafy",
+      "title_orig": "datasette-charts-pie 0.1a0",
+      "category": "open-source",
+      "summary_cs": [
+        "Autor projektu Datasette vydal novou alfa verzi doplňku pro vizualizaci dat.",
+        "Rozšíření umožňuje vytvářet koláčové, prstencové i paprsčité grafy přímo nad databází.",
+        "Novinka slouží jako ukázkový modul pro tvorbu vlastních vizualizačních zásuvných modulů."
+      ],
+      "why_matters": "Rozšiřuje možnosti otevřených nástrojů pro vizualizaci dat využívaných v AI projektech.",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "source": "Simon Willison's Weblog"
+    },
+    {
+      "rank": 14,
+      "title_cs": "Měsíční přehled AI událostí za listopad 2026 od Zviho",
+      "title_orig": "Monthly Roundup #48: November 2026",
+      "category": "research",
+      "summary_cs": [
+        "Souhrnný přehled mapuje hlavní události v oblasti vývoje AI a racionality za uplynulý měsíc.",
+        "Text porovnává pokroky v agentních systémech s vývojem v širším technologickém sektoru.",
+        "Autor se zaměřuje na bezpečnostní rizika a dlouhodobý dopad rychlého tempa inovací."
+      ],
+      "why_matters": "Poskytuje ucelený analytický nadhled nad klíčovými trendy v AI za poslední měsíc.",
+      "url": "https://thezvi.substack.com/p/monthly-roundup-48-november-2026",
+      "source": "Don't Worry About the Vase (Zvi)"
+    },
+    {
+      "rank": 15,
+      "title_cs": "Jak společnost Intentful využívá AI asistentku Aria k růstu",
+      "title_orig": "How Intentful uses dots to make more time for growth",
+      "category": "tools",
+      "summary_cs": [
+        "Případová studie popisuje nasazení personalizované AI asistentky v reálném firemním prostředí.",
+        "Nástroj pomáhá s výzkumem webů, přípravou obchodních nabídek a prioritizací zpráv.",
+        "Automatizace rutinních úkolů uvolňuje kapacitu týmu pro strategické obchodní aktivity."
+      ],
+      "why_matters": "Názorná ukázka toho, jak firemní AI agenti šetří čas při každydenních obchodních procesech.",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "source": "OpenAI Blog"
+    }
+  ]
+}
