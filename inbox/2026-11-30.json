@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-11-30T05:02:08.084563+00:00",
+  "generated_at": "2026-11-30T15:25:48.837743+00:00",
   "date": "2026-11-30",
-  "article_count_unique": 80,
-  "article_count_raw": 80,
+  "article_count_unique": 84,
+  "article_count_raw": 84,
   "source_stats": [
     {
       "source_id": "techcrunch_ai",
       "status": "ok",
-      "count": 6,
-      "raw_count": 6
+      "count": 9,
+      "raw_count": 9
     },
     {
       "source_id": "verge_ai",
       "status": "ok",
-      "count": 2,
-      "raw_count": 2
+      "count": 5,
+      "raw_count": 5
     },
     {
       "source_id": "arstechnica",
       "status": "ok",
-      "count": 2,
-      "raw_count": 2
+      "count": 3,
+      "raw_count": 3
     },
     {
       "source_id": "mit_tech_review",
       "status": "ok",
-      "count": 0,
-      "raw_count": 0
+      "count": 3,
+      "raw_count": 3
     },
     {
       "source_id": "wired_ai",
       "status": "ok",
-      "count": 0,
-      "raw_count": 0
+      "count": 2,
+      "raw_count": 2
     },
     {
       "source_id": "venturebeat_ai",
@@ -43,8 +43,8 @@
     {
       "source_id": "openai_blog",
       "status": "ok",
-      "count": 8,
-      "raw_count": 8
+      "count": 6,
+      "raw_count": 6
     },
     {
       "source_id": "anthropic_news",
@@ -67,20 +67,20 @@
     {
       "source_id": "huggingface_blog",
       "status": "ok",
-      "count": 7,
-      "raw_count": 7
+      "count": 9,
+      "raw_count": 9
     },
     {
       "source_id": "import_ai",
-      "status": "ok",
-      "count": 1,
-      "raw_count": 1
+      "status": "error",
+      "error": "RuntimeError: Feed parse error: <unknown>:2:1326: not well-formed (invalid token)",
+      "count": 0
     },
     {
       "source_id": "tldr_ai",
       "status": "ok",
-      "count": 0,
-      "raw_count": 0
+      "count": 1,
+      "raw_count": 1
     },
     {
       "source_id": "bens_bites",
@@ -103,20 +103,20 @@
     {
       "source_id": "simonw",
       "status": "ok",
-      "count": 4,
-      "raw_count": 4
+      "count": 3,
+      "raw_count": 3
     },
     {
       "source_id": "latent_space",
       "status": "ok",
-      "count": 7,
-      "raw_count": 7
+      "count": 8,
+      "raw_count": 8
     },
     {
       "source_id": "marcus_on_ai",
-      "status": "ok",
-      "count": 4,
-      "raw_count": 4
+      "status": "error",
+      "error": "RuntimeError: Feed parse error: <unknown>:2:1326: not well-formed (invalid token)",
+      "count": 0
     },
     {
       "source_id": "dwarkesh",
@@ -126,15 +126,15 @@
     },
     {
       "source_id": "zvi_vase",
-      "status": "ok",
-      "count": 6,
-      "raw_count": 6
+      "status": "error",
+      "error": "RuntimeError: Feed parse error: <unknown>:2:1326: not well-formed (invalid token)",
+      "count": 0
     },
     {
       "source_id": "interconnects",
       "status": "ok",
-      "count": 0,
-      "raw_count": 0
+      "count": 1,
+      "raw_count": 1
     },
     {
       "source_id": "arxiv_cs_ai",
@@ -164,16 +164,268 @@
       "source_id": "lupa_cz",
       "status": "ok",
       "count": 1,
-      "raw_count": 3
+      "raw_count": 6
     },
     {
       "source_id": "czechcrunch",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "raw_count": 10
     }
   ],
   "articles": [
+    {
+      "id": "2e482a792184cd8e",
+      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "published_at": "2026-11-30T15:10:04+00:00",
+      "author": "Emma Roth",
+      "summary_raw": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. [&#8230;]",
+      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STK202_DARIO_AMODEI_CVIRGINIA_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source_id": "verge_ai",
+      "source_name": "The Verge AI",
+      "category": "news"
+    },
+    {
+      "id": "0f60e6e52a39edf1",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "published_at": "2026-11-30T15:10:01+00:00",
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "category": "labs"
+    },
+    {
+      "id": "ab94fe251585ac11",
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "published_at": "2026-11-30T15:05:53+00:00",
+      "author": "Sarah Perez",
+      "summary_raw": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "003aa08646f7321b",
+      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "published_at": "2026-11-30T15:03:11+00:00",
+      "author": "Richard Lawler",
+      "summary_raw": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The [&#8230;]",
+      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25835739/STKP210_JENSEN_HUANG_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source_id": "verge_ai",
+      "source_name": "The Verge AI",
+      "category": "news"
+    },
+    {
+      "id": "49583f3da4d4eda0",
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "url": "https://latent.space/p/canva/",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "author": "Richard MacManus",
+      "summary_raw": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+      "hero_image": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/1d37cc93-b320-4777-830d-3180560ed9a4/canva-feature3.png?t=1795800442",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "category": "commentary"
+    },
+    {
+      "id": "9285c42bc6b6c125",
+      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "published_at": "2026-11-30T14:40:03+00:00",
+      "author": "Tim Bradshaw, Financial Times",
+      "summary_raw": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2280120373-1024x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "08ab627a1c2eeb2a",
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "published_at": "2026-11-30T14:23:06+00:00",
+      "author": "Marina Temkin",
+      "summary_raw": "Caelus Space uses AI and satellite images to detect tiny structural shifts",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "40b685a53746bdf6",
+      "title": "My recent talks on the state of post-training & open models",
+      "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+      "published_at": "2026-11-30T14:15:28+00:00",
+      "author": "Nathan Lambert",
+      "summary_raw": "Some things I&#8217;ve spent a lot of time on in the last few months.",
+      "hero_image": "https://substackcdn.com/image/youtube/w_728,c_limit/Ud4sQz-5TOk",
+      "source_id": "interconnects",
+      "source_name": "Interconnects (Nathan Lambert)",
+      "category": "commentary"
+    },
+    {
+      "id": "8f0e5b6dd0f60978",
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "published_at": "2026-11-30T14:11:43+00:00",
+      "author": "Marina Temkin",
+      "summary_raw": "The eight-months-old startup raised a $200 million Series A led by Coatue.",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "7058358f9339188e",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "published_at": "2026-11-30T13:56:10+00:00",
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "category": "labs"
+    },
+    {
+      "id": "23b667de6436cbb8",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "published_at": "2026-11-30T13:47:50+00:00",
+      "author": "Lauren Forristal",
+      "summary_raw": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed as AI-native alternatives to traditional word [&#8230;]",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "40dee3ce20e594d0",
+      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "published_at": "2026-11-30T13:14:30+00:00",
+      "author": "Jess Weatherbed",
+      "summary_raw": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, [&#8230;]",
+      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STKB371_AMAZON_WEB_SERVICES_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source_id": "verge_ai",
+      "source_name": "The Verge AI",
+      "category": "news"
+    },
+    {
+      "id": "76a6455d85b93e2a",
+      "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+      "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+      "published_at": "2026-11-30T13:10:00+00:00",
+      "author": "Thomas Macaulay",
+      "summary_raw": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out December 3, AI reporter&#8230;",
+      "hero_image": "https://wp.technologyreview.com/wp-content/uploads/2026/06/TR_Geoengineering_r2_layers.jpg?w=840",
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "79f2786de3a52fab",
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "published_at": "2026-11-30T13:00:00+00:00",
+      "author": "Greater Zurich Area",
+      "summary_raw": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without&#8230;",
+      "hero_image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Greater-Zurich-The-frontier-lab-for-physical-AI-Faces.png",
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "fff5bd83e379ca89",
+      "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
+      "url": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
+      "published_at": "2026-11-30T12:00:18+00:00",
+      "author": "Nick Indge",
+      "summary_raw": "It's not for everyone, but GrapheneOS isn't as much of a compromise as you might think.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/PXL_20261103_153645526.PORTRAIT.ORIGINAL-1152x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "5df562602fd519a7",
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "published_at": "2026-11-30T11:16:32+00:00",
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "category": "labs"
+    },
+    {
+      "id": "93a740ae3487cb44",
+      "title": "AI learns from us. How can we learn from AI?",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "published_at": "2026-11-30T10:00:00+00:00",
+      "author": "Grace Huckins",
+      "summary_raw": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores&#8230;",
+      "hero_image": null,
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "55bfa624f8c0422d",
+      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+      "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "author": "Andy Greenberg",
+      "summary_raw": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
+      "hero_image": "https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/master/pass/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "c3dd67abcce4b473",
+      "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+      "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+      "published_at": "2026-11-30T07:00:00+00:00",
+      "author": "Sam Cunningham",
+      "summary_raw": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+      "hero_image": "https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/master/pass/business_alcoholics_anonymous_ai.jpg",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "203c80f04cd45752",
+      "title": "ChatGPT po severokorejsku. Tamní režim ukázal vlastní umělou inteligenci, sama ale rozhodne, na co odpoví",
+      "url": "https://cc.cz/chatgpt-po-severokorejsku-tamni-rezim-ukazal-vlastni-umelou-inteligenci-sama-ale-rozhodne-na-co-odpovi/",
+      "published_at": "2026-11-30T05:34:18+00:00",
+      "author": "David Zlomek",
+      "summary_raw": "Ačkoliv systém režim prezentuje jako ukázku vlastní technologické soběstačnosti, podle analytiků stojí na volně dostupných modelech. Článek ChatGPT po severokorejsku. Tamní režim ukázal vlastní umělou inteligenci, sama ale rozhodne, na co odpoví se nejdříve objevil na CzechCrunch .",
+      "hero_image": "https://cc.cz/wp-content/uploads/2026/11/severni-korea-815x509.jpg",
+      "source_id": "czechcrunch",
+      "source_name": "CzechCrunch",
+      "category": "cz"
+    },
+    {
+      "id": "34057cce7f638b1d",
+      "title": "AI vystřelila český startup k miliardám. Byl by to paradox, ale mohla by zničit internet, říká jeho šéf",
+      "url": "https://cc.cz/ai-vystrelila-cesky-startup-k-miliardam-byl-by-to-paradox-ale-mohla-by-znicit-internet-rika-jeho-sef/",
+      "published_at": "2026-11-30T05:31:03+00:00",
+      "author": "Peter Brejčák",
+      "summary_raw": "Pražské Apify díky agentům a umělé inteligenci roste ročně trojnásobně, drží zisk a míří ke 2,5 miliardy tržeb. V San Francisku buduje tým i značku. Článek AI vystřelila český startup k miliardám. Byl by to paradox, ale mohla by zničit internet, říká jeho šéf se nejdříve objevil na CzechCrunch .",
+      "hero_image": "https://cc.cz/wp-content/uploads/2026/01/apify-jan-curn-25-815x509.jpg",
+      "source_id": "czechcrunch",
+      "source_name": "CzechCrunch",
+      "category": "cz"
+    },
     {
       "id": "41cdf0af22ce2235",
       "title": "AI teams need to prove their privacy protections still work as models and permissions change",
@@ -185,6 +437,18 @@
       "source_id": "venturebeat_ai",
       "source_name": "VentureBeat AI",
       "category": "news"
+    },
+    {
+      "id": "27ae6d513b969e64",
+      "title": "Gemini account bans 🛑, Nvidia Auto-ontology 🧠, Claude sabotage rumors 🥷",
+      "url": "https://tldr.tech/ai/2026-11-30",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "author": "TLDR",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "tldr_ai",
+      "source_name": "TLDR AI",
+      "category": "newsletter"
     },
     {
       "id": "b514d886dce5517c",
@@ -283,18 +547,6 @@
       "category": "cz"
     },
     {
-      "id": "2a3fdde2e260eefa",
-      "title": "Monthly Roundup #48: November 2026",
-      "url": "https://thezvi.substack.com/p/monthly-roundup-48-november-2026",
-      "published_at": "2026-11-29T17:46:33+00:00",
-      "author": "Zvi Mowshowitz",
-      "summary_raw": "Yes, the world of non-AI things continues, for now, to exist.",
-      "hero_image": "https://substackcdn.com/image/fetch/$s_!OojN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3674b5ac-27c2-4ed5-ad05-7050d4fdc622_638x542.jpeg",
-      "source_id": "zvi_vase",
-      "source_name": "Don't Worry About the Vase (Zvi)",
-      "category": "commentary"
-    },
-    {
       "id": "688856ec791639a6",
       "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
       "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
@@ -305,18 +557,6 @@
       "source_id": "techcrunch_ai",
       "source_name": "TechCrunch AI",
       "category": "news"
-    },
-    {
-      "id": "ea212db3f1d64277",
-      "title": "Ženu si musíte najít, než zbohatnete. AI horečka v San Francisku udělala z prvního rande pracovní pohovor",
-      "url": "https://cc.cz/zenu-si-musite-najit-nez-zbohatnete-ai-horecka-v-san-francisku-udelala-z-prvniho-rande-pracovni-pohovor/",
-      "published_at": "2026-11-29T14:47:04+00:00",
-      "author": "Barbora Kaprálková",
-      "summary_raw": "Lidé z AI startupů skoro neopouštějí práci. Na lásku jim zbývá málo času, a tak ji řeší jako další projekt. Článek Ženu si musíte najít, než zbohatnete. AI horečka v San Francisku udělala z prvního rande pracovní pohovor se nejdříve objevil na CzechCrunch .",
-      "hero_image": "https://cc.cz/wp-content/uploads/2026/11/bumble-ai-date-mvp-cc-815x509.jpg",
-      "source_id": "czechcrunch",
-      "source_name": "CzechCrunch",
-      "category": "cz"
     },
     {
       "id": "1a9f0d80ffbe64fd",
@@ -362,54 +602,6 @@
       "author": "",
       "summary_raw": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster design with Gemini 4 Neon Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt: Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design It took some iteration, partly because AI Studio doesn't render SVGs, so the models there can't spot visual mistakes without assistance. Make the kakapo a bit more realistic, especially the face (image search for references) Then: [IMAGE] The text here doesn't fit the pill, fix it And: [IMAGE 2], [IMAGE 3] Also these Here's the full transcript , exported from AI Studio as Markdown because I couldn't find a way to share a session that didn't require a Google login to view. The end result is pretty solid: AI Studio ran Google searches to find those numbers - I've checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are essential for the breeding season . Whether or not you like the poster, the key thing about it is that everything is editable . You can directly edit the text in the SVG, or you can open it in Inkscape or Adobe Illustrator or Boxy SVG and edit it visually. It's not just SVG I have a well documented fondness for SVG generation, but it's not the only game in town. A model hooked up to a coding agent environment can execu…",
       "hero_image": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
-      "source_id": "simonw",
-      "source_name": "Simon Willison's Weblog",
-      "category": "commentary"
-    },
-    {
-      "id": "dd02b148525dd97e",
-      "title": "OpenAI Somewhat Embeds Good Evaluators",
-      "url": "https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators",
-      "published_at": "2026-11-28T15:42:23+00:00",
-      "author": "Zvi Mowshowitz",
-      "summary_raw": "In response to Anthropic&#8217;s pledge to have independent embedded evaluators with employee-level access, Sam Altman pledged that OpenAI would do the same.",
-      "hero_image": "https://substackcdn.com/image/fetch/$s_!pVvu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5d52de8-0037-4155-8d9f-99d7c2027d8c_1186x998.jpeg",
-      "source_id": "zvi_vase",
-      "source_name": "Don't Worry About the Vase (Zvi)",
-      "category": "commentary"
-    },
-    {
-      "id": "873455ff1a665f2d",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "published_at": "2026-11-28T14:00:00+00:00",
-      "author": "Kate Park",
-      "summary_raw": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "hero_image": null,
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "category": "news"
-    },
-    {
-      "id": "4439ec39ffaedef9",
-      "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-      "url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
-      "published_at": "2026-11-28T12:00:20+00:00",
-      "author": "Andrew Cunningham",
-      "summary_raw": "Kindles are getting costlier faster than they're getting better.",
-      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/IMG_9931-1152x648-1795408102.jpeg",
-      "source_id": "arstechnica",
-      "source_name": "Ars Technica",
-      "category": "news"
-    },
-    {
-      "id": "aab6f9eeaa278560",
-      "title": "datasette-charts-pie 0.1a0",
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
-      "published_at": "2026-11-28T06:28:23+00:00",
-      "author": "",
-      "summary_raw": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
-      "hero_image": "https://raw.githubusercontent.com/datasette/datasette-charts-pie/refs/heads/main/screenshots/pie.png",
       "source_id": "simonw",
       "source_name": "Simon Willison's Weblog",
       "category": "commentary"
@@ -463,18 +655,6 @@
       "category": "commentary"
     },
     {
-      "id": "7a65ef14753cefb1",
-      "title": "Astra 6.2’s Brain Gets Smart But Its Head Gets Dumb",
-      "url": "https://thezvi.substack.com/p/astra-62s-brain-gets-smart-but-its",
-      "published_at": "2026-11-27T13:36:29+00:00",
-      "author": "Zvi Mowshowitz",
-      "summary_raw": "Astra 6.2 has very high intelligence.",
-      "hero_image": "https://substackcdn.com/image/fetch/$s_!vSzv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa7f3570-9d38-461c-9894-ab4141f61faa_1200x510.jpeg",
-      "source_id": "zvi_vase",
-      "source_name": "Don't Worry About the Vase (Zvi)",
-      "category": "commentary"
-    },
-    {
       "id": "b370e60eddb979d7",
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "url": "https://huggingface.co/blog/video-trainium3",
@@ -499,34 +679,10 @@
       "category": "commentary"
     },
     {
-      "id": "71e4a750000a0736",
-      "title": "AI #196: The Return",
-      "url": "https://thezvi.substack.com/p/ai-196-the-return",
-      "published_at": "2026-11-26T15:01:21+00:00",
-      "author": "Zvi Mowshowitz",
-      "summary_raw": "It is traditional on Thanksgiving for my weekly update to give thanks.",
-      "hero_image": "https://substackcdn.com/image/fetch/$s_!bEly!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0a288f07-98b8-4b3d-b120-a57d4e8a4589_892x900.jpeg",
-      "source_id": "zvi_vase",
-      "source_name": "Don't Worry About the Vase (Zvi)",
-      "category": "commentary"
-    },
-    {
       "id": "bfd27a2c43cf85ac",
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
       "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
       "published_at": "2026-11-26T11:37:17+00:00",
-      "author": "",
-      "summary_raw": "",
-      "hero_image": null,
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face Blog",
-      "category": "labs"
-    },
-    {
-      "id": "01ffff0cc8be704d",
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "published_at": "2026-11-26T05:05:36+00:00",
       "author": "",
       "summary_raw": "",
       "hero_image": null,
@@ -595,18 +751,6 @@
       "category": "labs"
     },
     {
-      "id": "a012bf316cfdd2ec",
-      "title": "Claude and Levent Alpöge Prove the Riemann Hypothesis",
-      "url": "https://thezvi.substack.com/p/claude-and-levent-alpoge-prove-the",
-      "published_at": "2026-11-25T17:24:10+00:00",
-      "author": "Zvi Mowshowitz",
-      "summary_raw": "This was the most famous problem in mathematics.",
-      "hero_image": "https://substackcdn.com/image/fetch/$s_!cI2r!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F775e5fe2-6a46-4b87-b1d4-d71c9093146b_1286x1430.png",
-      "source_id": "zvi_vase",
-      "source_name": "Don't Worry About the Vase (Zvi)",
-      "category": "commentary"
-    },
-    {
       "id": "e4979f5ff07714de",
       "title": "Can you give AI agents live data without rebuilding your data stack?",
       "url": "https://venturebeat.com/data/can-you-give-ai-agents-live-data-without-rebuilding-your-data-stack",
@@ -655,18 +799,6 @@
       "category": "labs"
     },
     {
-      "id": "19067d25256104e3",
-      "title": "Jensen Huang Reinstated As Nvidia CEO at Behest of President Trump",
-      "url": "https://thezvi.substack.com/p/jensen-huang-reinstated-as-nvidia",
-      "published_at": "2026-11-24T22:42:01+00:00",
-      "author": "Zvi Mowshowitz",
-      "summary_raw": "In the evening of November 22, Donald Trump said he &#8216;hoped&#8217; the Nvidia board would rehire Jensen Huang, as the &#8216;best thing for the Company.&#8217;",
-      "hero_image": "https://substackcdn.com/image/fetch/$s_!ihWm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F83134f9b-5123-4126-a2a1-d85ee04caa08_938x693.jpeg",
-      "source_id": "zvi_vase",
-      "source_name": "Don't Worry About the Vase (Zvi)",
-      "category": "commentary"
-    },
-    {
       "id": "c9f5dbed013c824d",
       "title": "Responding to objections to recursive self-improvement",
       "url": "https://www.dwarkesh.com/p/rsiobjections",
@@ -701,30 +833,6 @@
       "source_id": "venturebeat_ai",
       "source_name": "VentureBeat AI",
       "category": "news"
-    },
-    {
-      "id": "18cb707ab8e1665e",
-      "title": "BREAKING: Employees at OpenAI and Anthropic are panicking",
-      "url": "https://garymarcus.substack.com/p/breaking-employees-at-openai-and",
-      "published_at": "2026-11-24T16:06:27+00:00",
-      "author": "Gary Marcus",
-      "summary_raw": "And it&#8217;s not about stock prices",
-      "hero_image": "https://substack-post-media.s3.amazonaws.com/public/images/4b7f24e8-679d-4133-9d6f-2b5420fb0b3f_1580x1792.jpeg",
-      "source_id": "marcus_on_ai",
-      "source_name": "Marcus on AI",
-      "category": "commentary"
-    },
-    {
-      "id": "b68d66abf33120b1",
-      "title": "Breaking: When it comes to generative AI, the bump from rehiring Jensen doesn’t appear to be holding",
-      "url": "https://garymarcus.substack.com/p/breaking-when-it-comes-to-generative",
-      "published_at": "2026-11-24T15:06:30+00:00",
-      "author": "Gary Marcus",
-      "summary_raw": "And Anthropic has dropped below its IPO price",
-      "hero_image": "https://substackcdn.com/image/fetch/$s_!aL0S!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8928e867-e0a8-4715-8444-46bffb2dce80_574x1128.jpeg",
-      "source_id": "marcus_on_ai",
-      "source_name": "Marcus on AI",
-      "category": "commentary"
     },
     {
       "id": "44b748cc360357b2",
@@ -835,18 +943,6 @@
       "category": "labs"
     },
     {
-      "id": "527338901ae5d013",
-      "title": "Could Jensengate take down the President?",
-      "url": "https://garymarcus.substack.com/p/could-jensengate-take-down-the-president",
-      "published_at": "2026-11-23T18:46:14+00:00",
-      "author": "Gary Marcus",
-      "summary_raw": "Some cynical speculations have already been confirmed, and you can bet your last dollar the incoming Congress is going to take an interest",
-      "hero_image": "https://substackcdn.com/image/fetch/$s_!twoK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2124898979632795648.jpg",
-      "source_id": "marcus_on_ai",
-      "source_name": "Marcus on AI",
-      "category": "commentary"
-    },
-    {
       "id": "a3ac858bf3ee75dc",
       "title": "Finding faster quantum algorithms with agents and formal verification",
       "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -856,54 +952,6 @@
       "hero_image": "https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w528-h297-n-nu-rw-lo",
       "source_id": "deepmind_blog",
       "source_name": "Google DeepMind Blog",
-      "category": "labs"
-    },
-    {
-      "id": "79b084f6ff791be1",
-      "title": "Breaking: Jensen is back. And the market is way up. But things will never be the same.",
-      "url": "https://garymarcus.substack.com/p/breaking-jensen-is-back-and-the-market",
-      "published_at": "2026-11-23T16:38:04+00:00",
-      "author": "Gary Marcus",
-      "summary_raw": "In lieu of writing about the stunning news, here&#8217;s a 5 minute guest appearance that I just did on CNN International.",
-      "hero_image": "https://substackcdn.com/image/fetch/$s_!a6lM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa943f98c-0ff6-473f-b2e7-ecb32640b160_1622x1023.png",
-      "source_id": "marcus_on_ai",
-      "source_name": "Marcus on AI",
-      "category": "commentary"
-    },
-    {
-      "id": "8905212f40ec99c0",
-      "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-      "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
-      "published_at": "2026-11-23T14:11:17+00:00",
-      "author": "Jack Clark",
-      "summary_raw": "Could the scientific method be emergent?",
-      "hero_image": "https://substackcdn.com/image/fetch/$s_!3yYS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258.png",
-      "source_id": "import_ai",
-      "source_name": "Import AI (Jack Clark)",
-      "category": "newsletter"
-    },
-    {
-      "id": "97530ac4eafa51a0",
-      "title": "Connected intelligence for in-house legal",
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "published_at": "2026-11-23T08:00:00+00:00",
-      "author": "",
-      "summary_raw": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-      "hero_image": null,
-      "source_id": "openai_blog",
-      "source_name": "OpenAI Blog",
-      "category": "labs"
-    },
-    {
-      "id": "b68c57a59e73b7bd",
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "published_at": "2026-11-23T08:00:00+00:00",
-      "author": "",
-      "summary_raw": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-      "hero_image": null,
-      "source_id": "openai_blog",
-      "source_name": "OpenAI Blog",
       "category": "labs"
     },
     {
