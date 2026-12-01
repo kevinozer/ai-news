@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-01T05:01:17.560472+00:00",
+  "generated_at": "2026-12-01T22:36:46.112930+00:00",
   "date": "2026-12-01",
-  "article_count_unique": 134,
-  "article_count_raw": 134,
+  "article_count_unique": 152,
+  "article_count_raw": 152,
   "source_stats": [
     {
       "source_id": "techcrunch_ai",
       "status": "ok",
-      "count": 14,
-      "raw_count": 14
+      "count": 20,
+      "raw_count": 20
     },
     {
       "source_id": "verge_ai",
       "status": "ok",
-      "count": 8,
-      "raw_count": 8
+      "count": 10,
+      "raw_count": 10
     },
     {
       "source_id": "arstechnica",
       "status": "ok",
-      "count": 15,
-      "raw_count": 15
+      "count": 20,
+      "raw_count": 20
     },
     {
       "source_id": "mit_tech_review",
       "status": "ok",
-      "count": 5,
-      "raw_count": 5
+      "count": 10,
+      "raw_count": 10
     },
     {
       "source_id": "wired_ai",
       "status": "ok",
-      "count": 3,
-      "raw_count": 3
+      "count": 9,
+      "raw_count": 9
     },
     {
       "source_id": "venturebeat_ai",
@@ -43,8 +43,8 @@
     {
       "source_id": "openai_blog",
       "status": "ok",
-      "count": 5,
-      "raw_count": 5
+      "count": 4,
+      "raw_count": 4
     },
     {
       "source_id": "anthropic_news",
@@ -55,8 +55,8 @@
     {
       "source_id": "deepmind_blog",
       "status": "ok",
-      "count": 1,
-      "raw_count": 1
+      "count": 2,
+      "raw_count": 2
     },
     {
       "source_id": "microsoft_ai",
@@ -72,15 +72,15 @@
     },
     {
       "source_id": "import_ai",
-      "status": "ok",
-      "count": 1,
-      "raw_count": 1
+      "status": "error",
+      "error": "RuntimeError: Feed parse error: <unknown>:2:1326: not well-formed (invalid token)",
+      "count": 0
     },
     {
       "source_id": "tldr_ai",
       "status": "ok",
-      "count": 1,
-      "raw_count": 1
+      "count": 2,
+      "raw_count": 2
     },
     {
       "source_id": "bens_bites",
@@ -91,8 +91,8 @@
     {
       "source_id": "last_week_ai",
       "status": "ok",
-      "count": 0,
-      "raw_count": 0
+      "count": 1,
+      "raw_count": 1
     },
     {
       "source_id": "one_useful_thing",
@@ -103,32 +103,32 @@
     {
       "source_id": "simonw",
       "status": "ok",
-      "count": 3,
-      "raw_count": 3
+      "count": 6,
+      "raw_count": 6
     },
     {
       "source_id": "latent_space",
       "status": "ok",
-      "count": 9,
-      "raw_count": 9
+      "count": 10,
+      "raw_count": 10
     },
     {
       "source_id": "marcus_on_ai",
-      "status": "ok",
-      "count": 2,
-      "raw_count": 2
+      "status": "error",
+      "error": "RuntimeError: Feed parse error: <unknown>:2:1326: not well-formed (invalid token)",
+      "count": 0
     },
     {
       "source_id": "dwarkesh",
       "status": "ok",
-      "count": 2,
-      "raw_count": 2
+      "count": 1,
+      "raw_count": 1
     },
     {
       "source_id": "zvi_vase",
-      "status": "ok",
-      "count": 7,
-      "raw_count": 7
+      "status": "error",
+      "error": "RuntimeError: Feed parse error: <unknown>:2:1326: not well-formed (invalid token)",
+      "count": 0
     },
     {
       "source_id": "interconnects",
@@ -163,17 +163,725 @@
     {
       "source_id": "lupa_cz",
       "status": "ok",
-      "count": 1,
-      "raw_count": 9
+      "count": 2,
+      "raw_count": 13
     },
     {
       "source_id": "czechcrunch",
       "status": "ok",
-      "count": 3,
+      "count": 1,
       "raw_count": 10
     }
   ],
   "articles": [
+    {
+      "id": "1a94a92139dd69ee",
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "published_at": "2026-12-01T22:15:33+00:00",
+      "author": "Emma Roth",
+      "summary_raw": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI [&#8230;]",
+      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source_id": "verge_ai",
+      "source_name": "The Verge AI",
+      "category": "news"
+    },
+    {
+      "id": "9f5999d32b1bffbd",
+      "title": "ty 1.0",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "published_at": "2026-12-01T21:53:09+00:00",
+      "author": "",
+      "summary_raw": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-types package is also installed. Via Hacker News Tags: django , python , openai , astral , ty",
+      "hero_image": null,
+      "source_id": "simonw",
+      "source_name": "Simon Willison's Weblog",
+      "category": "commentary"
+    },
+    {
+      "id": "bd73b36a179184b8",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "published_at": "2026-12-01T21:31:12+00:00",
+      "author": "Tim Fernholz",
+      "summary_raw": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "bc5d1190969995fb",
+      "title": "German company sets its sights on super heavy rocket after historic launch",
+      "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+      "published_at": "2026-12-01T21:21:33+00:00",
+      "author": "Stephen Clark",
+      "summary_raw": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Spectrum-Super-Heavy-2-C-Isar-Aerospace-1152x648-1796158205.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "c08e95504e405a04",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "published_at": "2026-12-01T21:21:29+00:00",
+      "author": "Amanda Silberling",
+      "summary_raw": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "eeebc6f981e46349",
+      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
+      "url": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
+      "published_at": "2026-12-01T21:10:04+00:00",
+      "author": "Scharon Harding",
+      "summary_raw": "Xerox is making new QR code stickers for the affected devices in the UK.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/05/GettyImages-137777046-1024x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "8155179d7d6521b9",
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "published_at": "2026-12-01T21:07:43+00:00",
+      "author": "Hayden Field",
+      "summary_raw": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the [&#8230;]",
+      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source_id": "verge_ai",
+      "source_name": "The Verge AI",
+      "category": "news"
+    },
+    {
+      "id": "2d4d2387b8fc0742",
+      "title": "Making cement in seconds just needs a really big microwave",
+      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+      "published_at": "2026-12-01T21:01:18+00:00",
+      "author": "Jacek Krywko",
+      "summary_raw": "Approach can also recycle material from ground-up concrete.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1298550205-1152x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "08db65270dedb0c5",
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "published_at": "2026-12-01T20:50:04+00:00",
+      "author": "Russell Brandom",
+      "summary_raw": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "f298b56b6dbfe6fa",
+      "title": "AT Protocol: The Spaces Public Beta is Now Live",
+      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "published_at": "2026-12-01T20:48:54+00:00",
+      "author": "",
+      "summary_raw": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public internet. A space can be as personal as a journal or as large as a community of thousands or even millions of people. Your data continues to live on your own PDS - Personal Data Server - of which the free Bluesky-hosted bsky.social is by far the most popular. Under the new model you can now host private data within that PDS that is attached to a \"space\" - effectively a group that other users can become members of, which gives them permission to read that data from your PDS. This is more of a platform to build things on than an end-user feature, but it's going to be very interesting to see what people build with it. Tags: bluesky",
+      "hero_image": null,
+      "source_id": "simonw",
+      "source_name": "Simon Willison's Weblog",
+      "category": "commentary"
+    },
+    {
+      "id": "94e1781df863ace3",
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "published_at": "2026-12-01T20:45:10+00:00",
+      "author": "Emma Roth",
+      "summary_raw": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search [&#8230;]",
+      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK093_Google_05.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source_id": "verge_ai",
+      "source_name": "The Verge AI",
+      "category": "news"
+    },
+    {
+      "id": "00b015b5495bea73",
+      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+      "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+      "published_at": "2026-12-01T20:42:45+00:00",
+      "author": "Emily Mullin",
+      "summary_raw": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
+      "hero_image": "https://media.wired.com/photos/6b0db87536ddeb589ef175ca/master/pass/Science_Elonneuralink_v3.jpg",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "c42f15cd05f25b8a",
+      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+      "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+      "published_at": "2026-12-01T20:18:12+00:00",
+      "author": "Latent.Space",
+      "summary_raw": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...",
+      "hero_image": "https://i.ytimg.com/vi/RxhG9QCs7bI/maxresdefault.jpg",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "category": "commentary"
+    },
+    {
+      "id": "95f13b043934e8ca",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "published_at": "2026-12-01T20:16:23+00:00",
+      "author": "Tim De Chant",
+      "summary_raw": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "2f3744f651da92c3",
+      "title": "Meta’s Muse Charm is officially on sale",
+      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "published_at": "2026-12-01T20:11:18+00:00",
+      "author": "Lucas Ropek",
+      "summary_raw": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "f62b5d7c6f78b156",
+      "title": "Amazon debuts open weights AI model Ergo running at up to 2,200 tokens per second on its Trainium chips",
+      "url": "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips",
+      "published_at": "2026-12-01T19:48:31+00:00",
+      "author": "carl.franzen@venturebeat.com (Carl Franzen)",
+      "summary_raw": "Rumors and reports of the demise of e-commerce and cloud giant Amazon's generative AI efforts appear to be greatly exaggerated. Read more",
+      "hero_image": "https://images.ctfassets.net/jdtwqhzvc2n1/5qtRg7WCFK6atmFQzJHHWL/f24dbb16a64c441540e834d2c52ec348/Robot_sprinting_through_orange_server_aisle__1_.png?w=1200&q=80",
+      "source_id": "venturebeat_ai",
+      "source_name": "VentureBeat AI",
+      "category": "news"
+    },
+    {
+      "id": "37a21108befc75f9",
+      "title": "Companies are paying for AI compute they don't use. Their next capacity renewal could change where AI runs",
+      "url": "https://venturebeat.com/infrastructure/companies-are-paying-for-ai-compute-they-dont-use-their-next-capacity-renewal-could-change-where-ai-runs",
+      "published_at": "2026-12-01T19:37:48+00:00",
+      "author": "strechay@venturebeat.com (Rob Strechay)",
+      "summary_raw": "The next consequential AI infrastructure decision for the enterprise may come when it renews its capacity commitment. Before buying more of the same, IT leaders have good reason to reconsider where the work should run and which processors should run it. Read more",
+      "hero_image": "https://images.ctfassets.net/jdtwqhzvc2n1/24CH2iCRxWlgnTiuFRsUhE/528818f0806343f580fb2db342ae8655/Gemini_Generated_Image_ys6nxcys6nxcys6n.jpeg?w=1200&q=80",
+      "source_id": "venturebeat_ai",
+      "source_name": "VentureBeat AI",
+      "category": "news"
+    },
+    {
+      "id": "94ca5221c9ff504e",
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "published_at": "2026-12-01T19:17:08+00:00",
+      "author": "Dan Goodin",
+      "summary_raw": "New algorithm is wildly impractical. Here's why it matters anyway.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "868c31e67ed9734c",
+      "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
+      "url": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/",
+      "published_at": "2026-12-01T19:00:41+00:00",
+      "author": "Ryan Whitwam",
+      "summary_raw": "New features are rolling out on Android starting today.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/0.-Header-1152x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "f577e8215045f7c3",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "published_at": "2026-12-01T18:59:25+00:00",
+      "author": "Rebecca Bellan",
+      "summary_raw": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "4c655e406dc738c0",
+      "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+      "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
+      "published_at": "2026-12-01T18:40:54+00:00",
+      "author": "Jon Brodkin",
+      "summary_raw": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/jensen-huang-1152x648-1796147272.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "20abe59da5d7c4bd",
+      "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
+      "url": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/",
+      "published_at": "2026-12-01T18:30:04+00:00",
+      "author": "Scharon Harding",
+      "summary_raw": "Best Buy said it would stop selling physical movie discs in 2024.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/GettyImages-1245081557-1024x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "c6cd24d6b4161eb3",
+      "title": "Behold, the trailer for Amazon MGM's live-action Voltron",
+      "url": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/",
+      "published_at": "2026-12-01T18:07:21+00:00",
+      "author": "Jennifer Ouellette",
+      "summary_raw": "\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\"",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/voltronTOP-1152x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "3ff613f6c54a8ed4",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "published_at": "2026-12-01T17:45:00+00:00",
+      "author": "Julie Bort",
+      "summary_raw": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "c3880e1004016268",
+      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+      "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+      "published_at": "2026-12-01T17:35:16+00:00",
+      "author": "Will Knight",
+      "summary_raw": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
+      "hero_image": "https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/master/pass/image%20(1).png",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "d3e0a9e7c01de216",
+      "title": "Muse Charm launches this week, and it’s going on sale today",
+      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "published_at": "2026-12-01T17:34:13+00:00",
+      "author": "Jay Peters",
+      "summary_raw": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea [&#8230;]",
+      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source_id": "verge_ai",
+      "source_name": "The Verge AI",
+      "category": "news"
+    },
+    {
+      "id": "f260fe7b5a824697",
+      "title": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner",
+      "url": "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/",
+      "published_at": "2026-12-01T17:32:56+00:00",
+      "author": "Beth Mole",
+      "summary_raw": "Sara Brenner has experience at the FDA but shares Kennedy's anti-vaccine views.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sara_Brenner-1152x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "9693633a71c21b67",
+      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "published_at": "2026-12-01T17:15:52+00:00",
+      "author": "Amanda Silberling",
+      "summary_raw": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "508f43c98bba6d8d",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "published_at": "2026-12-01T17:01:46+00:00",
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "deepmind_blog",
+      "source_name": "Google DeepMind Blog",
+      "category": "labs"
+    },
+    {
+      "id": "e5b814fea9203616",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "published_at": "2026-12-01T16:58:29+00:00",
+      "author": "",
+      "summary_raw": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "hero_image": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo",
+      "source_id": "deepmind_blog",
+      "source_name": "Google DeepMind Blog",
+      "category": "labs"
+    },
+    {
+      "id": "b1572276e40b8fc8",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "published_at": "2026-12-01T16:30:00+00:00",
+      "author": "",
+      "summary_raw": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "hero_image": null,
+      "source_id": "openai_blog",
+      "source_name": "OpenAI Blog",
+      "category": "labs"
+    },
+    {
+      "id": "b0fe95e7e0353782",
+      "title": "Quoting Josh Dunsterville",
+      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "published_at": "2026-12-01T16:10:18+00:00",
+      "author": "",
+      "summary_raw": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX &mdash; Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor",
+      "hero_image": null,
+      "source_id": "simonw",
+      "source_name": "Simon Willison's Weblog",
+      "category": "commentary"
+    },
+    {
+      "id": "2e52f12f7761ae60",
+      "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+      "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+      "published_at": "2026-12-01T16:08:37+00:00",
+      "author": "Miles Klee",
+      "summary_raw": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.",
+      "hero_image": "https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/master/pass/Losing-Our-Greats-Culture.jpg",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "b1fa0e515efdca56",
+      "title": "Google expands its tools for publishers as search traffic dries up",
+      "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "published_at": "2026-12-01T16:01:24+00:00",
+      "author": "Sarah Perez",
+      "summary_raw": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "28dec5d096e1b628",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "published_at": "2026-12-01T15:56:55+00:00",
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "category": "labs"
+    },
+    {
+      "id": "a7b225907c1105d3",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "published_at": "2026-12-01T15:50:26+00:00",
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "category": "labs"
+    },
+    {
+      "id": "035d5913e6655af3",
+      "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+      "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "published_at": "2026-12-01T15:21:28+00:00",
+      "author": "Emma Roth",
+      "summary_raw": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former Megaspeed [&#8230;]",
+      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source_id": "verge_ai",
+      "source_name": "The Verge AI",
+      "category": "news"
+    },
+    {
+      "id": "c83041a995003a2f",
+      "title": "Is accountability coming for Trump administration's war on science?",
+      "url": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
+      "published_at": "2026-12-01T15:14:44+00:00",
+      "author": "John Timmer",
+      "summary_raw": "Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2280239427-1024x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "e874e735a57ec1c0",
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "published_at": "2026-12-01T15:10:22+00:00",
+      "author": "Rebecca Bellan",
+      "summary_raw": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "05dbe4124e96a540",
+      "title": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "author": "MIT Technology Review Insights",
+      "summary_raw": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.&#8230;",
+      "hero_image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?w=840",
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "ffcfb7e5ca103197",
+      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+      "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "published_at": "2026-12-01T14:55:32+00:00",
+      "author": "Emma Roth",
+      "summary_raw": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, [&#8230;]",
+      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK083_NVIDIA_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source_id": "verge_ai",
+      "source_name": "The Verge AI",
+      "category": "news"
+    },
+    {
+      "id": "e1fbe14cc746518f",
+      "title": "Earth just spent a full week above 2° C of warming for the first time",
+      "url": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/",
+      "published_at": "2026-12-01T14:15:12+00:00",
+      "author": "Dylan Badour, Inside Climate News",
+      "summary_raw": "A warming planet crosses a troubling new temperature milestone.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2021/09/GettyImages-1235249608-1024x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "0107e08cb965c42f",
+      "title": "How do you know what to ask AI",
+      "url": "https://www.bensbites.com/p/how-do-you-know-what-to-ask-ai",
+      "published_at": "2026-12-01T14:03:50+00:00",
+      "author": "Ben Tossell",
+      "summary_raw": "Nobody taught us how to Google",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!C8uq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9926cd1d-4024-4125-850c-a1649cde9057_1240x656.png",
+      "source_id": "bens_bites",
+      "source_name": "Ben's Bites",
+      "category": "newsletter"
+    },
+    {
+      "id": "182ecda16b7d1196",
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "published_at": "2026-12-01T14:00:00+00:00",
+      "author": "Aisha Malik",
+      "summary_raw": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "1d3b9aaf18e5d97a",
+      "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+      "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+      "published_at": "2026-12-01T14:00:00+00:00",
+      "author": "Reece Rogers",
+      "summary_raw": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy.",
+      "hero_image": "https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/master/pass/Cover%20-%20YouTube%20Recap.png",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "48dea4667444bbce",
+      "title": "AI agents can now personalize your brand's website for every customer while they browse with Netomi's ADX Studio",
+      "url": "https://venturebeat.com/infrastructure/ai-agents-can-now-personalize-your-brands-website-for-every-customer-while-they-browse-with-netomis-adx-studio",
+      "published_at": "2026-12-01T14:00:00+00:00",
+      "author": "carl.franzen@venturebeat.com (Carl Franzen)",
+      "summary_raw": "Enterprises are racing to deploy AI agents: 60% of organizations adopted a first, additional or replacement agent platform over the past year, according to VentureBeat Intelligence’s October VB Pulse survey, and McKinsey found that 40% of billion-dollar enterprises are now scaling agents in at least one business function, up from 27% a year earlier. Read more",
+      "hero_image": "https://images.ctfassets.net/jdtwqhzvc2n1/6P5IRNApj23XLaywfWLz6y/90277ff52fa43c99a8e4125108ceaab7/Corrected_Left_Hand_in_Paper-Craft_Workspace__1_.png?w=1200&q=80",
+      "source_id": "venturebeat_ai",
+      "source_name": "VentureBeat AI",
+      "category": "news"
+    },
+    {
+      "id": "ce00a31ae62867b9",
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "published_at": "2026-12-01T13:10:00+00:00",
+      "author": "Thomas Macaulay",
+      "summary_raw": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum&#8230;",
+      "hero_image": "https://wp.technologyreview.com/wp-content/uploads/2024/08/woman-walking-with-bacteria-attacking-her_thumb.jpg?w=840",
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "3b950b02d6bb3edc",
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "published_at": "2026-12-01T13:00:00+00:00",
+      "author": "MIT Technology Review Insights",
+      "summary_raw": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed&#8230;",
+      "hero_image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-e-Brief-cover.png",
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "05be2ed114379828",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "published_at": "2026-12-01T12:00:00+00:00",
+      "author": "MIT Technology Review Insights",
+      "summary_raw": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As&#8230;",
+      "hero_image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Tata-report-cover.jpg?w=840",
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "f0fd0e848df9848c",
+      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+      "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "published_at": "2026-12-01T11:48:41+00:00",
+      "author": "Jess Weatherbed",
+      "summary_raw": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, and is instead shifting focus to ensure [&#8230;]",
+      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24062777/STK138_Stream_Kradtke_02.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source_id": "verge_ai",
+      "source_name": "The Verge AI",
+      "category": "news"
+    },
+    {
+      "id": "b5e74a6ba257fe69",
+      "title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
+      "url": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
+      "published_at": "2026-12-01T11:00:00+00:00",
+      "author": "Angela Watercutter",
+      "summary_raw": "In Blade Runner 2099, stars Hunter Schafer and Michelle Yeoh bring new energy to a science fiction classic.",
+      "hero_image": "https://media.wired.com/photos/6b00c5fa35cb0e2956884521/master/pass/Michelle-Hunter-BR2099-4.jpg",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "5925dc1726edb55c",
+      "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
+      "url": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+      "published_at": "2026-12-01T11:00:00+00:00",
+      "author": "Angela Watercutter",
+      "summary_raw": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a “sunshine noir” look. The secret? No AI.",
+      "hero_image": "https://media.wired.com/photos/6b00a81e4b64152328996629/master/pass/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "014b79cd4a5e4a60",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "published_at": "2026-12-01T10:25:16+00:00",
+      "author": "Amit Katwala",
+      "summary_raw": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who&#8230;",
+      "hero_image": null,
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "8c003653c2d984c5",
+      "title": "Last Week in AI #349 - Jensen’s Back, AI solves Maths, Market Swings",
+      "url": "https://lastweekin.ai/p/last-week-in-ai-349-jensens-back",
+      "published_at": "2026-12-01T09:59:52+00:00",
+      "author": "Last Week in AI",
+      "summary_raw": "Nvidia reinstates Jensen Huang as CEO after Trump intervenes in ouster, Claude-assisted Riemann hypothesis proof sparks verification scramble and crypto fears, Anthropic&#8217;s record IPO swings as Nvidia",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!3tuf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8915962b-61c0-4b1b-b5e2-cdef82758931_1720x980.png",
+      "source_id": "last_week_ai",
+      "source_name": "Last Week in AI",
+      "category": "newsletter"
+    },
+    {
+      "id": "808c64aa9125981e",
+      "title": "Naděje pro pacienty s Alzheimerem. Česko na to kupuje počítač se 128 grafickými kartami Nvidia",
+      "url": "https://www.lupa.cz/aktuality/nadeje-pro-pacienty-s-alzheimerem-cesko-na-to-kupuje-pocitac-se-128-grafickymi-kartami-nvidia/",
+      "published_at": "2026-12-01T09:00:49+00:00",
+      "author": "redakce@lupa.cz (Lupa.cz: Jan Sedlák)",
+      "summary_raw": "Česká republika bude mít dal&#353;í superpočítač, respektive cluster pro umělou inteligenci. Jmenovat se bude CLARA a provozovat ho bude národní superpočítačové centrum IT4Innovations při V&#352;B-TUO v Ostravě.",
+      "hero_image": "https://i.iinfo.cz/images/201/nvidia.png",
+      "source_id": "lupa_cz",
+      "source_name": "Lupa.cz",
+      "category": "cz"
+    },
+    {
+      "id": "d26952f2c50c9c00",
+      "title": "Chtěli pomoct tátovi, pak svůj nápad prodávali na Wall Street. Jejich aplikaci už použilo přes milion lidí",
+      "url": "https://cc.cz/chteli-pomoct-tatovi-pak-svuj-napad-prodavali-na-wall-street-jejich-aplikaci-uz-pouzilo-pres-milion-lidi/",
+      "published_at": "2026-12-01T08:59:00+00:00",
+      "author": "Marta Plecitá",
+      "summary_raw": "Kamarádi ze střední postavili eventovou platformu Attendu. Jejich AI za pár minut odbaví rutinní práci a lidem dává víc prostoru na kreativitu. Článek Chtěli pomoct tátovi, pak svůj nápad prodávali na Wall Street. Jejich aplikaci už použilo přes milion lidí se nejdříve objevil na CzechCrunch .",
+      "hero_image": "https://cc.cz/wp-content/uploads/2026/11/attendu-815x509.jpg",
+      "source_id": "czechcrunch",
+      "source_name": "CzechCrunch",
+      "category": "cz"
+    },
+    {
+      "id": "19edf86e115a595c",
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "published_at": "2026-12-01T08:30:00+00:00",
+      "author": "Jagmeet Singh",
+      "summary_raw": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "1f1583e2fd04be67",
+      "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "published_at": "2026-12-01T08:00:00+00:00",
+      "author": "Marina Temkin",
+      "summary_raw": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "5d0917512cd15bca",
+      "title": "Nechtěl bojovat s AI, tak se vzdal práce copywritera a stal se instalatérem. I s léty praxe u významných firem",
+      "url": "https://www.lupa.cz/clanky/nechtel-bojovat-s-ai-tak-se-vzdal-prace-copywritera-a-stal-se-instalaterem-i-s-lety-praxe-u-vyznamnych-firem/",
+      "published_at": "2026-12-01T05:30:00+00:00",
+      "author": "redakce@lupa.cz (Lupa.cz: Iva Brejlová)",
+      "summary_raw": "Martin Vtípil se začal během práce copywritera učit instalatérem. Byla to jeho pojistka pro případ, že jednou přijde o místo u počítače. Měl dojem, že by ho mohli nahradit mladší. Místo toho mu zřejmě pozici sebrala umělá inteligence, a tak se teď v praxi učí opravovat trubky.",
+      "hero_image": "https://i.iinfo.cz/images/591/it-remeslnik.jpg",
+      "source_id": "lupa_cz",
+      "source_name": "Lupa.cz",
+      "category": "cz"
+    },
     {
       "id": "fe29b35576ea7e16",
       "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
@@ -367,8 +1075,32 @@
       "category": "news"
     },
     {
-      "id": "722a710cbb3a8b31",
-      "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+      "id": "1e2dc86c49c8f211",
+      "title": "datasette 1.0a45",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette/",
+      "published_at": "2026-12-01T00:04:32+00:00",
+      "author": "",
+      "summary_raw": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . Here's what it looks like on a table: Tags: datasette",
+      "hero_image": "https://docs.datasette.io/en/latest/_images/many-to-many-table.webp",
+      "source_id": "simonw",
+      "source_name": "Simon Willison's Weblog",
+      "category": "commentary"
+    },
+    {
+      "id": "0c9a25cc0437db94",
+      "title": "OpenAI’s manifestos 📜, Anthropic delays pretraining ⏳, Google flips Anthropic 📈",
+      "url": "https://tldr.tech/ai/2026-12-01",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "author": "TLDR",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "tldr_ai",
+      "source_name": "TLDR AI",
+      "category": "newsletter"
+    },
+    {
+      "id": "fe73d731d917eecd",
+      "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
       "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
       "published_at": "2026-11-30T23:29:26+00:00",
       "author": "Scharon Harding",
@@ -600,7 +1332,7 @@
       "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
       "published_at": "2026-11-30T18:19:07+00:00",
       "author": "Will Douglas Heaven",
-      "summary_raw": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in&#8230;",
+      "summary_raw": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in&#8230;",
       "hero_image": null,
       "source_id": "mit_tech_review",
       "source_name": "MIT Technology Review",
@@ -628,42 +1360,6 @@
       "hero_image": "https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/master/pass/113026-Abtrophic.jpg",
       "source_id": "wired_ai",
       "source_name": "Wired AI",
-      "category": "news"
-    },
-    {
-      "id": "91759e2895ae0838",
-      "title": "Faktury bez přepisování byly jen začátek. České Digitoo míří k autonomnímu účetnictví a roste o 400 procent",
-      "url": "https://cc.cz/faktury-bez-prepisovani-byly-jen-zacatek-ceske-digitoo-miri-k-autonomnimu-ucetnictvi-a-roste-o-400-procent/",
-      "published_at": "2026-11-30T18:00:10+00:00",
-      "author": "Markéta Veselá",
-      "summary_raw": "Nový AI model startupu Digitoo.ai v testování zpracoval 954 z 1 000 faktur bez lidského posouzení. Firma tak míří k autonomnímu účetnictví. Článek Faktury bez přepisování byly jen začátek. České Digitoo míří k autonomnímu účetnictví a roste o 400 procent se nejdříve objevil na CzechCrunch .",
-      "hero_image": "https://cc.cz/wp-content/uploads/2026/11/fotky-do-clanku-16-815x509.jpg",
-      "source_id": "czechcrunch",
-      "source_name": "CzechCrunch",
-      "category": "cz"
-    },
-    {
-      "id": "18bfdc13bdd729ee",
-      "title": "Google announces expansion of SMS verification to unlock suspended accounts",
-      "url": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
-      "published_at": "2026-11-30T17:39:34+00:00",
-      "author": "Ryan Whitwam",
-      "summary_raw": "Someone's account got suspended. Google moved quickly to clear Antigravity's good name.",
-      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/google-logo-big-g-floating-1152x648.jpg",
-      "source_id": "arstechnica",
-      "source_name": "Ars Technica",
-      "category": "news"
-    },
-    {
-      "id": "cce76b715efb00f2",
-      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-      "published_at": "2026-11-30T17:22:08+00:00",
-      "author": "Kyle Orland",
-      "summary_raw": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
-      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg",
-      "source_id": "arstechnica",
-      "source_name": "Ars Technica",
       "category": "news"
     },
     {
@@ -703,30 +1399,6 @@
       "category": "news"
     },
     {
-      "id": "f04be8f0d8dc99b8",
-      "title": "F1 in Qatar: You can tell this track was made for motorbikes",
-      "url": "https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/",
-      "published_at": "2026-11-30T16:31:39+00:00",
-      "author": "Jonathan M. Gitlin",
-      "summary_raw": "George Russell’s yearlong streak of miserable luck continued in Qatar.",
-      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2307398283-1152x648.jpg",
-      "source_id": "arstechnica",
-      "source_name": "Ars Technica",
-      "category": "news"
-    },
-    {
-      "id": "44097c0b7077c994",
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "published_at": "2026-11-30T16:17:39+00:00",
-      "author": "",
-      "summary_raw": "",
-      "hero_image": null,
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face Blog",
-      "category": "labs"
-    },
-    {
       "id": "9fba9f994c7d054e",
       "title": "Nvidia tightens chip controls with new hires and tracking requirements",
       "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
@@ -763,30 +1435,6 @@
       "category": "news"
     },
     {
-      "id": "0a12ded515ffa49a",
-      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-      "published_at": "2026-11-30T15:15:41+00:00",
-      "author": "Andrew Liszewski",
-      "summary_raw": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that [&#8230;]",
-      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/siri-ai.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source_id": "verge_ai",
-      "source_name": "The Verge AI",
-      "category": "news"
-    },
-    {
-      "id": "2e482a792184cd8e",
-      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-      "published_at": "2026-11-30T15:10:04+00:00",
-      "author": "Emma Roth",
-      "summary_raw": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. [&#8230;]",
-      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STK202_DARIO_AMODEI_CVIRGINIA_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source_id": "verge_ai",
-      "source_name": "The Verge AI",
-      "category": "news"
-    },
-    {
       "id": "0f60e6e52a39edf1",
       "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
       "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
@@ -797,30 +1445,6 @@
       "source_id": "huggingface_blog",
       "source_name": "Hugging Face Blog",
       "category": "labs"
-    },
-    {
-      "id": "ab94fe251585ac11",
-      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-      "published_at": "2026-11-30T15:05:53+00:00",
-      "author": "Sarah Perez",
-      "summary_raw": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
-      "hero_image": null,
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "category": "news"
-    },
-    {
-      "id": "003aa08646f7321b",
-      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-      "published_at": "2026-11-30T15:03:11+00:00",
-      "author": "Richard Lawler",
-      "summary_raw": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The [&#8230;]",
-      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25835739/STKP210_JENSEN_HUANG_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source_id": "verge_ai",
-      "source_name": "The Verge AI",
-      "category": "news"
     },
     {
       "id": "49583f3da4d4eda0",
@@ -835,30 +1459,6 @@
       "category": "commentary"
     },
     {
-      "id": "9285c42bc6b6c125",
-      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
-      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
-      "published_at": "2026-11-30T14:40:03+00:00",
-      "author": "Tim Bradshaw, Financial Times",
-      "summary_raw": "The former AI partners are trading accusations as they prepare to compete in hardware.",
-      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2280120373-1024x648.jpg",
-      "source_id": "arstechnica",
-      "source_name": "Ars Technica",
-      "category": "news"
-    },
-    {
-      "id": "08ab627a1c2eeb2a",
-      "title": "This startup uses AI to predict building and bridge collapses from space",
-      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-      "published_at": "2026-11-30T14:23:06+00:00",
-      "author": "Marina Temkin",
-      "summary_raw": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
-      "hero_image": null,
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "category": "news"
-    },
-    {
       "id": "40b685a53746bdf6",
       "title": "My recent talks on the state of post-training & open models",
       "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
@@ -871,18 +1471,6 @@
       "category": "commentary"
     },
     {
-      "id": "8f0e5b6dd0f60978",
-      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-      "published_at": "2026-11-30T14:11:43+00:00",
-      "author": "Marina Temkin",
-      "summary_raw": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
-      "hero_image": null,
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "category": "news"
-    },
-    {
       "id": "7058358f9339188e",
       "title": "AutoFA: Towards Targeted AI Improvement",
       "url": "https://huggingface.co/blog/nvidia/autofa",
@@ -893,54 +1481,6 @@
       "source_id": "huggingface_blog",
       "source_name": "Hugging Face Blog",
       "category": "labs"
-    },
-    {
-      "id": "23b667de6436cbb8",
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "published_at": "2026-11-30T13:47:50+00:00",
-      "author": "Lauren Forristal",
-      "summary_raw": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
-      "hero_image": null,
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "category": "news"
-    },
-    {
-      "id": "42f0915ac7fa8930",
-      "title": "OpenAI Shares Perplexity As Measure of Intelligence",
-      "url": "https://thezvi.substack.com/p/openai-shares-perplexity-as-measure",
-      "published_at": "2026-11-30T13:32:04+00:00",
-      "author": "Zvi Mowshowitz",
-      "summary_raw": "OpenAI and Chief Scientist Jakub Pachocki propose a central measure of the intelligence of frontier models: Base model log-perplexity, essentially pretraining loss.",
-      "hero_image": "https://substack-post-media.s3.amazonaws.com/public/images/f6be97a9-dff9-4993-b0ea-3de1649c272a_1672x941.png",
-      "source_id": "zvi_vase",
-      "source_name": "Don't Worry About the Vase (Zvi)",
-      "category": "commentary"
-    },
-    {
-      "id": "b1c5fb480edddbb1",
-      "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-      "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
-      "published_at": "2026-11-30T13:31:36+00:00",
-      "author": "Jack Clark",
-      "summary_raw": "What else reaches back in time besides AI?",
-      "hero_image": "https://substackcdn.com/image/fetch/$s_!3yYS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258.png",
-      "source_id": "import_ai",
-      "source_name": "Import AI (Jack Clark)",
-      "category": "newsletter"
-    },
-    {
-      "id": "40dee3ce20e594d0",
-      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-      "published_at": "2026-11-30T13:14:30+00:00",
-      "author": "Jess Weatherbed",
-      "summary_raw": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, [&#8230;]",
-      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STKB371_AMAZON_WEB_SERVICES_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source_id": "verge_ai",
-      "source_name": "The Verge AI",
-      "category": "news"
     },
     {
       "id": "76a6455d85b93e2a",
@@ -964,18 +1504,6 @@
       "hero_image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Greater-Zurich-The-frontier-lab-for-physical-AI-Faces.png",
       "source_id": "mit_tech_review",
       "source_name": "MIT Technology Review",
-      "category": "news"
-    },
-    {
-      "id": "fff5bd83e379ca89",
-      "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
-      "url": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
-      "published_at": "2026-11-30T12:00:18+00:00",
-      "author": "Nick Indge",
-      "summary_raw": "It's not for everyone, but GrapheneOS isn't as much of a compromise as you might think.",
-      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/PXL_20261103_153645526.PORTRAIT.ORIGINAL-1152x648.jpg",
-      "source_id": "arstechnica",
-      "source_name": "Ars Technica",
       "category": "news"
     },
     {
@@ -1039,30 +1567,6 @@
       "category": "news"
     },
     {
-      "id": "203c80f04cd45752",
-      "title": "ChatGPT po severokorejsku. Tamní režim ukázal vlastní umělou inteligenci, sama ale rozhodne, na co odpoví",
-      "url": "https://cc.cz/chatgpt-po-severokorejsku-tamni-rezim-ukazal-vlastni-umelou-inteligenci-sama-ale-rozhodne-na-co-odpovi/",
-      "published_at": "2026-11-30T05:34:18+00:00",
-      "author": "David Zlomek",
-      "summary_raw": "Ačkoliv systém režim prezentuje jako ukázku vlastní technologické soběstačnosti, podle analytiků stojí na volně dostupných modelech. Článek ChatGPT po severokorejsku. Tamní režim ukázal vlastní umělou inteligenci, sama ale rozhodne, na co odpoví se nejdříve objevil na CzechCrunch .",
-      "hero_image": "https://cc.cz/wp-content/uploads/2026/11/severni-korea-815x509.jpg",
-      "source_id": "czechcrunch",
-      "source_name": "CzechCrunch",
-      "category": "cz"
-    },
-    {
-      "id": "34057cce7f638b1d",
-      "title": "AI vystřelila český startup k miliardám. Byl by to paradox, ale mohla by zničit internet, říká jeho šéf",
-      "url": "https://cc.cz/ai-vystrelila-cesky-startup-k-miliardam-byl-by-to-paradox-ale-mohla-by-znicit-internet-rika-jeho-sef/",
-      "published_at": "2026-11-30T05:31:03+00:00",
-      "author": "Peter Brejčák",
-      "summary_raw": "Pražské Apify díky agentům a umělé inteligenci roste ročně trojnásobně, drží zisk a míří ke 2,5 miliardy tržeb. V San Francisku buduje tým i značku. Článek AI vystřelila český startup k miliardám. Byl by to paradox, ale mohla by zničit internet, říká jeho šéf se nejdříve objevil na CzechCrunch .",
-      "hero_image": "https://cc.cz/wp-content/uploads/2026/01/apify-jan-curn-25-815x509.jpg",
-      "source_id": "czechcrunch",
-      "source_name": "CzechCrunch",
-      "category": "cz"
-    },
-    {
       "id": "942bd5393a8211de",
       "title": "How to catch AI privacy violations in data pipelines and agent workflows before release",
       "url": "https://venturebeat.com/orchestration/ai-teams-need-to-prove-their-privacy-protections-still-work-as-models-and-permissions-change",
@@ -1111,24 +1615,12 @@
       "category": "newsletter"
     },
     {
-      "id": "b514d886dce5517c",
-      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "id": "9587bfd1355a8551",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
       "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
       "published_at": "2026-11-29T23:58:09+00:00",
       "author": "",
-      "summary_raw": "Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all responsibilities of engineers. The only one that's sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...] But the fact that I have those engineering skills is the reason I can operate these things so fast. I have trouble imagining a future in which somebody who's not technically engaged with what's going on, who isn't a specialist, is conjuring up software that's not just good for personal use but good for other people to use as well. And on fears of AI takeover (at 1:04:49 : The one thing I don't think agents have is agency. That I still think is a uniquely human trait, where you think about your position in the world and what you want to change about the world, and why you want to change it, and you go and you get things going, you make things happen. And human agency is also the reason I'm not so scared about terrifying AI takeovers, because humans adapt. As a species, we are very, very good at adapting to what is going on. If AI stuff gets super scary, I think I trust human beings, both the ones who are directly involved in labs and just general society, to react to tha…",
-      "hero_image": null,
-      "source_id": "simonw",
-      "source_name": "Simon Willison's Weblog",
-      "category": "commentary"
-    },
-    {
-      "id": "2998ad883fd2a970",
-      "title": "sqlite-utils 4.2.2",
-      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-      "published_at": "2026-11-29T22:28:22+00:00",
-      "author": "",
-      "summary_raw": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
+      "summary_raw": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all responsibilities of engineers. The only one that's sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...] But the fact that I have those engineering skills is the reason I can operate these things so fast. I have trouble imagining a future in which somebody who's not technically engaged with what's going on, who isn't a specialist, is conjuring up software that's not just good for personal use but good for other people to use as well. And on fears of AI takeover (at 1:04:49 : The one thing I don't think agents have is agency. That I still think is a uniquely human trait, where you think about your position in the world and what you want to change about the world, and why you want to change it, and you go and you get things going, you make things happen. And human agency is also the reason I'm not so scared about terrifying AI takeovers, because humans adapt. As a species, we are very, very good at adapting to what is going on. If AI stuff gets super scary, I think I trust human beings, both the ones who are directly involved in labs and just general society, to react to that in a way that counteracts the bad things that are happening. That's a ver…",
       "hero_image": null,
       "source_id": "simonw",
       "source_name": "Simon Willison's Weblog",
@@ -1145,102 +1637,6 @@
       "source_id": "venturebeat_ai",
       "source_name": "VentureBeat AI",
       "category": "news"
-    },
-    {
-      "id": "5a5069b6882aaae9",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "published_at": "2026-11-29T21:54:57+00:00",
-      "author": "Kate Park",
-      "summary_raw": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-      "hero_image": null,
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "category": "news"
-    },
-    {
-      "id": "610ceb269968e7b8",
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "published_at": "2026-11-29T21:43:48+00:00",
-      "author": "Terrence O’Brien",
-      "summary_raw": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down [&#8230;]",
-      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source_id": "verge_ai",
-      "source_name": "The Verge AI",
-      "category": "news"
-    },
-    {
-      "id": "d71735c873524232",
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "published_at": "2026-11-29T21:29:31+00:00",
-      "author": "Anthony Ha",
-      "summary_raw": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-      "hero_image": null,
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "category": "news"
-    },
-    {
-      "id": "8ace9b7d3de5f6cc",
-      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
-      "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
-      "published_at": "2026-11-29T18:23:27+00:00",
-      "author": "Jennifer Ouellette",
-      "summary_raw": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
-      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/visionTOP-1152x648.jpg",
-      "source_id": "arstechnica",
-      "source_name": "Ars Technica",
-      "category": "news"
-    },
-    {
-      "id": "63a98f68c1f62439",
-      "title": "EU má kvantový zákon, šifrování možná v ohrožení kvůli AI, nová simulace molekul z Evropy",
-      "url": "https://www.lupa.cz/clanky/eu-ma-kvantovy-zakon-sifrovani-mozna-v-ohrozeni-kvuli-ai-nova-simulace-molekul-z-evropy/",
-      "published_at": "2026-11-29T18:00:00+00:00",
-      "author": "redakce@lupa.cz (Lupa.cz: Michal Křelina)",
-      "summary_raw": "Pravidelný přehled novinek z rozsáhlého a rozvíjejícího se oboru kvantových počítačů, který vydáváme ve spolupráci s blogem Qubits.cz.",
-      "hero_image": "https://i.iinfo.cz/images/38/erwin-schroedinger-a-evropska-unie.png",
-      "source_id": "lupa_cz",
-      "source_name": "Lupa.cz",
-      "category": "cz"
-    },
-    {
-      "id": "2a3fdde2e260eefa",
-      "title": "Monthly Roundup #48: November 2026",
-      "url": "https://thezvi.substack.com/p/monthly-roundup-48-november-2026",
-      "published_at": "2026-11-29T17:46:33+00:00",
-      "author": "Zvi Mowshowitz",
-      "summary_raw": "Yes, the world of non-AI things continues, for now, to exist.",
-      "hero_image": "https://substackcdn.com/image/fetch/$s_!OojN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3674b5ac-27c2-4ed5-ad05-7050d4fdc622_638x542.jpeg",
-      "source_id": "zvi_vase",
-      "source_name": "Don't Worry About the Vase (Zvi)",
-      "category": "commentary"
-    },
-    {
-      "id": "688856ec791639a6",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "published_at": "2026-11-29T15:36:00+00:00",
-      "author": "Jagmeet Singh",
-      "summary_raw": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-      "hero_image": null,
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "category": "news"
-    },
-    {
-      "id": "dd02b148525dd97e",
-      "title": "OpenAI Somewhat Embeds Good Evaluators",
-      "url": "https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators",
-      "published_at": "2026-11-28T15:42:23+00:00",
-      "author": "Zvi Mowshowitz",
-      "summary_raw": "In response to Anthropic&#8217;s pledge to have independent embedded evaluators with employee-level access, Sam Altman pledged that OpenAI would do the same.",
-      "hero_image": "https://substackcdn.com/image/fetch/$s_!pVvu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5d52de8-0037-4155-8d9f-99d7c2027d8c_1186x998.jpeg",
-      "source_id": "zvi_vase",
-      "source_name": "Don't Worry About the Vase (Zvi)",
-      "category": "commentary"
     },
     {
       "id": "f807ae3cd5ff55a3",
@@ -1267,18 +1663,6 @@
       "category": "commentary"
     },
     {
-      "id": "f852177e75f256c9",
-      "title": "AI is collapsing centuries of math and science research into days — is The Singularity upon us?",
-      "url": "https://venturebeat.com/technology/ai-is-collapsing-centuries-of-math-and-science-research-into-days-is-the-singularity-upon-us",
-      "published_at": "2026-11-27T19:16:10+00:00",
-      "author": "carl.franzen@venturebeat.com (Carl Franzen)",
-      "summary_raw": "For most of human history, a landmark mathematical conjecture fell perhaps once a decade, usually after a lone scholar spent years pacing a quiet office, filling chalkboards with dead ends. Read more",
-      "hero_image": "https://images.ctfassets.net/jdtwqhzvc2n1/4CYFT3kd4n55iOWg0CCja4/427c62a9cbf680f0aaf0ffed97097367/Carl_Franzen_long_shot_high_angle_cinematic_35mm_crtv_recording_bc72f26a-6214-4e7e-9b93-325ae7ab74f0__1_.png?w=1200&q=80",
-      "source_id": "venturebeat_ai",
-      "source_name": "VentureBeat AI",
-      "category": "news"
-    },
-    {
       "id": "bc084229160f16bd",
       "title": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
       "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
@@ -1288,18 +1672,6 @@
       "hero_image": null,
       "source_id": "dwarkesh",
       "source_name": "Dwarkesh Patel",
-      "category": "commentary"
-    },
-    {
-      "id": "7a65ef14753cefb1",
-      "title": "Astra 6.2’s Brain Gets Smart But Its Head Gets Dumb",
-      "url": "https://thezvi.substack.com/p/astra-62s-brain-gets-smart-but-its",
-      "published_at": "2026-11-27T13:36:29+00:00",
-      "author": "Zvi Mowshowitz",
-      "summary_raw": "Astra 6.2 has very high intelligence.",
-      "hero_image": "https://substackcdn.com/image/fetch/$s_!vSzv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa7f3570-9d38-461c-9894-ab4141f61faa_1200x510.jpeg",
-      "source_id": "zvi_vase",
-      "source_name": "Don't Worry About the Vase (Zvi)",
       "category": "commentary"
     },
     {
@@ -1327,18 +1699,6 @@
       "category": "commentary"
     },
     {
-      "id": "71e4a750000a0736",
-      "title": "AI #196: The Return",
-      "url": "https://thezvi.substack.com/p/ai-196-the-return",
-      "published_at": "2026-11-26T15:01:21+00:00",
-      "author": "Zvi Mowshowitz",
-      "summary_raw": "It is traditional on Thanksgiving for my weekly update to give thanks.",
-      "hero_image": "https://substackcdn.com/image/fetch/$s_!bEly!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0a288f07-98b8-4b3d-b120-a57d4e8a4589_892x900.jpeg",
-      "source_id": "zvi_vase",
-      "source_name": "Don't Worry About the Vase (Zvi)",
-      "category": "commentary"
-    },
-    {
       "id": "bfd27a2c43cf85ac",
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
       "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -1361,18 +1721,6 @@
       "source_id": "huggingface_blog",
       "source_name": "Hugging Face Blog",
       "category": "labs"
-    },
-    {
-      "id": "798e24437ad8a812",
-      "title": "MCP servers can now deliver AI agent skills, changing what companies approve when they connect one",
-      "url": "https://venturebeat.com/technology/mcp-servers-can-now-deliver-ai-agent-skills-changing-what-companies-approve-when-they-connect-one",
-      "published_at": "2026-11-25T23:04:19+00:00",
-      "author": "",
-      "summary_raw": "Anthropic is adding support for Skills over MCP in Claude and Claude Code in public beta, two years after introducing the Model Context Protocol (MCP). Read more",
-      "hero_image": "https://images.ctfassets.net/jdtwqhzvc2n1/1Z1k5LIXx1D8R3FBe4wwMK/cb26e88f59ffb7886bb541a9b389d4d0/mcp-skills-smk1.png?w=1200&q=80",
-      "source_id": "venturebeat_ai",
-      "source_name": "VentureBeat AI",
-      "category": "news"
     },
     {
       "id": "59f3dcf007b2c81d",
@@ -1399,42 +1747,6 @@
       "category": "commentary"
     },
     {
-      "id": "a012bf316cfdd2ec",
-      "title": "Claude and Levent Alpöge Prove the Riemann Hypothesis",
-      "url": "https://thezvi.substack.com/p/claude-and-levent-alpoge-prove-the",
-      "published_at": "2026-11-25T17:24:10+00:00",
-      "author": "Zvi Mowshowitz",
-      "summary_raw": "This was the most famous problem in mathematics.",
-      "hero_image": "https://substackcdn.com/image/fetch/$s_!cI2r!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F775e5fe2-6a46-4b87-b1d4-d71c9093146b_1286x1430.png",
-      "source_id": "zvi_vase",
-      "source_name": "Don't Worry About the Vase (Zvi)",
-      "category": "commentary"
-    },
-    {
-      "id": "e4979f5ff07714de",
-      "title": "Can you give AI agents live data without rebuilding your data stack?",
-      "url": "https://venturebeat.com/data/can-you-give-ai-agents-live-data-without-rebuilding-your-data-stack",
-      "published_at": "2026-11-25T15:00:00+00:00",
-      "author": "",
-      "summary_raw": "Presented by EnterpriseDB Read more",
-      "hero_image": "https://images.ctfassets.net/jdtwqhzvc2n1/5mJS1X98bn0Ac3ogL4V0G0/f40379c1eb94b4a36c2cc816b1307a8e/Gemini_Generated_Image_z9wap0z9wap0z9wa.jpeg?w=1200&q=80",
-      "source_id": "venturebeat_ai",
-      "source_name": "VentureBeat AI",
-      "category": "news"
-    },
-    {
-      "id": "8ae9fb4576827991",
-      "title": "An Indic Voice Agent with CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "published_at": "2026-11-25T10:22:09+00:00",
-      "author": "",
-      "summary_raw": "",
-      "hero_image": null,
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face Blog",
-      "category": "labs"
-    },
-    {
       "id": "38bef7dcc49b6e5c",
       "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
       "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/",
@@ -1456,102 +1768,6 @@
       "hero_image": null,
       "source_id": "huggingface_blog",
       "source_name": "Hugging Face Blog",
-      "category": "labs"
-    },
-    {
-      "id": "19067d25256104e3",
-      "title": "Jensen Huang Reinstated As Nvidia CEO at Behest of President Trump",
-      "url": "https://thezvi.substack.com/p/jensen-huang-reinstated-as-nvidia",
-      "published_at": "2026-11-24T22:42:01+00:00",
-      "author": "Zvi Mowshowitz",
-      "summary_raw": "In the evening of November 22, Donald Trump said he &#8216;hoped&#8217; the Nvidia board would rehire Jensen Huang, as the &#8216;best thing for the Company.&#8217;",
-      "hero_image": "https://substackcdn.com/image/fetch/$s_!ihWm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F83134f9b-5123-4126-a2a1-d85ee04caa08_938x693.jpeg",
-      "source_id": "zvi_vase",
-      "source_name": "Don't Worry About the Vase (Zvi)",
-      "category": "commentary"
-    },
-    {
-      "id": "c9f5dbed013c824d",
-      "title": "Responding to objections to recursive self-improvement",
-      "url": "https://www.dwarkesh.com/p/rsiobjections",
-      "published_at": "2026-11-24T21:45:30+00:00",
-      "author": "Dwarkesh Patel",
-      "summary_raw": "What the skeptics get right about superintelligence",
-      "hero_image": null,
-      "source_id": "dwarkesh",
-      "source_name": "Dwarkesh Patel",
-      "category": "commentary"
-    },
-    {
-      "id": "18cb707ab8e1665e",
-      "title": "BREAKING: Employees at OpenAI and Anthropic are panicking",
-      "url": "https://garymarcus.substack.com/p/breaking-employees-at-openai-and",
-      "published_at": "2026-11-24T16:06:27+00:00",
-      "author": "Gary Marcus",
-      "summary_raw": "And it&#8217;s not about stock prices",
-      "hero_image": "https://substack-post-media.s3.amazonaws.com/public/images/4b7f24e8-679d-4133-9d6f-2b5420fb0b3f_1580x1792.jpeg",
-      "source_id": "marcus_on_ai",
-      "source_name": "Marcus on AI",
-      "category": "commentary"
-    },
-    {
-      "id": "b68d66abf33120b1",
-      "title": "Breaking: When it comes to generative AI, the bump from rehiring Jensen doesn’t appear to be holding",
-      "url": "https://garymarcus.substack.com/p/breaking-when-it-comes-to-generative",
-      "published_at": "2026-11-24T15:06:30+00:00",
-      "author": "Gary Marcus",
-      "summary_raw": "And Anthropic has dropped below its IPO price",
-      "hero_image": "https://substackcdn.com/image/fetch/$s_!aL0S!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8928e867-e0a8-4715-8444-46bffb2dce80_574x1128.jpeg",
-      "source_id": "marcus_on_ai",
-      "source_name": "Marcus on AI",
-      "category": "commentary"
-    },
-    {
-      "id": "44b748cc360357b2",
-      "title": "Commitment issues (app edition)",
-      "url": "https://www.bensbites.com/p/commitment-issues-app-edition",
-      "published_at": "2026-11-24T14:04:45+00:00",
-      "author": "Ben Tossell",
-      "summary_raw": "It&#8217;s not me, it&#8217;s you",
-      "hero_image": "https://substackcdn.com/image/fetch/$s_!DPzK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe6021f14-f83a-451e-b6b1-de721dad5135_1100x603.gif",
-      "source_id": "bens_bites",
-      "source_name": "Ben's Bites",
-      "category": "newsletter"
-    },
-    {
-      "id": "85c33b3ec74bf91a",
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "published_at": "2026-11-24T13:07:53+00:00",
-      "author": "",
-      "summary_raw": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "hero_image": "https://lh3.googleusercontent.com/CtAfS_JWygw2R9cuDNty3xd0S4WFRzVew1vtNDiPaN1ZOGa88hCwTiCLxtgCtpSFER2t3jFO-moRkPnQYPjXziNgMvKHVc0wkOkzBTdGRoOYL3Ld=w528-h297-n-nu-rw-lo",
-      "source_id": "deepmind_blog",
-      "source_name": "Google DeepMind Blog",
-      "category": "labs"
-    },
-    {
-      "id": "25ddefe4c7324ca7",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "published_at": "2026-11-24T13:00:00+00:00",
-      "author": "",
-      "summary_raw": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "hero_image": null,
-      "source_id": "openai_blog",
-      "source_name": "OpenAI Blog",
-      "category": "labs"
-    },
-    {
-      "id": "c387f4de29468365",
-      "title": "Searching for distant planets with Astra",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "published_at": "2026-11-24T11:00:00+00:00",
-      "author": "",
-      "summary_raw": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "hero_image": null,
-      "source_id": "openai_blog",
-      "source_name": "OpenAI Blog",
       "category": "labs"
     },
     {
