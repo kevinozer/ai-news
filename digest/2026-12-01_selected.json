@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-01",
+  "articles": [
+    {
+      "rank": 1,
+      "title_cs": "Anthropic odkládá trénování dalšího modelu kvůli bezpečnostním rizikům a regulaci",
+      "title_orig": "Anthropic CEO says next major AI model will be delayed for 6 weeks to improve safety: what does it mean for customers?",
+      "category": "labs",
+      "summary_cs": [
+        "Společnost Anthropic posouvá začátek trénování svého nového hlavního modelu o šest týdnů na leden 2027.",
+        "Generální ředitel Dario Amodei vysvětlil, že tým potřebuje více času na zabezpečení váh modelu a zvládnutí rizik rekurzivního sebezdokonalování.",
+        "Tento krok přichází v době, kdy Anthropic zároveň volá po přísnější státní regulaci vývoje pokročilé umělé inteligence."
+      ],
+      "why_matters": "Rozhodnutí Anthropicu ukazuje, že bezpečnostní obavy a regulace začínají reálně zpomalovat vývoj nejsilnějších AI modelů.",
+      "url": "https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers",
+      "source": "VentureBeat AI"
+    },
+    {
+      "rank": 2,
+      "title_cs": "OpenAI se připojuje k výzvám na omezení superinteligence, chybí však detaily",
+      "title_orig": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "category": "labs",
+      "summary_cs": [
+        "Sam Altman a Greg Brockman z OpenAI veřejně podpořili myšlenku stanovení hranic pro vývoj superinteligentních systémů.",
+        "Na rozdíl od Anthropicu však nepředložili konkrétní návrhy na zapojení vlád nebo vymahatelnost těchto pravidel.",
+        "Vzniká tak ostrá debata mezi předními AI laboratořemi o tom, jak by měla vypadat celosvětová bezpečnostní architektura."
+      ],
+      "why_matters": "Lídři trhu se shodují na nutnosti kontroly AI, ale neshoda na konkrétních pravidlech zvyšuje nejistotu pro celý trh.",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 3,
+      "title_cs": "Pořádný poplach v kryptografii: Anthropic řeší fámy o prolomení šifrování",
+      "title_orig": "Anthropic says its AI hasn’t broken current encryption standards",
+      "category": "news",
+      "summary_cs": [
+        "Vznik výzkumné skupiny zaměřené na kryptografické incidenty vyvolal spekulace o tom, že nové AI modely dokáží prolomit běžné šifrování.",
+        "Anthropic i nezávislí experti vyvrátili dohad, že by dnešní standardy byly v bezprostředním ohrožení.",
+        "Výzkum se týká především post-kvantových kryptografických algoritmů a jejich teoretické odolnosti vůči pokročilým modelům."
+      ],
+      "why_matters": "Bezpečnost dat a šifrování je klíčová pro veškerou digitální infrastrukturu firem i státní správy.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 4,
+      "title_cs": "OpenAI podává protižalobu na Apple za krádež obchodního tajemství",
+      "title_orig": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "category": "business",
+      "summary_cs": [
+        "Válka mezi bývalými partnery eskaluje; OpenAI v nové žalobě tvrdí, že Apple získal její důvěrné informace přes bývalého zaměstnance.",
+        "Žaloba dále obviňuje Apple z brzdění hospodářské soutěže a zneužívání dominantního postavení v dodavatelském řetězci.",
+        "Spor přímo souvisí s plány OpenAI vstoupit na trh vlastního AI hardwaru, kde Apple vidí přímou hrozbu."
+      ],
+      "why_matters": "Konflikt gigantů může zásadně ovlivnit dostupnost a integraci AI funkcí v ekosystému zařízení Apple.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 5,
+      "title_cs": "České Digitoo míří k autonomnímu účetnictví a hlásí raketový růst",
+      "title_orig": null,
+      "category": "business",
+      "summary_cs": [
+        "Tuzemský startup Digitoo představil AI model, který v testu zpracoval 954 z 1 000 faktur zcela bez zásahu člověka.",
+        "Firma díky pokročilé automatizaci účetních procesů roste meziročně o 400 procent.",
+        "Cílem startupu je vytvořit plně autonomní systém pro správy firemních financí bez nutnosti ručního přepisování."
+      ],
+      "why_matters": "Ukázkový příklad české firmy, která díky nasazení AI transformuje tradiční obor a dosahuje masivního škálování.",
+      "url": "https://cc.cz/faktury-bez-prepisovani-byly-jen-zacatek-ceske-digitoo-miri-k-autonomnimu-ucetnictvi-a-roste-o-400-procent/",
+      "source": "CzechCrunch"
+    },
+    {
+      "rank": 6,
+      "title_cs": "Google uvolnil sporná pravidla trénování AI po vlně kritiky",
+      "title_orig": "Google backtracks on controversial AI training policy",
+      "category": "news",
+      "summary_cs": [
+        "Google změnil svou kontroverzní politiku týkající se využití uživatelských dat pro trénování generativních modelů.",
+        "K kroku přistoupil po silném tlaku ze strany ochranných organizací a probíhajících právních prověřováních.",
+        "Uživatelé a firmy tak získají lepší kontrolu nad tím, zda jsou jejich data využívána k vývoji nových systémů."
+      ],
+      "why_matters": "Posílení soukromí uživatelských dat u jednoho z největších poskytovatelů cloudových a AI služeb.",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 7,
+      "title_cs": "AI vyřešila zásadní matematický problém a mění vědecký výzkum",
+      "title_orig": "AI has helped crack the No. 1 problem in math. What now?",
+      "category": "wildcard",
+      "summary_cs": [
+        "Pokročilé AI modely pomohly matematikům vyřešit jeden z nejvýznamnějších teoretických problémů současnosti.",
+        "Tento úspěch vyvolává debatu o novém způsobu provádění vědeckého výzkumu, kde AI navrhuje i ověřuje složité důkazy.",
+        "Vědci řeší otázku, jak efektivně spolupracovat se systémy, jejichž postupy překračují kapacitu lidského čtení."
+      ],
+      "why_matters": "Zásadní milník ukazující, že AI přechází od pouhého generování textu k reálným vědeckým objevům.",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "rank": 8,
+      "title_cs": "Nvidia zpřísňuje pravidla prodeje čipů kvůli obavám z pašování",
+      "title_orig": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "category": "business",
+      "summary_cs": [
+        "Nvidia zavádí přísnější mechanismy sledování distribuce svých AI akcelerátorů a posiluje interní kontrolní týmy.",
+        "Reaguje tím na zprávy o obcházení sankcí a nelegálním vývozu pokročilých serverů do geograficky omezených oblastí.",
+        "Společnost deklarovala plnou součinnost s americkými úřady a zákonodárci při vynucování pravomocí."
+      ],
+      "why_matters": "Dodavatelský řetězec AI hardwaru je pod čím dál větším geopolitickým tlakem, což ovlivňuje dostupnost výkonu.",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 9,
+      "title_cs": "Apple uzavírá dohody s vydavateli pro vylepšení asistentky Siri",
+      "title_orig": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "category": "tools",
+      "summary_cs": [
+        "Apple podepsal licenční smlouvy s řadou významných zpravodajských vydavatelů po vzoru konkurence.",
+        "Cílem je poskytnout asistentce Siri přístup k ověřeným a aktuálním informacím v reálném čase.",
+        "Siri díky tomu bude schopna generovat přesnější odpovědi na aktuální dotazy s přímým odkazováním na zdroje."
+      ],
+      "why_matters": "Krok potvrzuje trend, kdy si AI vývojáři licencují kvalitní data od médií pro snížení halucinací.",
+      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 10,
+      "title_cs": "Olmicro předvádí malé a efektivní hybridní modely vyvíjené otevřeně",
+      "title_orig": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "category": "open-source",
+      "summary_cs": [
+        "Projekt Olmicro představil novou rodinu kompaktních hybridních modelů určených pro lokální nasazení.",
+        "Architektura kombinuje různé přístupy pro snížení paměťové náročnosti při zachování vysoké přesnosti odpovídání.",
+        "Celý vývoj probíhá plně v režimu open-source včetně trénovacích postupů a váh."
+      ],
+      "why_matters": "Efektivní malé modely jsou klíčové pro lokální výpočty na běžném hardwaru a ochranu soukromí.",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "rank": 11,
+      "title_cs": "Nový objev v chemii s využitím AI otevírá cestu k novým materiálům",
+      "title_orig": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "category": "research",
+      "summary_cs": [
+        "Společný výzkum společností Google a Molecule.one vedl k objevu zcela nové komerčně využitelné chemické reakce.",
+        "Objev dokazuje potenciál plně automatizovaných laboratoří při hledání nových léčiv a pokročilých materiálů.",
+        "AI dokázala identifikovat reakční cesty, které dosavadní lidský výzkum zcela přehlížel."
+      ],
+      "why_matters": "Průlom ukazuje praktický přínos AI v materiálovém inženýrství a farmacii s přímým průmyslovým dopadem.",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 12,
+      "title_cs": "Únik dat z College Board byl proveden s využitím pokročilé AI",
+      "title_orig": "The College Board says SAT test taker data was breached with help from AI",
+      "category": "news",
+      "summary_cs": [
+        "Organizátoři testů SAT zaznamenali bezpečnostní incident, při kterém došlo k úniku jmen a e-mailů studentů.",
+        "Podle oficiálního vyjádření útočníci využili sofistikované AI nástroje k prolomení obran a automatizaci útoku.",
+        "Incident podtrhuje rostoucí hrozbu zneužití generativních modelů k kybernetickým útokům na vzdělávací instituce."
+      ],
+      "why_matters": "Varovný signál ukazuje, že AI nástroje začínají běžně využívat i kyberzločinci k obcházení zabezpečení.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 13,
+      "title_cs": "Studie ukazují, že kreativita a halucinace sdílejí v LLM stejné mechanismy",
+      "title_orig": "Creativity and Hallucinations Share Mechanisms in LLMs",
+      "category": "research",
+      "summary_cs": [
+        "Nová výzkumná práce zkoumá mechanistickou podstatu tvorby neobsahových nebo chybných informací u jazykových modelů.",
+        "Výsledky ukazují, že procesy vedoucí ke kreativnímu řešení problémů jsou úzce propojeny s vnikem halucinací.",
+        "Snaha zcela odstranit halucinace tak může přímo vést k omezení schopnosti modelu generovat originální myšlenky."
+      ],
+      "why_matters": "Důležitý teoretický vhled pro vývojáře, kteří vyvažují přesnost a tvořivost AI agentů.",
+      "url": "https://arxiv.org/abs/2611.35273",
+      "source": "ArXiv cs.AI"
+    },
+    {
+      "rank": 14,
+      "title_cs": "AI modely jako soudci: Experimenty ukázaly jejich limity a chování",
+      "title_orig": "Silicon Formalism: Rules, Standards, and Judge AI",
+      "category": "research",
+      "summary_cs": [
+        "Výzkumníci replikovali známý právní experiment s americkými soudci a nasadili v něm model GPT-5.",
+        "Testy zkoumaly rozhodování v právních sporech při změně formalistických pravidel a obecných standardů.",
+        "Výsledky ukázaly, že i nejnovější modely mají tendenci k specifickému zkreslení v závislosti na formulaci zadání."
+      ],
+      "why_matters": "Ukazuje reálné možnosti a rizika při zvažování automatizace v právním odvětví a rozhodovacích procesech.",
+      "url": "https://arxiv.org/abs/2611.35183",
+      "source": "ArXiv cs.AI"
+    },
+    {
+      "rank": 15,
+      "title_cs": "Autonomní AI agenti posilují argumenty pro hybridní cloudovou architekturu",
+      "title_orig": "AI agents make the strongest case yet for hybrid cloud",
+      "category": "tools",
+      "summary_cs": [
+        "Nástup pokročilých AI agentů vyžaduje po firmách nové úvahy o tom, kde spouštět specifické modely.",
+        "Analýza ukazuje nutnost kombinovat lokální infrastrukturu s veřejným cloudem z důvodů latence, nákladů a bezpečnosti.",
+        "Hybridní přístup umožňuje efektivní řízení citlivých dat při zachování přístupu k nejvýkonnějším frontier modelům."
+      ],
+      "why_matters": "Praktické doporučení pro IT architekty plánující firemní infrastrukturu pro provoz AI agentů.",
+      "url": "https://venturebeat.com/infrastructure/ai-agents-make-the-strongest-case-yet-for-hybrid-cloud",
+      "source": "VentureBeat AI"
+    }
+  ]
+}
