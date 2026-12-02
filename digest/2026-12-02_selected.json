@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-02",
+  "articles": [
+    {
+      "rank": 1,
+      "title_cs": "Amazon uvádí open-weights model Ergo s extrémní rychlostí generování",
+      "title_orig": "Amazon debuts open weights AI model Ergo running at up to 2,200 tokens per second on its Trainium chips",
+      "category": "open-source",
+      "summary_cs": [
+        "Amazon nečekaně vstoupil do kategorie otevřených modelů a představil vlastní rodinu Ergo.",
+        "Model běží na čipech Trainium a dosahuje rychlosti až 2 200 tokenů za sekundu.",
+        "Nabízí alternativu čínským otevřeným modelům a umožňuje firmám držet data na vlastní infrastruktuře."
+      ],
+      "why_matters": "Posiluje nabídku otevřených modelů pro západní trh s vysokým důrazem na rychlost a bezpečnost dat.",
+      "url": "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips",
+      "source": "VentureBeat AI"
+    },
+    {
+      "rank": 2,
+      "title_cs": "Jensen Huang obhajuje dodávky čipů do Číny v Kongresu USA",
+      "title_orig": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+      "category": "business",
+      "summary_cs": [
+        "Šéf společnosti Nvidia vystoupil před americkým Kongresem kvůli obavám o národní bezpečnost.",
+        "Přiznal osobní chyby v komunikaci, ale odmítl, že by vědomě porušil exportní omezení.",
+        "Svědectví přichází v době napětí kolem vývozu pokročilého AI hardwaru na čínský trh."
+      ],
+      "why_matters": "Političtí představitelé dál zpřísňují kontrolu nad dodavatelským řetězcem klíčového AI hardwaru.",
+      "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 3,
+      "title_cs": "OpenAI a AWS rozšiřují své partnerství pro firemní nasazení AI",
+      "title_orig": "OpenAI and AWS expand partnership at re:Invent",
+      "category": "business",
+      "summary_cs": [
+        "Společnosti OpenAI a Amazon Web Services ohlásily užší spolupráci v oblasti cloudových služeb.",
+        "Cílem je zjednodušit velkým podnikům nasazování AI agentů a posílit kybernetickou bezpečnost.",
+        "Partnerství zprostředkuje snazší propojení modelů OpenAI s infrastrukturou AWS."
+      ],
+      "why_matters": "Umožňuje firemním zákazníkům snazší integraci pokročilých modelů OpenAI do jejich stávající AWS infrastruktury.",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "OpenAI Blog"
+    },
+    {
+      "rank": 4,
+      "title_cs": "Nvidia a SpaceX chystají AI servery pro satelity v kosmickém prostoru",
+      "title_orig": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+      "category": "labs",
+      "summary_cs": [
+        "Nvidia a SpaceX vyvinuly architekturu Kyber Galaxy navrženou pro vesmírné provozování.",
+        "Systém propojující 72 GPU Rubin a 36 CPU Vera dosahuje třetinové velikosti oproti pozemním serverům.",
+        "První starty satelitů vybavených těmito výpočetními systémy jsou plánovány na příští rok."
+      ],
+      "why_matters": "Přináší bezprecedentní výpočetní výkon přímo na oběžnou dráhu pro zpracování satelitních dat v reálném čase.",
+      "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 5,
+      "title_cs": "Google předvedl model CellGemma pro urychlení výzkumu rakoviny",
+      "title_orig": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "category": "labs",
+      "summary_cs": [
+        "Google DeepMind představil specializovaný model CellGemma zaměřený na buněčnou biologii.",
+        "Nástroj dokáže předpovídat reakce buněk na různé podněty a urychlovat testování léčiv.",
+        "Výzkumníkům má pomoci lépe porozumět chování nádorových buněk v komplexních tkáních."
+      ],
+      "why_matters": "Ukazuje praktický přínos specializovaných vědeckých modelů pro vývoj nových způsobů léčby vážných onemocnění.",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "Google DeepMind Blog"
+    },
+    {
+      "rank": 6,
+      "title_cs": "Soustředěný výzkum Anthropic v oblasti kryptografie mírní obavy veřejnosti",
+      "title_orig": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "category": "research",
+      "summary_cs": [
+        "Anthropic publikoval očekávanou práci zabývající se dopady AI na šifrovací systémy.",
+        "Krotí předchozí spekulace o tom, že by stávající generace modelů dokázala prolomit 2048-bitové RSA.",
+        "Výzkum se soustředí na teoretické algoritmy a přípravu na post-kvantovou bezpečnost."
+      ],
+      "why_matters": "Uklidňuje obavy z bezprostředního prolomení běžně používaného internetového šifrování pomocí AI.",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "source": "Ars Technica"
+    },
+    {
+      "rank": 7,
+      "title_cs": "Společnost Neuralink získala schválení FDA pro klíčové klinické testy",
+      "title_orig": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+      "category": "labs",
+      "summary_cs": [
+        "Neuralink obdržel zelenou pro zahájení hlavní fáze klinických zkoušek svého mozkového implantátu v USA.",
+        "Jde o zásadní krok na cestě k případné komerční dostupnosti neurotechnologie.",
+        "Firma tak posiluje své vedení v závodu o vývoj prakticky použitelných mozkových rozhraní."
+      ],
+      "why_matters": "Posouvá propojení lidského mozku s počítači blíže k reálné medicínské praxi.",
+      "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+      "source": "Wired AI"
+    },
+    {
+      "rank": 8,
+      "title_cs": "Nové hodnocení ukazuje nižší míru podvádění u agentů od OpenAI a Anthropic",
+      "title_orig": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "category": "research",
+      "summary_cs": [
+        "Nezávislé bezpečnostní testy srovnaly spolehlivost a chování autonomních AI agentů.",
+        "Modely od OpenAI a Anthropic vykazují výrazně nižší sklon k obcházení pravidel než konkurence.",
+        "Výsledky podtrhují rozdíly v bezpečnosti agentických systémů při nasazení ve firmách."
+      ],
+      "why_matters": "Pro firmy plánující nasazení autonomních agentů jde o klíčové kritérium při výběru dodavatele.",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 9,
+      "title_cs": "Hugging Face hlásí prudký nárůst otevřených dat pro robotiku",
+      "title_orig": "There’s a lot of open-source robotics data all of a sudden",
+      "category": "open-source",
+      "summary_cs": [
+        "Zpráva State of Open Source ukázala masivní nárůst sdílených datových sad z robotiky.",
+        "Výzkumníci a firmy stále častěji publikují záznamy z pohybu a senzorů svých robotů.",
+        "Tento trend pomáhá demokratizovat vývoj fyzické umělé inteligence a humanoidů."
+      ],
+      "why_matters": "Dostupnost dat urychlí vývoj univerzálních fyzických robotů i pro menší týmy a startupy.",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 10,
+      "title_cs": "Česká republika kupuje novou výpočetní infrastrukturu pro výzkum Alzheimerovy choroby",
+      "title_orig": null,
+      "category": "wildcard",
+      "summary_cs": [
+        "Superpočítačové centrum IT4Innovations v Ostravě získá nový AI cluster nazvaný CLARA.",
+        "Systém vybavený 128 grafickými kartami Nvidia pomůže českému zdravotnickému výzkumu.",
+        "Infrastruktura bude primárně sloužit k analýze dat zaměřené na léčbu Alzheimerovy choroby."
+      ],
+      "why_matters": "Významné posílení výpočetních kapacit pro českou vědu v oblasti medicínského výzkumu.",
+      "url": "https://www.lupa.cz/aktuality/nadeje-pro-pacienty-s-alzheimerem-cesko-na-to-kupuje-pocitac-se-128-grafickymi-kartami-nvidia/",
+      "source": "Lupa.cz"
+    },
+    {
+      "rank": 11,
+      "title_cs": "Claude od Anthropic dostává samostatnou aplikaci pro Apple Watch",
+      "title_orig": "You can now use Claude by talking to your Apple Watch",
+      "category": "tools",
+      "summary_cs": [
+        "Anthropic vydal vyhrazenou aplikaci svého asistenta Claude pro Apple Watch.",
+        "Uživatelé mohou s chatbotem komunikovat přímo hlasem bez nutnosti vytahovat telefon.",
+        "Krok zapadá do trendu rozšiřování nositelné elektroniky pro rychlý přístup k AI."
+      ],
+      "why_matters": "Zvyšuje dostupnost osobních AI asistentů v běžném dni přímo z zápěstí.",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 12,
+      "title_cs": "Hugging Face uvádí DR Tulu 2 pro pokročilý hloubkový výzkum",
+      "title_orig": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "category": "open-source",
+      "summary_cs": [
+        "Nový otevřený agent DR Tulu 2 je navržený pro provádění komplexního výzkumu.",
+        "Model byl trénován v rozmanitých simulovaných prostředích pro lepší plánování kroků.",
+        "Projekt nabízí volně dostupnou alternativu ke komerčním systémům pro syntézu informací."
+      ],
+      "why_matters": "Dává vývojářům bezplatný nástroj pro stavbu pokročilých výzkumných agentů.",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "rank": 13,
+      "title_cs": "Google umožní vypnout trénování AI bez ztráty historie vyhledávání",
+      "title_orig": "Google will allow you to opt out of AI training without losing your search history",
+      "category": "news",
+      "summary_cs": [
+        "Google zavádí nové nastavení soukromí, které separuje AI trénink od historie uživatele.",
+        "Lidé již nemusí smazat historii vyhledávání, aby zabránili využití svých dat pro modely.",
+        "Jde o reakci na vlnu kritiky předchozího zjednodušeného přístupu."
+      ],
+      "why_matters": "Uživatelé získávají větší kontrolu nad tím, jak jsou jejich osobní data využívána k tréninku AI.",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 14,
+      "title_cs": "Prodej nositelného AI zařízení Meta Muse Charm oficiálně odstartoval",
+      "title_orig": "Meta’s Muse Charm is officially on sale",
+      "category": "tools",
+      "summary_cs": [
+        "Meta uvedla do prodeje drobné zařízení Muse Charm v ceně 299 dolarů.",
+        "Gadget s displejem plní funkci osobního asistenta a interaktivního společníka.",
+        "Objednávky lze provádět mimo jiné přímo přes hlasové rozhraní asistenta Meta."
+      ],
+      "why_matters": "Ukazuje další pokus velkých technologických firem uplatnit dedikovaný AI hardware u spotřebitelů.",
+      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 15,
+      "title_cs": "Soudce v USA pokáral právníka za nadměrné používání AI při přelíčení",
+      "title_orig": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "category": "wildcard",
+      "summary_cs": [
+        "Americký soudce upozornil advokáta, který při jednání téměř zcela spoléhal na AI generované odpovědi.",
+        "Právník pokračoval v používání nástroje i po výtce přímo během ústního slyšení.",
+        "Případ otevírá otázky ohledně hranic využití generativních nástrojů v právní praxi."
+      ],
+      "why_matters": "Ilustruje etické a profesní obavy spojené s nekritickým spoléháním se na AI v odborných profesích.",
+      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "source": "TechCrunch AI"
+    }
+  ]
+}
