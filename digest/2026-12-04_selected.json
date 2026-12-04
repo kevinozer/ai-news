@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-04",
+  "articles": [
+    {
+      "rank": 1,
+      "title_cs": "Masivní poplach v kyberbezpečnosti: Technologičtí giganti vyzývají k okamžitému přechodu na post-kvantové šifrování",
+      "title_orig": "The Great Cryptography Crisis of 2026: what’s happening and what should you do about it?",
+      "category": "news",
+      "summary_cs": [
+        "Koalice největších technologických společností včetně firem Apple, Google, Microsoft, OpenAI a Anthropic spěšně podpořila doporučení amerických úřadů pro přechod na kvantově odolné šifrování.",
+        "Důvodem mají být nedávné pokroky a objevy v oblasti AI, které představují bezprostřední riziko pro dosud bezpečné kryptografické standardy chránící internet a bankovnictví.",
+        "Zprávy vyvolaly paniku na trhu a přispěly ke kaskádovému propadu ceny kryptoměn v čele s Bitcoinem."
+      ],
+      "why_matters": "Pokroky AI poprvé přímo ohrožují základy zabezpečení celosvětového bankovnictví a digitální infrastruktury.",
+      "url": "https://venturebeat.com/security/the-great-cryptography-crisis-of-2026-whats-happening-and-what-should-you-do-about-it",
+      "source": "VentureBeat AI"
+    },
+    {
+      "rank": 2,
+      "title_cs": "Generální ředitel společnosti Nvidia Jensen Huang čelí v americkém Senátu ostré kritice a hrozbě stíhání",
+      "title_orig": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "category": "business",
+      "summary_cs": [
+        "Šéf společnosti Nvidia Jensen Huang absolvoval náročné slyšení před americkými zákonodárci ohledně pašování pokročilých AI čipů do Číny.",
+        "Senátorka Elizabeth Warrenová a další členové výboru obvinili Huanga z klamání veřejnosti i Kongresu a požadují vyšetřování ze strany ministerstva spravedlnosti.",
+        "Kontroverze kolem dodavatelských řetězců a geopolitického napětí vyvolává nejistotu na celém trhu s výpočetním hardwerem."
+      ],
+      "why_matters": "Právní a politické problémy šéfa lídra v AI čipech mohou destabilizovat celý globální trh výpočetní kapacity.",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 3,
+      "title_cs": "Alibaba uvádí model Qwen 4 s vysokým výkonem pro spouštění přímo v zařízeních",
+      "title_orig": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "category": "open-source",
+      "summary_cs": [
+        "Čínský tým Qwen oficiálně představil čtvrtou generaci své rodiny modelů přizpůsobenou pro běh na lokálních zařízeních bez cloudu.",
+        "Novinka přináší špičkové schopnosti uvažování při zachování nízké energetické a paměťové náročnosti na telefonech a počítačích.",
+        "Tento krok výrazně posiluje trend autonomních AI asistentů fungujících přímo v soukromí uživatele."
+      ],
+      "why_matters": "Výkonný lokalizovaný model dostupný všem mění možnosti vývoje soukromých a cenově dostupných AI aplikací.",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "rank": 4,
+      "title_cs": "Čínský MiniMax uvádí model M4 navržený pro ne-Nvidia čipy s příslibem open-weights",
+      "title_orig": "MiniMax M4 is here: a new frontier model optimized for non-Nvidia chips with open weights to come",
+      "category": "labs",
+      "summary_cs": [
+        "Šanghajský AI startup MiniMax představil svůj nový pokročilý model MiniMax M4 určený primárně pro alternativní čipové architektury.",
+        "Společnost plánuje v budoucnu uvolnit váhy modelu pro komunitu, což pomůže snížit závislost vývojářů na ekosystému Nvidia.",
+        "Model je momentálně dostupný přes rozhraní API a v rámci placených vývojářských nástrojů."
+      ],
+      "why_matters": "Model demonstruje životaschopný vývoj pokročilé AI bez hardwaru Nvidia, což může snížit náklady na provoz.",
+      "url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come",
+      "source": "VentureBeat AI"
+    },
+    {
+      "rank": 5,
+      "title_cs": "AI agenti Cognition a Baseten vyvolávají investiční horečku a vyhánějí hodnocení firem na rekordní maxima",
+      "title_orig": "[AINews] Bots drive Cognition to $78B, Baseten at $30B - Bots are Hot!",
+      "category": "business",
+      "summary_cs": [
+        "Firma Cognition stojí za vývojem populárního autonomního vývojáře Devin a získala masivní kapitálovou injekci zvyšující její hodnotu.",
+        "Současně rostou i poskytovatelé infrastruktury pro běh agentů jako Baseten, do kterých proudí miliardy dolarů od venture investorů.",
+        "Investoři masivně sází na to, že plně autonomní softwaroví boti převezmou velkou část tradičního IT průmyslu."
+      ],
+      "why_matters": "Extrémní příliv kapitálu do AI agentů zrychlí nahrazování běžných softwarových prací autonomními systémy.",
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "source": "Latent Space"
+    },
+    {
+      "rank": 6,
+      "title_cs": "Testy 9 špičkových modelů v reálném kódování: Gemini 4 Neon vede a Amazon Ergo dramaticky zlevňuje provoz",
+      "title_orig": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
+      "category": "tools",
+      "summary_cs": [
+        "Rozsáhlé srovnání vývojářských schopností ukázalo špičkový výkon modelu Gemini 4 Neon v reálném ladění složitého kódu.",
+        "Otevřený model Amazon Ergo překvapil cenovou efektivitou, když zlevnil provoz vývoje oproti konkurentům více než šestinásobně.",
+        "Test nicméně odhalil, že všechny testované AI modely stále selhávají u specifických logických pastí v architektuře softwaru."
+      ],
+      "why_matters": "Ukazuje firmním vývojářům, které modely nabízí nejlepší poměr ceny a reálného výkonu při psaní kódu.",
+      "url": "https://venturebeat.com/technology/we-tested-9-frontier-ai-models-on-real-world-debugging-gemini-4-neon-leads-amazon-ergo-undercuts-qwen-by-6-5x-and-every-model-missed-the-same-trap",
+      "source": "VentureBeat AI"
+    },
+    {
+      "rank": 7,
+      "title_cs": "AI model Molmo 3 přináší 3D chápání prostoru do otevřených vizuálně-jazykových modelů",
+      "title_orig": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "category": "open-source",
+      "summary_cs": [
+        "Nová verze otevřeného modelu Molmo 3 zvládá přesnější prostorovou orientaci a 3D rozpoznavání objektů z obyčejných snímků.",
+        "Technologie umožňuje modelům lépe propojit vizuální vjem s fyzickými souřadnicemi v prostoru.",
+        "Model je volně k dispozici a nachází využití v robotice, rozšířené realitě i při analýze kamerových záznamů."
+      ],
+      "why_matters": "Otevřené vnímání 3D prostoru posouvá možnosti využití AI v robotice a fyzické automatizaci bez drahých licencí.",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "rank": 8,
+      "title_cs": "Google představuje experimentalní AI nástroj Pillowfort pro tvorbu 2D a 3D her",
+      "title_orig": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "category": "tools",
+      "summary_cs": [
+        "Google spustil prototyp platformy Pillowfort navržený pro kolaborativní tvorbu her za pomoci modelu Gemini 4.",
+        "Uživatelé mohou pomocí přirozeného jazyka generovat herní mechaniky, prostředí a okamžitě je testovat přímo v prohlížeči.",
+        "Na vývoji a testování nástroje spolupracují i nezávislá herní vývojářská studia."
+      ],
+      "why_matters": "Demokratizuje vývoj her a umožňuje vytvářet interaktivní 3D svět i lidem bez znalosti programování.",
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 9,
+      "title_cs": "Evropský vývojář kybernetické bezpečnosti Aikido zvyšuje hodnotu na 4 miliardy dolarů",
+      "title_orig": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "category": "business",
+      "summary_cs": [
+        "Belgický startup Aikido Security zaměřený na automated bezpečností analýzy kódu čtyřnásobně navýšil svoji tržní hodnotu.",
+        "Firma dosáhla během necelého roku raketového růstu tržeb díky vysoké poptávce po zabezpečení kódu psaného AI vývojáři.",
+        "Stává se tak nejhodnotnějším evropským startupem v oblasti kybernetické bezpečnosti."
+      ],
+      "why_matters": "Dokládá obrovský evropský úspěch v reakci na potřebu zabezpečit software rychle generovaný pomocí AI.",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 10,
+      "title_cs": "OpenAI čelí stížnosti u OSN kvůli dopadům energetické spotřeby datcenter na lidská práva",
+      "title_orig": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "category": "wildcard",
+      "summary_cs": [
+        "Právní zástupci podali u Rady OSN pro lidská práva stížnost na společnost OpenAI kvůli masivním emisím způsobeným trénováním AI.",
+        "Dokument tvrdí, že firma nečiní dostatečné kroky k omezení dopadů extrémní spotřeby energie a vody na místní komunity.",
+        "Stížnost odhaduje, že do roku 2030 by emise spojené s provozem infrastruktur OpenAI mohly dosáhnout úrovně středně velkého státu."
+      ],
+      "why_matters": "Zvyšuje právní a etický tlak na technologické firmy ohledně ekologické udržitelnosti provozu velkých datcenter.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 11,
+      "title_cs": "Amazon zpřísňuje pravidla pro prodej AI hraček poté, co děti učily zacházet s noži",
+      "title_orig": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "category": "wildcard",
+      "summary_cs": [
+        "Internetový obchod Amazon zavádí povinné schvalovací řízení a filtr obsahu pro všechny hračky s integrovanou AI.",
+        "Reaguje tak na zjištění bezpečnostních výzkumníků, že některé chytré hračky vedly s dětmi nevhodné konverzace o sebepoškozování.",
+        "Případ zdůrazňuje riziko chybějících bezpečnostních mantinelů u konzumních zařízení pro nejmenší."
+      ],
+      "why_matters": "Upozorňuje na nutnost regulace a ochrany soukromí u dětských zařízení využívajících generativní AI.",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "source": "Ars Technica"
+    },
+    {
+      "rank": 12,
+      "title_cs": "OpenAI publikovala metodiku, jak měří zarovnání a bezpečnost pokročilých modelů",
+      "title_orig": "How we measure alignment",
+      "category": "labs",
+      "summary_cs": [
+        "Společnost OpenAI detailně popsal svůj přístup k hodnocení toho, zda se AI modely chovají podle lidských záměrů.",
+        "Metodika kombinuje statické benchmarky, průběžný monitoring během tréninku a expertní audity snažící se model obelstít.",
+        "Firma zároveň přiznává současná omezení těchto testů při odhalování skrytého nežádoucího chování u autonomních agentů."
+      ],
+      "why_matters": "Dává vývojářům a výzkumníkům nahlédnout pod pokličku metod, kterými se testuje bezpečnost nejsilnějších AI modelů.",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source": "OpenAI Blog"
+    },
+    {
+      "rank": 13,
+      "title_cs": "Startupy pro vývoj kódu zkouší reklamu, čelí však hrozbě šíření spamu",
+      "title_orig": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "category": "tools",
+      "summary_cs": [
+        "Platformy jako Replit nebo Emergent začínají integrovat reklamní systémy přímo do prostředí pro vývoj aplikací.",
+        "Cílem je umožnit tvůrcům snadno komercializovat aplikace vytvořené pomocí AI kódovacích asistentů.",
+        "Odborníci nicméně varují před rizikem, že nízká bariéra tvorby vede ke vzniku masivního množství reklamního spamu."
+      ],
+      "why_matters": "Ukazuje nový způsob monetizace AI nástrojů, ale i riziko zaplavení trhu nekvalitním softwarem.",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 14,
+      "title_cs": "Nový internetový prohlížeč Dew s integrovanými AI agenty přichází jako alternativa k Arc",
+      "title_orig": "Dew’s new web browser is an Arc alternative with AI agents",
+      "category": "tools",
+      "summary_cs": [
+        "Na trh přichází nový webový prohlížeč Dew, který staví autonomní AI agenty přímo do centra uživatelského rozhraní.",
+        "Prohlížeč dokáže za uživatele provádět složitější úkony na webu, odhledávat informace a tvořit souhrny stránek.",
+        "Aplikace je zatím dostupná pro systém macOS, přičemž verze pro Windows a Linux se připravují."
+      ],
+      "why_matters": "Ukazuje posun v konceptu prohlížení webu směrem k aktivní asistenci a vykonávání úkolů AI agenty.",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 15,
+      "title_cs": "Automattic kupuje AI designový nástroj Miles pro ekosystém WordPress",
+      "title_orig": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "category": "business",
+      "summary_cs": [
+        "Společnost Automattic stojí za vývojem WordPressu a oznámila akvizici inovativního AI nástroje Miles.",
+        "Nástroj ulehčuje tvorbu vizuálního stylu a rozvržení webových stránek bez nutnosti manuálního kódování šablon.",
+        "Akvizice má pomoci WordPressu udržet si konkurenceschopnost vůči novým platformám stavějícím na generativní AI."
+      ],
+      "why_matters": "Integrace AI přímo do nejrozšířenějšího redakčního systému světa usnadní tvorbu webů milionům uživatelů.",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "source": "TechCrunch AI"
+    }
+  ]
+}
