@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T05:02:01.553908+00:00",
+  "generated_at": "2026-12-05T13:19:09.435225+00:00",
   "date": "2026-12-05",
-  "article_count_unique": 145,
-  "article_count_raw": 145,
+  "article_count_unique": 144,
+  "article_count_raw": 144,
   "source_stats": [
     {
       "source_id": "techcrunch_ai",
@@ -25,8 +25,8 @@
     {
       "source_id": "mit_tech_review",
       "status": "ok",
-      "count": 6,
-      "raw_count": 6
+      "count": 5,
+      "raw_count": 5
     },
     {
       "source_id": "wired_ai",
@@ -60,9 +60,9 @@
     },
     {
       "source_id": "microsoft_ai",
-      "status": "error",
-      "error": "RuntimeError: Feed parse error: <unknown>:8:18: undefined entity",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "raw_count": 0
     },
     {
       "source_id": "huggingface_blog",
@@ -144,9 +144,9 @@
     },
     {
       "source_id": "arxiv_cs_lg",
-      "status": "error",
-      "error": "RuntimeError: Feed parse error: <unknown>:2:0: syntax error",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "raw_count": 0
     },
     {
       "source_id": "hackernews_ai",
@@ -164,7 +164,7 @@
       "source_id": "lupa_cz",
       "status": "ok",
       "count": 5,
-      "raw_count": 12
+      "raw_count": 9
     },
     {
       "source_id": "czechcrunch",
@@ -174,6 +174,54 @@
     }
   ],
   "articles": [
+    {
+      "id": "e1da2caa393ecf8c",
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "published_at": "2026-12-05T13:00:00+00:00",
+      "author": "Lily Hay Newman",
+      "summary_raw": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+      "hero_image": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/master/pass/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "17a68fbf679cc974",
+      "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+      "published_at": "2026-12-05T12:00:40+00:00",
+      "author": "Jason Parham, wired.com",
+      "summary_raw": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "55dbc19a93b50d38",
+      "title": "Z premianta otloukánek, OpenAI zaostává. Byznys někdejšího hegemona je i za jeho vlastním očekáváním",
+      "url": "https://cc.cz/z-premianta-otloukanek-openai-zaostava-byznys-nekdejsiho-hegemona-je-i-za-jeho-vlastnim-ocekavanim/",
+      "published_at": "2026-12-05T06:22:30+00:00",
+      "author": "Luboš Kreč",
+      "summary_raw": "Tvůrce ChatGPT zakončil listopad s ročními tržbami 50 miliard dolarů, tedy pětinu pod plánem. Akcie čipových a cloudových firem reagovaly poklesem. Článek Z premianta otloukánek, OpenAI zaostává. Byznys někdejšího hegemona je i za jeho vlastním očekáváním se nejdříve objevil na CzechCrunch .",
+      "hero_image": "https://cc.cz/wp-content/uploads/2025/10/sam-altman-mvp-815x509.jpg",
+      "source_id": "czechcrunch",
+      "source_name": "CzechCrunch",
+      "category": "cz"
+    },
+    {
+      "id": "6152d82f9ebb2062",
+      "title": "Quoting Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "published_at": "2026-12-05T06:14:18+00:00",
+      "author": "",
+      "summary_raw": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff. &mdash; Lawrence Lessig , Against AI-shaming Tags: lawrence-lessig , ai-ethics , ai",
+      "hero_image": null,
+      "source_id": "simonw",
+      "source_name": "Simon Willison's Weblog",
+      "category": "commentary"
+    },
     {
       "id": "bd2e655381ac347a",
       "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
@@ -679,18 +727,6 @@
       "category": "cz"
     },
     {
-      "id": "9c9e6ccf449ff3c6",
-      "title": "PetCenter miliardáře Chrenka pálil skoro milion denně. Chci ho dostat do plusu a prodat, říká nový majitel",
-      "url": "https://cc.cz/petcenter-miliardare-chrenka-palil-skoro-milion-denne-chci-ho-dostat-do-plusu-a-prodat-rika-novy-majitel/",
-      "published_at": "2026-12-04T05:22:47+00:00",
-      "author": "Filip Magalhães",
-      "summary_raw": "Zavírá pobočky, vyjednává levnější nájmy a práci celých oddělení svěřuje umělé inteligenci. Síť obchodů PetCenter chce odvrátit hrozbu insolvence. Článek PetCenter miliardáře Chrenka pálil skoro milion denně. Chci ho dostat do plusu a prodat, říká nový majitel se nejdříve objevil na CzechCrunch .",
-      "hero_image": "https://cc.cz/wp-content/uploads/2026/11/petcenter-8-815x509.jpg",
-      "source_id": "czechcrunch",
-      "source_name": "CzechCrunch",
-      "category": "cz"
-    },
-    {
       "id": "2e23495f7e659b1d",
       "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
       "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
@@ -955,18 +991,6 @@
       "category": "news"
     },
     {
-      "id": "82a167474305413d",
-      "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
-      "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
-      "published_at": "2026-12-03T19:50:34+00:00",
-      "author": "Jeremy Hsu",
-      "summary_raw": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
-      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ukraine-robot-with-baby-1152x648.jpg",
-      "source_id": "arstechnica",
-      "source_name": "Ars Technica",
-      "category": "news"
-    },
-    {
       "id": "654d58139b0934f5",
       "title": "MiniMax M4 is here: a new frontier model optimized for non-Nvidia chips with open weights to come",
       "url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come",
@@ -1183,18 +1207,6 @@
       "category": "labs"
     },
     {
-      "id": "e1b559642caa79bb",
-      "title": "The Download: A renewables power couple and encryption alarm bells",
-      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
-      "published_at": "2026-12-03T13:10:00+00:00",
-      "author": "Thomas Macaulay",
-      "summary_raw": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly,&#8230;",
-      "hero_image": "https://wp.technologyreview.com/wp-content/uploads/2026/05/Hatch_2.jpg?w=840",
-      "source_id": "mit_tech_review",
-      "source_name": "MIT Technology Review",
-      "category": "news"
-    },
-    {
       "id": "dea2a572bd394424",
       "title": "How we measure alignment",
       "url": "https://openai.com/index/how-we-measure-alignment",
@@ -1205,18 +1217,6 @@
       "source_id": "openai_blog",
       "source_name": "OpenAI Blog",
       "category": "labs"
-    },
-    {
-      "id": "6e9fab2842449600",
-      "title": "The Jensen Huang Scandal Has Only Gotten Worse",
-      "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
-      "published_at": "2026-12-03T10:00:00+00:00",
-      "author": "Caroline Haskins",
-      "summary_raw": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
-      "hero_image": "https://media.wired.com/photos/6b105c7d70d2e875a96f97b3/master/pass/Damning-Allegations-Against-Jensen-Business-2307762019.jpg",
-      "source_id": "wired_ai",
-      "source_name": "Wired AI",
-      "category": "news"
     },
     {
       "id": "f97a3e99429621f7",
@@ -1240,18 +1240,6 @@
       "hero_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d0b6b3b8-5315-420a-8a9d-2e7ca5dc0e21/image.png?t=1796277360",
       "source_id": "latent_space",
       "source_name": "Latent Space",
-      "category": "commentary"
-    },
-    {
-      "id": "b28e861afd2a5078",
-      "title": "Quoting Matthew Prince",
-      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-      "published_at": "2026-12-03T05:06:41+00:00",
-      "author": "",
-      "summary_raw": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. &mdash; Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple , anthropic , encryption , openai , oracle , microsoft , security , google , ai-security-research , amazon , cloudflare",
-      "hero_image": null,
-      "source_id": "simonw",
-      "source_name": "Simon Willison's Weblog",
       "category": "commentary"
     },
     {
