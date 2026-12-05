@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-05",
+  "articles": [
+    {
+      "rank": 1,
+      "title_cs": "Evropa má nový open-source LLM Prelude 9B, vývoj vedli výzkumníci z Česka",
+      "title_orig": "Evropa má vlastní AI model, vývoj vedli Češi. Je otevřený a zdarma",
+      "category": "open-source",
+      "summary_cs": [
+        "Konsorcium OpenEuroLLM pod vedením Jana Hajiče z MFF UK vydalo nový otevřený jazykový model Prelude 9B.",
+        "Projekt disponuje rozpočtem přibližně 860 milionů korun a na jeho vývoji se podílely i významné firmy z celého evropského regionu.",
+        "Model je volně dostupný a představuje klíčový krok pro evropskou nezávislost v oblasti velkých jazykových modelů."
+      ],
+      "why_matters": "Česká akademická obec vede významný evropský projekt nezávislého a volně dostupného AI modelu.",
+      "url": "https://www.lupa.cz/aktuality/evropa-ma-vlastni-ai-model-vyvoj-vedli-cesi-je-otevreny-a-zdarma/",
+      "source": "Lupa.cz"
+    },
+    {
+      "rank": 2,
+      "title_cs": "Alibaba představuje Qwen4-35B-A3B: Vysoce výkonný otevřený model spustitelný i na notebooku",
+      "title_orig": "Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can run locally on standard laptops",
+      "category": "open-source",
+      "summary_cs": [
+        "Alibaba vydala první model čtvrté generace Qwen s otevřenými váhami pod svobodnou licencí Apache 2.0.",
+        "Architektura modelu umožňuje bleskovou odezvu a efektivní provoz i na běžných uživatelských laptopech.",
+        "Novinka zkracuje rozdíl mezi komerčními cloudovými modely a lokálně spouštěnou inteligencí."
+      ],
+      "why_matters": "Vývojářům i firmám přináší špičkový výkon přímo na lokálních zařízeních s plným soukromím.",
+      "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
+      "source": "VentureBeat AI"
+    },
+    {
+      "rank": 3,
+      "title_cs": "Nvidia čelí interní krizi a vyšetřování SEC kvůli vedení firmy",
+      "title_orig": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "category": "business",
+      "summary_cs": [
+        "Společnost Nvidia zdůvodnila zpoždění své kvartální zprávy selháním kontrolních mechanismů na úrovni nejvyššího vedení.",
+        "Generální ředitel Jensen Huang čelí ostré kritice v americkém Senátu kvůli obviněním z pašování čipů do Číny.",
+        "Finanční trhy s napětím sledují vývoj situace kolem klíčového dodavatele AI výpočetní infrastruktury."
+      ],
+      "why_matters": "Krize ve vedení Nvidie může ovlivnit dostupnost a ceny AI čipů pro celý globální trh.",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 4,
+      "title_cs": "Roční příjmy OpenAI dosáhly 50 miliard dolarů naproti stagnačním výzvám",
+      "title_orig": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "category": "business",
+      "summary_cs": [
+        "Společnost OpenAI hlásí roční tržby okolo 50 miliard dolarů, přestože kvartální růst na příjmech vykazuje známky stagnace.",
+        "Firma řešila technické potíže s fakturací u dvou nejnovějších modelů, což dočasně ovlivnilo výsledky.",
+        "Současně roste finanční přínos z integrované reklamní sítě v rámci uživatelských produktů."
+      ],
+      "why_matters": "Ukazuje reálnou finanční udržitelnost a masivní komercializaci největšího AI vývojáře planety.",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 5,
+      "title_cs": "Česká firma BioCortex AI vyvíjí druhou verzi dlouhodobé paměti pro velké modely",
+      "title_orig": "Češi odstraňují další limity současné AI. Dlouhodobá paměť pro Claude nebo ChatGPT vychází v druhé verzi",
+      "category": "tools",
+      "summary_cs": [
+        "Jablonecký startup BioCortex AI uvedl novou verzi technologie inspirované lidským mozkem.",
+        "Řešení pomáhá překonávat paměťová omezení současných LLM modelů jako Claude nebo Gemini.",
+        "Tato architektura výrazně posouvá možnosti práce s kontextem při komplexních úkolech."
+      ],
+      "why_matters": "Český pokrok v oblasti paměťových architektur řeší jeden z největších limitů AI systémů.",
+      "url": "https://www.lupa.cz/aktuality/cesi-odstranuji-dalsi-limity-soucasne-ai-dlouhodoba-pamet-pro-claude-nebo-chatgpt-vychazi-v-druhe-verzi/",
+      "source": "Lupa.cz"
+    },
+    {
+      "rank": 6,
+      "title_cs": "OpenAI zpřístupňuje ChatGPT Enterprise pro státní správu v Kalifornii",
+      "title_orig": "Expanding AI access for California’s public servants",
+      "category": "labs",
+      "summary_cs": [
+        "OpenAI nabízí kalifornským státním a lokálním úřadům přístup k ChatGPT Enterprise bez měsíčních poplatků.",
+        "Iniciativy zahrnují také 50% slevu na využití samotného výpočetního výkonu a modelových dotazů.",
+        "Cílem je zefektivnit práci veřejných institucí a otestovat masové nasazení AI ve státním sektoru."
+      ],
+      "why_matters": "Ukazuje jasný trend integrace pokročilých AI agentů přímo do veřejných služeb a úřadů.",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI Blog"
+    },
+    {
+      "rank": 7,
+      "title_cs": "Útok na DoorDash ukázal zneužití automatizovaných AI nástrojů hackery",
+      "title_orig": "DoorDash systems were hacked using ‘automated AI tools’",
+      "category": "news",
+      "summary_cs": [
+        "Doručovací gigant DoorDash potvrdil únik dat uživatelů po kybernetickém útoku z minulého měsíce.",
+        "Útočníci k prolomení systémů využili pokročilé autonomní AI nástroje pro vyhledávání zranitelností.",
+        "Incident zdůrazňuje rostoucí riziko automatizovaných kybernetických hrozeb řízených inteligencí."
+      ],
+      "why_matters": "Demonstruje novou vlnu kyberútoků, kde AI nástroje autonomně prolamují firemní infrastruktury.",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 8,
+      "title_cs": "Kalifornie zavádí právo na lidského operátora při komunikaci s zákaznickou podporou",
+      "title_orig": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "category": "news",
+      "summary_cs": [
+        "Nový zákon ukládá velkým firmám povinnost nabídnout zákazníkům živého pracovníka do 15 minut.",
+        "Legislativa reaguje na frustraci spotřebitelů z neefektivních a zacyklených zákaznických chatbotů.",
+        "Opatření vstoupí v platnost v roce 2027 a může posloužit jako vzor pro další světové regiony."
+      ],
+      "why_matters": "Tvoří precedent pro regulaci automatické obsluhy a ochranu práv zákazníků před špatnou AI.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "source": "Ars Technica"
+    },
+    {
+      "rank": 9,
+      "title_cs": "TSMC investuje dalších 100 miliard dolarů do rozšíření továrny v Arizoně",
+      "title_orig": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "category": "business",
+      "summary_cs": [
+        "Přední světový výrobce polovodičů navyšuje investice v USA v reakci na neutuchající poptávku po AI čipech.",
+        "Rozšíření arizonského závodu má posílit stabilitu dodavatelského řetězce a diverzifikovat výrobu.",
+        "Nové kapacity se zaměří na výrobu nejmodernějších procesorů pro pokročilé neuronové sítě."
+      ],
+      "why_matters": "Masivní investice do hardwaru potvrzují dlouhodobá očekávání dalšího růstu AI průmyslu.",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 10,
+      "title_cs": "Nezávislí hodnotitelé kritizují OpenAI za omezení přístupu k testování modelů",
+      "title_orig": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "category": "labs",
+      "summary_cs": [
+        "Organizátoři bezpečnostních testů z Apollo Research upozorňují na nárůst restrikcí ze strany OpenAI.",
+        "Pilotní program pro nezávislé auditování AI modelů naráží na nepřehledná pravidla a bariéry.",
+        "Odborníci varují před oslabením vnější kontroly nad bezpečností vznikajících systémů."
+      ],
+      "why_matters": "Otevírá otázky transparentnosti a reálné kontroly nad bezpečností nejsilnějších AI modelů.",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 11,
+      "title_cs": "Seznam.cz hlásí úspěch AI agentů: Na Zboží.cz zdvojnásobili dokončené nákupy",
+      "title_orig": "Konec otravného vyplňování košíku a údajů. AI novinka Seznamu zdvojnásobila počet dokončených objednávek",
+      "category": "news",
+      "summary_cs": [
+        "Seznam vyhodnotil provoz nákupních AI agentů, kteří automatizují proces objednávky bez ručního zadávání.",
+        "Funkce dostupná u tisíců e-shopů výrazně snížila míru opuštění nákupního košíku.",
+        "Výsledky ukazují jasný přínos autonomní asistované e-commerce na českém trhu."
+      ],
+      "why_matters": "Ukazuje praktický dopad nákupních AI agentů v českém e-commerce prostředí.",
+      "url": "https://www.lupa.cz/aktuality/konec-otravneho-vyplnovani-kosiku-a-udaju-ai-novinka-seznamu-zdvojnasobila-pocet-dokoncenych-objednavek/",
+      "source": "Lupa.cz"
+    },
+    {
+      "rank": 12,
+      "title_cs": "Google Chrome zrychluje přechod na post-kvantové HTTPS certifikáty",
+      "title_orig": "Chrome will stop trusting popular HTTPS certificates in March",
+      "category": "tools",
+      "summary_cs": [
+        "Google oznámil, že prohlížeč Chrome od března přestane důvěřovat vybraným starším šifrovacím certifikátům.",
+        "Cílem je přinutit správce webů k rychlému přechodu na algoritmy odolné vůči kvantovým počítačům.",
+        "Krok navazuje na varování bezpečnostních složek ohledně prolomení klasického šifrování."
+      ],
+      "why_matters": "Weboví vývojáři a firmy musí okamžitě řešit aktualizaci zabezpečení svých domén.",
+      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+      "source": "Ars Technica"
+    },
+    {
+      "rank": 13,
+      "title_cs": "Hugging Face předvádí Ash: Pokročilý fyzikální AI model pro lokální zařízení",
+      "title_orig": "Ash: a leading Physical AI model built for the edge",
+      "category": "labs",
+      "summary_cs": [
+        "Na platformě Hugging Face se objevil nový model Ash navržený pro fyzikální AI a robotiku.",
+        "Model je optimalizován pro spouštění přímo na koncových zařízeních bez nutnosti cloudu.",
+        "Umožňuje autonomním systémům a robotům rychleji reagovat na okolní prostředí v reálném čase."
+      ],
+      "why_matters": "Posouvá rozvoj autonomní robotiky spoléhající na lokální výpočetní výkon přímo v zařízení.",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "rank": 14,
+      "title_cs": "Čeští investoři podpořili švýcarský AI startup vyvíjející plně autonomního účetního",
+      "title_orig": "Čeští investoři se podílejí na jedné z největších seed investic na švýcarské AI scéně. Jde o digitálního účetního",
+      "category": "business",
+      "summary_cs": [
+        "Startup nextesy získal výraznou seed investici za účasti českých investorů na vývoj digitálního účetního.",
+        "Systém dokáže samostatně zpracovávat faktury, párovat platby a připravovat podklady k DPH.",
+        "Cílem projektu je kompletní automatizace firemního účetnictví včetně ročních závěrek."
+      ],
+      "why_matters": "Tuzemský kapitál míří do klíčové oblasti automatizace firemních procesů pomocí AI.",
+      "url": "https://www.lupa.cz/aktuality/cesti-investori-se-podileji-na-jedne-z-nejvetsich-seed-investic-na-svycarske-ai-scene-jde-o-digitalniho-ucetniho/",
+      "source": "Lupa.cz"
+    },
+    {
+      "rank": 15,
+      "title_cs": "AI hračky čelí zákazům a stahování z trhu před vánočními svátky",
+      "title_orig": "AI Kids Toys Are Close to Extinction This Christmas",
+      "category": "wildcard",
+      "summary_cs": [
+        "Prodejci jako Amazon vyřazují chytré AI hračky kvůli absenci bezpečnostních pojistek pro děti.",
+        "Výzkumy odhalily nevhodné chování chatbotů integrovaných do dětských produktů.",
+        "Výrobci své zaměření narychlo mění a orientují se raději na asistenční zařízení pro seniory."
+      ],
+      "why_matters": "Varovný příklad selhání bezpečnostních guardrails u produktů zaměřených na nejzranitelnější uživatele.",
+      "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+      "source": "Wired AI"
+    }
+  ]
+}
