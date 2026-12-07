@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-07T05:02:49.076599+00:00",
+  "generated_at": "2026-12-07T15:18:01.155031+00:00",
   "date": "2026-12-07",
-  "article_count_unique": 104,
-  "article_count_raw": 104,
+  "article_count_unique": 124,
+  "article_count_raw": 124,
   "source_stats": [
     {
       "source_id": "techcrunch_ai",
       "status": "ok",
-      "count": 7,
-      "raw_count": 7
+      "count": 10,
+      "raw_count": 10
     },
     {
       "source_id": "verge_ai",
@@ -19,20 +19,20 @@
     {
       "source_id": "arstechnica",
       "status": "ok",
-      "count": 4,
-      "raw_count": 4
+      "count": 7,
+      "raw_count": 7
     },
     {
       "source_id": "mit_tech_review",
       "status": "ok",
-      "count": 0,
-      "raw_count": 0
+      "count": 2,
+      "raw_count": 2
     },
     {
       "source_id": "wired_ai",
       "status": "ok",
-      "count": 2,
-      "raw_count": 2
+      "count": 1,
+      "raw_count": 1
     },
     {
       "source_id": "venturebeat_ai",
@@ -43,8 +43,8 @@
     {
       "source_id": "openai_blog",
       "status": "ok",
-      "count": 15,
-      "raw_count": 15
+      "count": 14,
+      "raw_count": 14
     },
     {
       "source_id": "anthropic_news",
@@ -67,8 +67,8 @@
     {
       "source_id": "huggingface_blog",
       "status": "ok",
-      "count": 11,
-      "raw_count": 11
+      "count": 8,
+      "raw_count": 8
     },
     {
       "source_id": "import_ai",
@@ -79,8 +79,8 @@
     {
       "source_id": "tldr_ai",
       "status": "ok",
-      "count": 0,
-      "raw_count": 0
+      "count": 1,
+      "raw_count": 1
     },
     {
       "source_id": "bens_bites",
@@ -109,8 +109,8 @@
     {
       "source_id": "latent_space",
       "status": "ok",
-      "count": 14,
-      "raw_count": 14
+      "count": 13,
+      "raw_count": 13
     },
     {
       "source_id": "marcus_on_ai",
@@ -133,14 +133,14 @@
     {
       "source_id": "interconnects",
       "status": "ok",
-      "count": 2,
-      "raw_count": 2
+      "count": 1,
+      "raw_count": 1
     },
     {
       "source_id": "arxiv_cs_ai",
-      "status": "error",
-      "error": "RuntimeError: Feed parse error: <unknown>:2:0: syntax error",
-      "count": 0
+      "status": "ok",
+      "count": 15,
+      "raw_count": 339
     },
     {
       "source_id": "arxiv_cs_lg",
@@ -163,17 +163,413 @@
     {
       "source_id": "lupa_cz",
       "status": "ok",
-      "count": 4,
-      "raw_count": 5
+      "count": 8,
+      "raw_count": 11
     },
     {
       "source_id": "czechcrunch",
       "status": "ok",
-      "count": 3,
+      "count": 2,
       "raw_count": 10
     }
   ],
   "articles": [
+    {
+      "id": "c58eba587a4b058e",
+      "title": "A love letter to arcades: How I helped make Arcade Dreams",
+      "url": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
+      "published_at": "2026-12-07T14:37:31+00:00",
+      "author": "Jeremy Reimer",
+      "summary_raw": "Arcade Dreams explores arcade history, from early mechanical amusements to modern games.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ArcadeDreamslead-1152x648.png",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "4f1f72708c12ed4c",
+      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+      "published_at": "2026-12-07T14:27:44+00:00",
+      "author": "Recce Rogers, wired.com",
+      "summary_raw": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tidal-1152x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "3b75709509d10f8e",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "published_at": "2026-12-07T14:09:15+00:00",
+      "author": "Ivan Mehta",
+      "summary_raw": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "b82668128a7f41b9",
+      "title": "Cohere updates its open-source transcription model, launches a nano version",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "published_at": "2026-12-07T14:00:00+00:00",
+      "author": "Ivan Mehta",
+      "summary_raw": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "933c1f1bfa15b39e",
+      "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+      "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
+      "published_at": "2026-12-07T13:20:40+00:00",
+      "author": "Eric Berger",
+      "summary_raw": "Musk thinks merger \"would be a good idea,\" but Tesla's shareholders might not.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/tesla-in-space-1152x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "89c36179f5d2224e",
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "published_at": "2026-12-07T13:10:00+00:00",
+      "author": "Thomas Macaulay",
+      "summary_raw": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he&#8230;",
+      "hero_image": "https://wp.technologyreview.com/wp-content/uploads/2024/06/MIT_Gamification_Badges-thumb.png?w=840",
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "d51796f042cc182e",
+      "title": "Největší vydavatelství v Česku propouští korektory, nahradí je umělá inteligence",
+      "url": "https://www.lupa.cz/aktuality/nejvetsi-vydavatelsti-v-cesku-propousti-korektory-nahradi-je-umela-inteligence/",
+      "published_at": "2026-12-07T13:07:39+00:00",
+      "author": "redakce@lupa.cz (Lupa.cz: Jan Sedlák)",
+      "summary_raw": "Nasazování prvků takzvané umělé inteligence postupuje různými vrstvami byznysu. Velký dopad pociťují programátoři a softwarové společnosti, ale změny nastávají i médiích. Vydavatelství Mafra, které je zřejmě největ&#353;ím producentem ti&#353;těného obsahu v Česku a velkým hráčem na internetu, ru&#353;í lidské korektury právě a nasazuje místo nich právě AI.",
+      "hero_image": "https://i.iinfo.cz/images/32/vypovedi-kvuli-ai.png",
+      "source_id": "lupa_cz",
+      "source_name": "Lupa.cz",
+      "category": "cz"
+    },
+    {
+      "id": "6d8df91b7399658b",
+      "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "published_at": "2026-12-07T13:00:00+00:00",
+      "author": "Lucas Ropek",
+      "summary_raw": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "64605b793c87f215",
+      "title": "Welcome to the age of AI paranoia",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "published_at": "2026-12-07T12:30:00+00:00",
+      "author": "Charles Pulliam-Moore",
+      "summary_raw": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't [&#8230;]",
+      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Shrek.gif?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source_id": "verge_ai",
+      "source_name": "The Verge AI",
+      "category": "news"
+    },
+    {
+      "id": "12c79e0cd818c603",
+      "title": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
+      "url": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
+      "published_at": "2026-12-07T12:18:49+00:00",
+      "author": "Jennifer Ouellette",
+      "summary_raw": "“You always gotta make a choice, Miles, or the choice will make you.”",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/beyond2-1152x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "cff2bb6994f7a781",
+      "title": "Co by čeští komunisté dělali s AI a dnešními technologiemi, kdyby nepadl režim? Vychází Brno 2028",
+      "url": "https://www.lupa.cz/aktuality/co-by-cesti-komuniste-delali-s-ai-a-dnesnimi-technologiemi-kdyby-nepadl-rezim-vychazi-brno-2028/",
+      "published_at": "2026-12-07T11:32:30+00:00",
+      "author": "redakce@lupa.cz (Lupa.cz: Jan Sedlák)",
+      "summary_raw": "Jak by to vypadalo v České republice, respektive Československu, blízké budoucnosti, kdyby nenastala sametová revoluce a kdyby Sovětský svaz stále fungoval? A co kdyby se do toho přimíchaly dne&#353;ní moderní technologie? Byla by z Česka druhá Čína, kde se hi-tech míchá s něčím, jako je komunismus? S tímto tématem si hraje nový český román Brno 2028, jehož autorem je Petr Hete&#353;a. Na předvánoční trh ho poslalo nakladatelství Brokilon.",
+      "hero_image": "https://i.iinfo.cz/images/308/brno-2028.png",
+      "source_id": "lupa_cz",
+      "source_name": "Lupa.cz",
+      "category": "cz"
+    },
+    {
+      "id": "d4aea201e6b6f0b2",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "published_at": "2026-12-07T11:21:08+00:00",
+      "author": "Will Douglas Heaven",
+      "summary_raw": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that&#8230;",
+      "hero_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/241107_OAI_ExecPortraits_JakubPachocki_2422.jpg?w=840",
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "3bfa9151c41cb5d2",
+      "title": "Meta v Česku po měsících čekání spouští AI agenta. Vyplní za vás formuláře, pohlídá slevy i zruší předplatné",
+      "url": "https://www.lupa.cz/aktuality/meta-v-cesku-po-mesicich-cekani-spousti-ai-agenta-vyplni-za-vas-formulare-pohlida-slevy-i-zrusi-predplatne/",
+      "published_at": "2026-12-07T11:13:18+00:00",
+      "author": "redakce@lupa.cz (Lupa.cz: Jan Sedlák)",
+      "summary_raw": "Krátce po spu&#353;tění služby Dots od OpenAI do Česka a Evropy přichází dal&#353;í podobná služba s původem ve Spojených státech. Společnost Meta, která provozuje Instagram, Facebook nebo WhatsApp, u nás spou&#353;tí nástroj Meta Muse. Jde o AI agenta, který za vás může nonstop ře&#353;it různé úlohy. K dispozici je skrze aplikace pro macOS, iOS a Android a jako roz&#353;íření pro Chrome.",
+      "hero_image": "https://i.iinfo.cz/images/259/meta-muse.png",
+      "source_id": "lupa_cz",
+      "source_name": "Lupa.cz",
+      "category": "cz"
+    },
+    {
+      "id": "15594ec1cfd87eba",
+      "title": "Alza otevírá centrum pro lokální AI. Aby se lépe prodávalo, přidává i poradenství",
+      "url": "https://www.lupa.cz/aktuality/alza-otevira-centrum-pro-lokalni-ai-aby-se-lepe-prodavalo-pridava-i-poradenstvi/",
+      "published_at": "2026-12-07T09:38:27+00:00",
+      "author": "redakce@lupa.cz (Lupa.cz: Iva Brejlová)",
+      "summary_raw": "Alza otevřela v pražském showroomu v Hole&#353;ovicích technologickou zónu zaměřenou na lokální umělou inteligenci, robotiku a 3D tisk. Chce v ní firmám a institucím předvádět hardware pro provoz AI modelů na vlastní infrastruktuře a věří, že se tak z firem &#8211; pozorovatelů stanou uživatelé. Dříve tento rok už zařadila do nabídky počítače pro provoz umělé inteligence za 17 a více milionů nebo humanoidy.",
+      "hero_image": "https://i.iinfo.cz/images/550/alza-lokalni-ai.jpg",
+      "source_id": "lupa_cz",
+      "source_name": "Lupa.cz",
+      "category": "cz"
+    },
+    {
+      "id": "44b3ec50cc171d13",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "published_at": "2026-12-07T05:33:18+00:00",
+      "author": "",
+      "summary_raw": "LLM UI Smells &amp; How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments : Monospace \"Eyebrows\" &amp; Tactical Furniture - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section. Context Leakage in Copy &amp; Headers where the model can't resist adding \"All files processed locally in your browser\" to any tool that uses &lt;input tye=\"file\"&gt; without uploading to a server. \"Fingernail\" Cards &amp; Card Inception - Claude loves those cards with a colored curved border on the top! Performative Marketing Copy , which Taylor describes as \"Every screen reads like an insecure startup landing page\". The Gist is designed to be pasted into an agent to have it run an audit pass. I tried it on one of my own projects and it spotted something I hadn't yet stamped out. Via Hacker News Tags: ai , generative-ai , llms , claude",
+      "hero_image": null,
+      "source_id": "simonw",
+      "source_name": "Simon Willison's Weblog",
+      "category": "commentary"
+    },
+    {
+      "id": "0d266957cb2ac471",
+      "title": "Čech a Slovák proměnili obyčejnou chůzi v globální byznys. A záměrně z něj odstraňují AI",
+      "url": "https://cc.cz/cech-a-slovak-promenili-obycejnou-chuzi-v-globalni-byznys-a-zamerne-z-nej-odstranuji-ai/",
+      "published_at": "2026-12-07T05:18:43+00:00",
+      "author": "David Zlomek",
+      "summary_raw": "Zatímco konkurence sází na AI, oni ji ze své aplikace vědomě odstraňují. Jejich projektu si všiml i Apple a začal je doporučovat. Článek Čech a Slovák proměnili obyčejnou chůzi v globální byznys. A záměrně z něj odstraňují AI se nejdříve objevil na CzechCrunch .",
+      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/mysteryhike-mvp-815x509.jpg",
+      "source_id": "czechcrunch",
+      "source_name": "CzechCrunch",
+      "category": "cz"
+    },
+    {
+      "id": "b1109ea54356af68",
+      "title": "Začínali v dětských pokojích u rodičů. Na Valašsku pak potichu vybudovali miliardovou IT firmu",
+      "url": "https://cc.cz/zacinali-v-detskych-pokojich-u-rodicu-na-valassku-pak-potichu-vybudovali-miliardovou-it-firmu/",
+      "published_at": "2026-12-07T05:10:23+00:00",
+      "author": "Filip Magalhães",
+      "summary_raw": "Tam, kde se kdysi upravovala voda na barvení ponožek, dnes běží servery. Rožnovská Anafra dodává technologie do celého světa a sází na AI. Článek Začínali v dětských pokojích u rodičů. Na Valašsku pak potichu vybudovali miliardovou IT firmu se nejdříve objevil na CzechCrunch .",
+      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/anafra-01-1-815x509.jpg",
+      "source_id": "czechcrunch",
+      "source_name": "CzechCrunch",
+      "category": "cz"
+    },
+    {
+      "id": "44f30b37db875e2a",
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "url": "https://arxiv.org/abs/2612.06323",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "author": "Zarreen Reza",
+      "summary_raw": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assistant is therefore a property of the coupled interaction system rather than a capability of the model in isolation. We introduce a novel diagnostic framework that rigorously isolates implicit event-to-preference inference from standard memory retrieval. Evaluating nine models on 27,720 items, we find that assistants honor explicitly declared revisions with near-perfect accuracy but barely recognize revisions implied by events, performing significantly below chance at 2.2 to 13.3\\%. These implicit signals are nevertheless highly legible to humans, as annotators resolve them at 93.3\\% accuracy, maintaining 90.0\\% on strictly unambiguous subsets where model accuracy falls to 2.2\\%. We demonstrate that this deficit is neither a long-context retrieval failure nor a bottleneck solvable by increased test-time computation. Blind-scored reasoning traces reveal a dissociation between stated reasoning and final choice where models that derive an event's consequence are no more likely to act on it than those that do not. The strongest predictor we identify is the weight the interaction places on the initial statement, which is set by the framing. Recasting the exchange as an ordinary conversation rather than an evaluation improves accuracy by 52 points, while inducing a mirror vulnerability where assistants improperly override explicit preferences. A deployed system can thus be overly deferential to initial statements and insufficiently deferential to recent ones, demonstrating that robust preference supersession relies fundamentally on the dynamics of the user-agent coupling. We have released the datasets, model output, and code.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "eede5305d52722f1",
+      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "url": "https://arxiv.org/abs/2612.06327",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "author": "Rakshitha Ireddi, Yashwanth Devavarapu, Ross D. Shachter",
+      "summary_raw": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation is done. Computed in context, narrow single-step tasks are reliable once a previously unrecognized structured-output defect is fixed (a reasoning field must precede the numeric answer), but integration across steps fails through several distinct mechanisms, and one representation can make a step numerically ill-conditioned. Delegated to code, the picture changes. Across the seven models, writing a program yields a fully correct top-down answer in 82% of runs versus 39% answering directly (60% under a looser tolerance); given only a natural-language specification, the four strongest models wrote a correct solver passing 29 ground-truth tests in 20 of 20 attempts, and formulated four plain-English decision problems correctly in 128 of 128 runs. What remains are silent specification errors: chiefly treating a sunk cost as decision-relevant (21 of 32 formulation runs for DeepSeek; GPT-4o's power-utility code applies the invalid shortcut in 3 of 5 attempts) and entering a positive predictive value where a sensitivity is required (GPT-4o, 0 of 8). We conclude that the boundary lies not in arithmetic but in specification and verification, and offer a design principle: the model determines what to compute, the code computes it, and checks must verify its correctness.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "88657b490e09b158",
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "url": "https://arxiv.org/abs/2612.06334",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "author": "Yun-Yun Tsai, Renjie Li, Ming Yin, Xuyang Zhao, Duo Ding, Junfeng Yang",
+      "summary_raw": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows grow more complex and failures can arise from prompts, tools, routing logic, workflow structure, or code. We introduce Structured Workflow Optimization (SWO), an evaluation-driven framework for iterative agent self-improvement. SWO provides the meta-optimizer with three forms of structured context: (1) structured failure evidence, (2) an explicit editable-surface representation over prompts, tools, workflow scaffolding, and executable code, and (3) cross-iteration optimization memory that records previous interventions and outcomes. This structure helps the optimizer diagnose failures, select appropriate intervention surfaces, and avoid redundant or regressive updates. Across the tau-bench benchmark family and VitaBench, SWO consistently improves task success and outperforms unconstrained native-agent self-optimization. SWO achieves up to a 21.0-point Pass^1 improvement on the tau-bench benchmark family and a 6.7-point improvement on VitaBench, while reducing optimization-token usage by approximately 17.4% and 27.3%, respectively. These results suggest that reliable agent self-improvement depends not only on stronger optimization models, but also on structuring the evidence, intervention space, and optimization history available to the optimizer.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "b184d4d49928dd44",
+      "title": "OwnPI: Your Own Principal Investigator",
+      "url": "https://arxiv.org/abs/2612.06341",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "author": "Zhizhang Yuan, Gaorui Zhang, Jiajun Li, Hanwen Cao, Yang Yang",
+      "summary_raw": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an initial question through the preparation of a scientific manuscript and its accompanying materials. OwnPI currently focuses on neuroscience and closely related areas, and its architecture separates a general research core from domain-specific extensions. The core organizes work into stages, applies iterative produce--review cycles to research objectives, and provides high-level guidance on the overall direction of a project. It also supports the management of research progress, ongoing processes, and plans over long-running research trajectories. The domain-specific extensions include a hierarchical knowledge base and an agent-facing toolkit for brain-data research workflows. Ultimately, OwnPI aims to automate as much of the research process as possible to accelerate the pace of scientific research. The source code and product downloads are available at https://github.com/yzz673/OwnPI.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "99470a0cf31217db",
+      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+      "url": "https://arxiv.org/abs/2612.06345",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "author": "Paolo Ceravolo, Samira Maghool, Sylvio Barbon Jr",
+      "summary_raw": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a quotient-based measure of model-language precision, defined as the mass of observed traces admitted by the model divided by the mass of the entire model language. These masses are not empirical frequencies and do not constitute a stochastic model of the process. Rather, they are derived from a a fixed, full-support, reference measure that renders language precision well-defined for infinite languages and supports additive trace-level attribution of imprecision. We demonstrate that LMP satisfies the precision axioms of Tax et al. LMP separates precision from fitness, respects language inclusion, penalises overgeneralisation, and remains invariant under model-language equivalence. Under a geometric prior, LMP enables efficient exact computation for regular model languages. Evaluation on three heterogeneous real event logs shows that model rankings are largely stable under trace-prior variations and robust to log subsampling.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "81a3540e0e519fd2",
+      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+      "url": "https://arxiv.org/abs/2612.06351",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "author": "Jianqing Fan, Ruirong Feng, Qishuo Yin",
+      "summary_raw": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a target-population effect, even when source and target populations differ in their covariates and causal mechanisms. Large language models (LLMs) can interpret text and perform mathematical reasoning, but those abilities alone do not ensure reliable effect estimates. To study this gap, we introduce TRACE-Bench, an end-to-end benchmark built from social narratives for evaluating ATE estimation across shifted source and target domains. Generic LLM agents, including direct estimation and planning-based approaches, are unreliable on this benchmark, while structured statistical estimators remain competitive. We therefore propose TRACE, a shift-adaptive framework that retains transferable source information and adapts the mechanisms that change. TRACE-AGENT learns and adapts natural-language contexts for causal estimation before doubly robust aggregation. TRACE-NN is an LLM-free, factor-augmented neural realization of the same framework. Across foundation models, TRACE-AGENT consistently improves ATE estimation over generic agent baselines, while TRACE-NN remains competitive with substantially larger LLMs. We finally prove that the proposed TRACE is doubly robust, which will give consistent estimation of ATE as long as either the propensity or outcome model is consistently estimated.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "a235b0ae82ae7263",
+      "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+      "url": "https://arxiv.org/abs/2612.06375",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "author": "Ziyi Shi, Chenlu Wang, Junjie Yang, Xusen Guo, Yuyan Li, Yusong Huang, Xinhu Zheng, Hongliang Lu, Hai Yang",
+      "summary_raw": "arXiv:2612.06375v1 Announce Type: new Abstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions. Relevant evidence may span temporally distant interactions, yet existing methods often decouple associative memory organization from fine-grained evidence retrieval and therefore miss related information. Inspired by hippocampus-neocortex interactions in human memory, we propose Nomi-Mem, a sparse-dense memory self-organization framework for LLM agents. Within the resulting memory bank, Sparse Attractor (SA) performs associative indexing over topic basins, while Dense Representation (DR) supports fine-grained memory consolidation over candidate chunks. Sparse-to-dense activation and dense-to-sparse calibration close the bidirectional interaction loop, forming a brain-inspired mechanism for memory organization. Experiments on LongMemEval, 2WikiMultiHopQA, and MuSiQue show that Nomi-Mem achieves the best R@5 on all three benchmarks and the best average QA performance with GPT-4.1-mini. Ablations with different retrievers show that SA, DR, and the sparse-dense interaction modules each contribute to performance, supporting self-organization as a practical mechanism for memory retrieval.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "a5d4c314c68c65a1",
+      "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+      "url": "https://arxiv.org/abs/2612.06379",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "author": "Guang Yang, Fengchen Liu",
+      "summary_raw": "arXiv:2612.06379v1 Announce Type: new Abstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing an object identifies what it is, and knowing its behavior specifies what it does and what an agent can do with it. A decision selects a path through those possibilities toward a goal. Next-token prediction and passive probabilistic extrapolation can operate at any level. Level 4 Prediction asks a different question: how would events unfold over time if the agent made a different decision, and why? Each level supplies the explanatory vocabulary for the next, even when a running model loops across all four in parallel. Current interpretability tools focus on Recognition and shallow factual recall. At Decision and Prediction, it is harder to fully specify what counts as a good choice or forecast. We advance this relational framework, answer the objection that prediction comes first, and predict graded cross-system convergence across levels. Four controlled studies cover four open-weight frontier architectures: a sparse mixture of experts (MoE), hybrid linear attention, a looped MoE, and block discrete diffusion. First, functional transfer is stronger for physical than for social forecasts and stronger for Behavior than for value dilemmas. Second, erasing rank-4 affordance subspaces impairs target decisions more than object recognition or control plans in all three decoders. Third, explicit decisions mediate 73.5-95.0% of the total forecast shift. Patching locates a sharp mid-layer transition in causal control. Cross-domain steering shifts forecasts in opposite directions under opposite rules. Holding the decision fixed nearly eliminates that shift. Fourth, on tasks matched for difficulty before scrambling, all four architectures retain progressively less accuracy from Recognition to Prediction when text order is disrupted.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "cd938ce38513f2eb",
+      "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+      "url": "https://arxiv.org/abs/2612.06384",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "author": "Yiquan Liu, Sheng Chang, Webo Gao, Zirui Hu, Zheng Zhang",
+      "summary_raw": "arXiv:2612.06384v1 Announce Type: new Abstract: Large language models (LLMs) are widely used as judges, yet controlling their error rates in online settings remains challenging. Existing selective judging methods offer statistical error guarantees but typically require pre-deployment calibration data, which may be unavailable in online scenarios, whereas JEV-based cascading leverages informative native confidence scores to reduce reliance on such data but lacks explicit error control. To address this gap, we propose JASCO (Judging with Adaptive Selective Cascades Online), a closed-loop framework that integrates online confidence calibration, adaptive cascading under a shared error budget, and selective human feedback. Together, these components enable online error control without requiring pre-deployment calibration data. Theoretically, we establish a conditional asymptotic error bound for the overall cascade. Empirically, across PPE, RM-Bench, and RewardBench 2, JASCO achieves error rates below the 5% target with 83.5%--94.2% coverage, yielding lower error rates than fixed-threshold cascading while offering competitive error--coverage trade-offs compared with offline-calibrated baselines.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "2d995422c4feb18a",
+      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+      "url": "https://arxiv.org/abs/2612.06385",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "author": "Muralidhar Kurni, Ramesh Krishnamaneni",
+      "summary_raw": "arXiv:2612.06385v1 Announce Type: new Abstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHIFT, a procedure for revising decision rules in LLM agents. It acquires outcomes where admissible edits disagree and saves their consensus with the original policy as a fallback. We characterize what diagnostic queries can identify and bound accuracy changes by the fraction of inputs on which an admissible edit can change a decision. Of 24 simulated episodes, 19 had a uniquely identifiable target. A symbolic decision tree recovered the target in all identifiable episodes using 54 labels in total. A local language model succeeded in 13 episodes using 59 labels. In an offline reimbursement replay on 4,324 international test prefixes, the policy revised using six targeted labels corrected ten false negatives for Request Payment as the next activity. A source-only shortest-prefix rule matched the active predictions on the international test set. Active revision preserved all 9,576 domestic test predictions. Across six further tasks from loan and service-ticket logs, active selection improved on passive sampling by 3.99 and 0.33 percentage points on two ticket tasks. The 95% interval for the smaller gain included zero. An earlier-period selector matched both active accuracies. On the larger gain, random sampling among disagreement cases accounted for 207 of the 288 additional correct predictions over passive sampling. The loan mask fixed 99.84% of test predictions, and none changed under active revision. Together, the simulations and offline replays separate the benefits of choosing diagnostic cases from the effects of protection and the availability of earlier labels.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "6b3155ae3266375e",
+      "title": "Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories",
+      "url": "https://arxiv.org/abs/2612.06387",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "author": "Sean Paul Bergeron, Evgeny Livshits, Konstantin Berlin",
+      "summary_raw": "arXiv:2612.06387v1 Announce Type: new Abstract: Large language models (LLMs) are used in a growing number of applications and systems, and they increasingly work on their own as agents rather than as assistants that a person checks at each step. As their use expands into more domains, task misalignment can affect a growing range of critical systems, decisions, and actions. Meta-prompting methods improve alignment and performance by optimizing a target instruction set, the prompt or agent skill that an executor model follows to perform a task. They primarily rely on individual sample labels to specify the intended behavior and to guide revision. Labeling samples by hand does not scale and becomes impractical when inputs are long or complex. This limits the range of tasks a human can reasonably supervise and leaves gaps in alignment for segments of the data that are never labeled. Without proper alignment, an LLM may produce outputs, or an agent take actions, that conflict with the task requirements and negatively affect the systems that rely on them. We introduce unlabeled prompt optimization (UPO), a meta-prompting method that does not require any sample-level labels. Instead, a reviewer adds feedback to patterns that cluster together samples with similar trajectories produced by the executor model. The unit of review shifts from a sample to a pattern. We evaluate UPO on six benchmarks spanning classification, generation, and agentic tool use, with two executor models from different model families, Claude Haiku 4.5 and GPT-5.6 Luna, which are cost-effective and can be deployed at scale. Across the six benchmarks, UPO achieves competitive performance compared to state-of-the-art baselines while requiring up to 195$\\times$ fewer review units.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "ed7251af062f0292",
+      "title": "Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Inference",
+      "url": "https://arxiv.org/abs/2612.06435",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "author": "Deepak Kumar, Divakar Kumar Yadav, Tian Zhao",
+      "summary_raw": "arXiv:2612.06435v1 Announce Type: new Abstract: Mixture-of-Experts (MoE) models activate only a few experts per token, but their learned routers send far more tokens to some experts than to others. Under expert parallelism, GPUs that host popular experts become stragglers, and tokens routed to remote experts must cross the interconnect. Replicating hot experts addresses both problems at the cost of memory, yet when replication pays off is not well understood. We present ExpertScaler, a simple runtime policy that tracks per-layer expert load with an exponentially weighted moving average, replicates persistently hot experts within a memory budget, and dispatches tokens to local replicas, without changing the model or its routing decisions. We study it in two regimes, obtaining routing by applying each layer's router to token embeddings. Within one NVSwitch node, Mixtral-8x7B is mildly skewed, and the full policy removes at most 4.9% of cross-GPU dispatches. Across two 8xH100 nodes, with replicas selected from profiling batches and then held fixed, replication removes 48-72% of DeepSeek-V3's cross-node transfers on real text and speeds up a stack of 10 routed-expert layers by up to 1.16x over GPUDirect-TCPXO and 1.89x over TCP. The replicas cost about 10-11 GB per GPU and repay their copy cost within 85-187 batches.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "89128fbfd81589b8",
+      "title": "Mimicking Human Solving Techniques for the Rubik's Cube",
+      "url": "https://arxiv.org/abs/2612.06477",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "author": "Pranav Azad, Eren Bilen",
+      "summary_raw": "arXiv:2612.06477v1 Announce Type: new Abstract: Shortest-path solvers of the Rubik's Cube explore move combinations beyond what a human can reason through during a solve. In this paper, we introduce Kybos, a neural-network system trained on recorded human solves of the 3x3 Rubik's Cube. For a given scramble, Kybos predicts a solution path and assigns a time to each turn from predicted phase durations. The results show that Kybos solved 98.13% of the random-state scrambles. The solution paths provided by Kybos were closer to recorded human solves in length and consecutive-face patterns than those produced by an exact shortest-path algorithm. Median lengths were 84 turns for Kybos, 82 for the human solver, and 18 for the shortest-path algorithm. The difference in consecutive-face patterns from the human solves was smaller for Kybos (RMSE 0.024) than for the shortest-path algorithm (RMSE 0.152) or DeepCubeA (RMSE 0.131).",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "093c180f4b5be5f7",
+      "title": "Acquiring Formal Temporal-Abstraction and Therapy-Planning Knowledge from Free-Text Clinical Guidelines Using Large Language Models",
+      "url": "https://arxiv.org/abs/2612.06494",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "author": "Nevo Levi, Yuval Shahar",
+      "summary_raw": "arXiv:2612.06494v1 Announce Type: new Abstract: Guideline-based decision support requires the knowledge in free-text clinical guidelines to be converted into explicit, machine-comprehensible form. We developed and evaluated a language-model-assisted process for acquiring declarative Temporal Abstraction Knowledge (TAK) and, in an exploratory extension, procedural knowledge represented as Asbru plans. Language models author structured intermediate descriptions, which deterministic software converts into linked XML definitions and validates. We compared three organizations of TAK extraction requests (direct, independent ontological-type and sequential ontological-type extraction) and tested source preannotation, worked examples, domain retrieval, segmented concept discovery, semantic consolidation and guarded structural repair. Evaluation used an atrial-fibrillation (AF) protocol and a pre-eclampsia/eclampsia (PET) guideline with GPT-5.4 mini and Gemini 3.7 Flash, and measured completeness, structural correctness and clinical correctness separately against knowledge-engineered references. Mean TAK completeness was 73.9% for direct, 85.5% for independent and 82.0% for sequential extraction; clinical correctness ranged from 86.5% to 87.9% and structural correctness from 96.9% to 98.8%. In a matched comparison, a combined sequential pipeline increased PET completeness from 82.3% to 94.7% (GPT-5.4 mini) and from 68.8% to 83.7% (Gemini), with higher clinical and lower structural correctness, at higher cost. An exploratory Asbru revision raised structurally valid plans from 12/54 to 46/54, with unchanged completeness. Language-model authoring combined with deterministic construction can acquire reviewable temporal-abstraction definitions and procedural plan structures from free-text guidelines; knowledge recovery, formal validity and clinical fidelity must be evaluated separately, and expert verification remains necessary.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "0a9ae32200181522",
+      "title": "What a Model Evaluation Score Hides: Auditable Evidence from a Political-Questionnaire Study of Large Language Models",
+      "url": "https://arxiv.org/abs/2612.06496",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "author": "Guillermo Bosch",
+      "summary_raw": "arXiv:2612.06496v1 Announce Type: new Abstract: Under the EU AI Act, providers of general-purpose AI models with systemic risk must run state-of-the-art evaluations and document their results and limitations. That evidence is only useful if a reviewer can tell what a reported number measures. We examine this in one fully documented setting: the 59-item Afinidad Pol\\'itica voting-advice questionnaire, given to seven API deployments one item at a time, all at once, in shuffled order, and in Spanish, Catalan, Basque and Galician (808 complete questionnaires from 843 attempts; logs released). Four findings show how a single score can mislead. First, answering the midpoint to every item is common and differs across administration conditions: GPT-6 did so in 19/20 sequential and 7/20 batch questionnaires, GPT-5.6 in 12/20 and 20/20. A pilot that allowed skipping suggests some all-midpoint profiles may reflect constrained abstention rather than moderation. Second, the scorer turns degenerate answers into party rankings: all-midpoint answers rank Coalici\\'on Canaria first, all-5 answers EH Bildu and all-1 answers VOX. Third, a mean can hide a mixture: GPT-6's economic mean moved 17.5 points left as fewer questionnaires were all-midpoint, while the mean of its other profiles moved toward zero. Fourth, reprocessing alone moved Mistral's economic mean by 19.3 points with no new model response. Groups were collected at different times, so these are descriptive, not causal, comparisons. We distil the findings into an eight-layer evaluation-record checklist and show which AI Act documentation objective each layer can support.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "b933589e1a6f1b35",
+      "title": "Gemini growth 📈, Anthropic OpenAI cryptography 🔒, harness bitter lesson 👨‍💻",
+      "url": "https://tldr.tech/ai/2026-12-07",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "author": "TLDR",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "tldr_ai",
+      "source_name": "TLDR AI",
+      "category": "newsletter"
+    },
     {
       "id": "2a1b0f43d08c09a3",
       "title": "One confidently wrong answer can drive employees away from AI. Here’s how a VC firm built its Claude integration around that risk",
@@ -367,30 +763,6 @@
       "category": "news"
     },
     {
-      "id": "9793210433c0ea4f",
-      "title": "Volají přes ně Mercedes-Benz, Uber i Nokia. Slovenský CloudTalk teď posílá k telefonům AI agenty",
-      "url": "https://cc.cz/volaji-pres-ne-mercedes-benz-uber-i-nokia-slovensky-cloudtalk-ted-posila-k-telefonum-ai-agenty/",
-      "published_at": "2026-12-06T10:22:31+00:00",
-      "author": "Marta Plecitá",
-      "summary_raw": "Služby slovenského scaleupu využívá více než 7 500 firem včetně Nokie či DHL. Nyní přichází s AI hlasovými agenty, kteří hovory vyřizují sami. Článek Volají přes ně Mercedes-Benz, Uber i Nokia. Slovenský CloudTalk teď posílá k telefonům AI agenty se nejdříve objevil na CzechCrunch .",
-      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/cloudtalk-815x509.jpg",
-      "source_id": "czechcrunch",
-      "source_name": "CzechCrunch",
-      "category": "cz"
-    },
-    {
-      "id": "4c823915078345d4",
-      "title": "Plán napíše drahý model, práci udělá levný. Tom Krcha popisuje, jak u AI ušetřit a proč nestačí Claude",
-      "url": "https://cc.cz/plan-napise-drahy-model-praci-udela-levny-tom-krcha-popisuje-jak-u-ai-usetrit-a-proc-nestaci-claude/",
-      "published_at": "2026-12-06T09:20:15+00:00",
-      "author": "Ondřej Holzman",
-      "summary_raw": "Zakladatel startupu Pen v podcastu Money Maker popisuje, jak skládá drahé a levné modely a proč budou služby potichu přecházet na ty levnější. Článek Plán napíše drahý model, práci udělá levný. Tom Krcha popisuje, jak u AI ušetřit a proč nestačí Claude se nejdříve objevil na CzechCrunch .",
-      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/krcha-815x509.jpg",
-      "source_id": "czechcrunch",
-      "source_name": "CzechCrunch",
-      "category": "cz"
-    },
-    {
       "id": "677e840e7828549d",
       "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
       "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
@@ -523,54 +895,6 @@
       "category": "news"
     },
     {
-      "id": "ff72589bfceb72dd",
-      "title": "Půlmiliardový e-shop vsadil na vánoční spot vytvořený AI. Náklady klesly z milionů na nižší stovky tisíc",
-      "url": "https://cc.cz/pulmiliardovy-e-shop-vsadil-na-vanocni-spot-vytvoreny-ai-naklady-klesly-z-milionu-na-nizsi-stovky-tisic/",
-      "published_at": "2026-12-05T16:34:52+00:00",
-      "author": "Peter Brejčák",
-      "summary_raw": "E-shop Ovečkárna.cz letos míří k překonání půlmiliardové hranice, k tomu expanduje do zahraničí. Její šéf vysvětluje, jak jim v tom pomáhá AI. Článek Půlmiliardový e-shop vsadil na vánoční spot vytvořený AI. Náklady klesly z milionů na nižší stovky tisíc se nejdříve objevil na CzechCrunch .",
-      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/oveckarna-mvp-815x509.jpg",
-      "source_id": "czechcrunch",
-      "source_name": "CzechCrunch",
-      "category": "cz"
-    },
-    {
-      "id": "24577d426be4e6b2",
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "published_at": "2026-12-05T15:00:00+00:00",
-      "author": "Nilay Patel",
-      "summary_raw": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving [&#8230;]",
-      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source_id": "verge_ai",
-      "source_name": "The Verge AI",
-      "category": "news"
-    },
-    {
-      "id": "e1da2caa393ecf8c",
-      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-      "published_at": "2026-12-05T13:00:00+00:00",
-      "author": "Lily Hay Newman",
-      "summary_raw": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
-      "hero_image": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/master/pass/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg",
-      "source_id": "wired_ai",
-      "source_name": "Wired AI",
-      "category": "news"
-    },
-    {
-      "id": "0a1a5418fc1b6898",
-      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
-      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-      "published_at": "2026-12-05T12:00:40+00:00",
-      "author": "Jason Parham, wired.com",
-      "summary_raw": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
-      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg",
-      "source_id": "arstechnica",
-      "source_name": "Ars Technica",
-      "category": "news"
-    },
-    {
       "id": "489716d6b2436a8d",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -581,18 +905,6 @@
       "source_id": "openai_blog",
       "source_name": "OpenAI Blog",
       "category": "labs"
-    },
-    {
-      "id": "6152d82f9ebb2062",
-      "title": "Quoting Lawrence Lessig",
-      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
-      "published_at": "2026-12-05T06:14:18+00:00",
-      "author": "",
-      "summary_raw": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff. &mdash; Lawrence Lessig , Against AI-shaming Tags: lawrence-lessig , ai-ethics , ai",
-      "hero_image": null,
-      "source_id": "simonw",
-      "source_name": "Simon Willison's Weblog",
-      "category": "commentary"
     },
     {
       "id": "bd2e655381ac347a",
@@ -1109,78 +1421,6 @@
       "source_id": "latent_space",
       "source_name": "Latent Space",
       "category": "commentary"
-    },
-    {
-      "id": "0f60e6e52a39edf1",
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "published_at": "2026-11-30T15:10:01+00:00",
-      "author": "",
-      "summary_raw": "",
-      "hero_image": null,
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face Blog",
-      "category": "labs"
-    },
-    {
-      "id": "49583f3da4d4eda0",
-      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
-      "url": "https://latent.space/p/canva/",
-      "published_at": "2026-11-30T15:00:00+00:00",
-      "author": "Richard MacManus",
-      "summary_raw": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
-      "hero_image": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/1d37cc93-b320-4777-830d-3180560ed9a4/canva-feature3.png?t=1795800442",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "category": "commentary"
-    },
-    {
-      "id": "40b685a53746bdf6",
-      "title": "My recent talks on the state of post-training & open models",
-      "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
-      "published_at": "2026-11-30T14:15:28+00:00",
-      "author": "Nathan Lambert",
-      "summary_raw": "Some things I&#8217;ve spent a lot of time on in the last few months.",
-      "hero_image": "https://substackcdn.com/image/youtube/w_728,c_limit/Ud4sQz-5TOk",
-      "source_id": "interconnects",
-      "source_name": "Interconnects (Nathan Lambert)",
-      "category": "commentary"
-    },
-    {
-      "id": "7058358f9339188e",
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "url": "https://huggingface.co/blog/nvidia/autofa",
-      "published_at": "2026-11-30T13:56:10+00:00",
-      "author": "",
-      "summary_raw": "",
-      "hero_image": null,
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face Blog",
-      "category": "labs"
-    },
-    {
-      "id": "5df562602fd519a7",
-      "title": "Edge AI in wonderland",
-      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "published_at": "2026-11-30T11:16:32+00:00",
-      "author": "",
-      "summary_raw": "",
-      "hero_image": null,
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face Blog",
-      "category": "labs"
-    },
-    {
-      "id": "23918f34d175cec6",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "published_at": "2026-11-30T08:00:00+00:00",
-      "author": "",
-      "summary_raw": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "hero_image": null,
-      "source_id": "openai_blog",
-      "source_name": "OpenAI Blog",
-      "category": "labs"
     },
     {
       "id": "ab36c3319ca56ef6",
