@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-08T05:01:55.343915+00:00",
+  "generated_at": "2026-12-08T15:30:19.372726+00:00",
   "date": "2026-12-08",
-  "article_count_unique": 118,
-  "article_count_raw": 118,
+  "article_count_unique": 141,
+  "article_count_raw": 141,
   "source_stats": [
     {
       "source_id": "techcrunch_ai",
       "status": "ok",
-      "count": 11,
-      "raw_count": 11
+      "count": 14,
+      "raw_count": 14
     },
     {
       "source_id": "verge_ai",
       "status": "ok",
-      "count": 4,
-      "raw_count": 4
+      "count": 6,
+      "raw_count": 6
     },
     {
       "source_id": "arstechnica",
       "status": "ok",
-      "count": 15,
-      "raw_count": 15
+      "count": 17,
+      "raw_count": 17
     },
     {
       "source_id": "mit_tech_review",
       "status": "ok",
-      "count": 3,
-      "raw_count": 3
+      "count": 5,
+      "raw_count": 5
     },
     {
       "source_id": "wired_ai",
@@ -43,8 +43,8 @@
     {
       "source_id": "openai_blog",
       "status": "ok",
-      "count": 14,
-      "raw_count": 14
+      "count": 15,
+      "raw_count": 15
     },
     {
       "source_id": "anthropic_news",
@@ -60,27 +60,27 @@
     },
     {
       "source_id": "microsoft_ai",
-      "status": "ok",
-      "count": 0,
-      "raw_count": 0
+      "status": "error",
+      "error": "RuntimeError: Feed parse error: <unknown>:8:18: undefined entity",
+      "count": 0
     },
     {
       "source_id": "huggingface_blog",
       "status": "ok",
-      "count": 8,
-      "raw_count": 8
+      "count": 9,
+      "raw_count": 9
     },
     {
       "source_id": "import_ai",
-      "status": "error",
-      "error": "RuntimeError: Feed parse error: <unknown>:2:1326: not well-formed (invalid token)",
-      "count": 0
+      "status": "ok",
+      "count": 1,
+      "raw_count": 1
     },
     {
       "source_id": "tldr_ai",
       "status": "ok",
-      "count": 1,
-      "raw_count": 1
+      "count": 2,
+      "raw_count": 2
     },
     {
       "source_id": "bens_bites",
@@ -91,8 +91,8 @@
     {
       "source_id": "last_week_ai",
       "status": "ok",
-      "count": 1,
-      "raw_count": 1
+      "count": 0,
+      "raw_count": 0
     },
     {
       "source_id": "one_useful_thing",
@@ -109,14 +109,14 @@
     {
       "source_id": "latent_space",
       "status": "ok",
-      "count": 13,
-      "raw_count": 13
+      "count": 14,
+      "raw_count": 14
     },
     {
       "source_id": "marcus_on_ai",
-      "status": "error",
-      "error": "RuntimeError: Feed parse error: <unknown>:2:1326: not well-formed (invalid token)",
-      "count": 0
+      "status": "ok",
+      "count": 4,
+      "raw_count": 4
     },
     {
       "source_id": "dwarkesh",
@@ -126,9 +126,9 @@
     },
     {
       "source_id": "zvi_vase",
-      "status": "error",
-      "error": "RuntimeError: Feed parse error: <unknown>:2:1326: not well-formed (invalid token)",
-      "count": 0
+      "status": "ok",
+      "count": 6,
+      "raw_count": 6
     },
     {
       "source_id": "interconnects",
@@ -138,15 +138,15 @@
     },
     {
       "source_id": "arxiv_cs_ai",
-      "status": "error",
-      "error": "RuntimeError: Feed parse error: <unknown>:2:0: syntax error",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "raw_count": 0
     },
     {
       "source_id": "arxiv_cs_lg",
-      "status": "error",
-      "error": "RuntimeError: Feed parse error: <unknown>:2:0: syntax error",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "raw_count": 0
     },
     {
       "source_id": "hackernews_ai",
@@ -163,17 +163,269 @@
     {
       "source_id": "lupa_cz",
       "status": "ok",
-      "count": 7,
-      "raw_count": 10
+      "count": 6,
+      "raw_count": 15
     },
     {
       "source_id": "czechcrunch",
       "status": "ok",
-      "count": 3,
+      "count": 4,
       "raw_count": 10
     }
   ],
   "articles": [
+    {
+      "id": "d8396aa27dda9845",
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "published_at": "2026-12-08T15:01:22+00:00",
+      "author": "Amanda Silberling",
+      "summary_raw": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "7cbee67309531469",
+      "title": "Automakers say EV demand is weak. But are they making enough to find out?",
+      "url": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/",
+      "published_at": "2026-12-08T15:00:12+00:00",
+      "author": "Dmitry Pelegov, The Conversation",
+      "summary_raw": "Shifting policies and shrinking choices make it harder to measure Americans' EV demand.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2021/02/2021-Ford-Mustang-Mach-E-5-1152x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "3ae521b0f10ce5ee",
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "url": "https://latent.space/p/time-travel/",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "author": "Richard MacManus",
+      "summary_raw": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+      "hero_image": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/d0e5076b-740d-4d62-9cf1-a799bbf5c00a/time-travel-feature3.png?t=1796655540",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "category": "commentary"
+    },
+    {
+      "id": "b3df5f050d6f956e",
+      "title": "Novinky překládají živé přenosy pomocí AI. Titulky vygeneruje během 45 sekund",
+      "url": "https://www.lupa.cz/aktuality/novinky-prekladaji-zive-prenosy-pomoci-ai-titulky-vygeneruje-behem-45-sekund/",
+      "published_at": "2026-12-08T14:52:53+00:00",
+      "author": "redakce@lupa.cz (Lupa.cz: Iva Brejlová)",
+      "summary_raw": "Novinky.cz začaly opatřovat živé zahraniční přenosy českými titulky generovanými umělou inteligencí. Podle vydavatelství Borgis nástroj jménem Tlumočník zvládá překlad řeči ze 13 jazyků a přepis divákům zobrazuje se zpožděním 45 sekund. Vydavatelství ho chce postupně nasadit také na Sport.cz, Super.cz, Garáž.cz a Proženy.cz.",
+      "hero_image": "https://i.iinfo.cz/images/407/tlumocnik-na-novinkach.jpg",
+      "source_id": "lupa_cz",
+      "source_name": "Lupa.cz",
+      "category": "cz"
+    },
+    {
+      "id": "60016cde9b369119",
+      "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "published_at": "2026-12-08T14:30:39+00:00",
+      "author": "John Timmer",
+      "summary_raw": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "24641b242e652e76",
+      "title": "Unistellar Envision review: Smart binoculars at a stupid price",
+      "url": "https://arstechnica.com/gadgets/2026/12/unistellar-envision-review-smart-binoculars-at-a-stupid-price/",
+      "published_at": "2026-12-08T14:12:55+00:00",
+      "author": "Tim Stevens",
+      "summary_raw": "These have a few neat tricks, but none are worth the price of admission.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Envision-header-1152x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "4fc8d24db2b5ad54",
+      "title": "I dunno why I make some things",
+      "url": "https://www.bensbites.com/p/i-dunno-why-i-make-some-things",
+      "published_at": "2026-12-08T14:02:42+00:00",
+      "author": "Ben Tossell",
+      "summary_raw": "But it&#8217;s not procrastination....",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!PPkW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9c70530e-2319-4765-937b-f438bbca879c_800x600.gif",
+      "source_id": "bens_bites",
+      "source_name": "Ben's Bites",
+      "category": "newsletter"
+    },
+    {
+      "id": "2f77c8d818d896c4",
+      "title": "After efficiency and performance, Lucid’s new platform focuses on cost",
+      "url": "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost/",
+      "published_at": "2026-12-08T14:00:17+00:00",
+      "author": "Jonathan M. Gitlin",
+      "summary_raw": "Lucid now has to be as thoughtful about production efficiency as range efficiency.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/LM261203_DSGNTechDay-2-1152x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "42cc733f3739fbf1",
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "published_at": "2026-12-08T14:00:00+00:00",
+      "author": "Aisha Malik",
+      "summary_raw": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "42e062f9193a9747",
+      "title": "The Verge’s 2026 in review",
+      "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+      "published_at": "2026-12-08T13:35:49+00:00",
+      "author": "Kara Verlaney",
+      "summary_raw": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM [&#8230;]",
+      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PACKAGE-HUB.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source_id": "verge_ai",
+      "source_name": "The Verge AI",
+      "category": "news"
+    },
+    {
+      "id": "bc37210546a98491",
+      "title": "Umělá inteligence v Ecomailu už nejen radí, ale rovnou koná. Před Black Friday zažila rekordní nápor",
+      "url": "https://cc.cz/umela-inteligence-v-ecomailu-uz-nejen-radi-ale-rovnou-kona-pred-black-friday-zazila-rekordni-napor/",
+      "published_at": "2026-12-08T13:21:50+00:00",
+      "author": "Markéta Veselá",
+      "summary_raw": "Ecomail nasadil agenta jménem EMA, který radí, ale také pracuje přímo v účtu e-shopu. Zakládá segmenty a automatizace, poslední slovo má ale člověk. Článek Umělá inteligence v Ecomailu už nejen radí, ale rovnou koná. Před Black Friday zažila rekordní nápor se nejdříve objevil na CzechCrunch .",
+      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/ecomail_28-815x509.jpg",
+      "source_id": "czechcrunch",
+      "source_name": "CzechCrunch",
+      "category": "cz"
+    },
+    {
+      "id": "647c40d2b01ea4fd",
+      "title": "The Download: The retro tech revival and AI’s communication problem",
+      "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+      "published_at": "2026-12-08T13:10:00+00:00",
+      "author": "Thomas Macaulay",
+      "summary_raw": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over the past year,&#8230;",
+      "hero_image": "https://wp.technologyreview.com/wp-content/uploads/2024/04/Users_Glass-thumb.jpg?w=840",
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "747151e9365bb5d8",
+      "title": "Tuhle novinku od Mety budete chtít zkusit. Do Česka dorazil nový AI pomocník, který vyřídí nákupy i reklamace",
+      "url": "https://cc.cz/tuhle-novinku-od-mety-budete-chtit-zkusit-do-ceska-dorazil-novy-ai-pomocnik-ktery-vyridi-nakupy-i-reklamace/",
+      "published_at": "2026-12-08T12:05:13+00:00",
+      "author": "David Zlomek",
+      "summary_raw": "Základní verze je zdarma, za chytřejší model Wonder pak zaplatíte od 411 korun měsíčně. Některé funkce ale zůstaly jen v USA. Článek Tuhle novinku od Mety budete chtít zkusit. Do Česka dorazil nový AI pomocník, který vyřídí nákupy i reklamace se nejdříve objevil na CzechCrunch .",
+      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/muse-mvp-815x509.jpg",
+      "source_id": "czechcrunch",
+      "source_name": "CzechCrunch",
+      "category": "cz"
+    },
+    {
+      "id": "36cd501d2daf98e6",
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "published_at": "2026-12-08T11:35:34+00:00",
+      "author": "Robert Hart",
+      "summary_raw": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely [&#8230;]",
+      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2297254919.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source_id": "verge_ai",
+      "source_name": "The Verge AI",
+      "category": "news"
+    },
+    {
+      "id": "e65f267238ed90fb",
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "published_at": "2026-12-08T11:00:00+00:00",
+      "author": "Ram Iyer",
+      "summary_raw": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "33b171659269ff7e",
+      "title": "Bezos pustil do vesmírné firmy Nvidii a OpenAI. K obří investici přes 220 miliard se připojili i Češi",
+      "url": "https://cc.cz/bezos-pustil-do-vesmirne-firmy-nvidii-a-openai-k-obri-investici-pres-220-miliard-se-pripojili-i-cesi/",
+      "published_at": "2026-12-08T10:28:23+00:00",
+      "author": "Ondřej Holzman",
+      "summary_raw": "Společnost Blue Origin oznámila financování, které zvýšilo její hodnotu na více než tři biliony korun. Připojili se investoři kolem Ondřeje Tomka. Článek Bezos pustil do vesmírné firmy Nvidii a OpenAI. K obří investici přes 220 miliard se připojili i Češi se nejdříve objevil na CzechCrunch .",
+      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/bezos-815x509.jpg",
+      "source_id": "czechcrunch",
+      "source_name": "CzechCrunch",
+      "category": "cz"
+    },
+    {
+      "id": "606302513a6dfd1a",
+      "title": "Why nostalgia and retro tech went mainstream this year",
+      "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "published_at": "2026-12-08T09:40:15+00:00",
+      "author": "Daniel Seifert",
+      "summary_raw": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s speech synthesizers.&#160; As befits a streamer whose&#8230;",
+      "hero_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/tamagochi.png?w=840",
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "a6494a961abacd89",
+      "title": "Muž, který do Česka vozil čipy od Nvidie, míří do státní správy. Bude zavádět umělou inteligenci",
+      "url": "https://www.lupa.cz/aktuality/muz-ktery-do-ceska-vozil-cipy-od-nvidie-miri-do-statni-spravy-bude-zavadet-umelou-inteligenci/",
+      "published_at": "2026-12-08T09:34:15+00:00",
+      "author": "redakce@lupa.cz (Lupa.cz: Jan Sedlák)",
+      "summary_raw": "Česko bude mít svého &#353;éfa pro zavádění a koordinaci umělé inteligence ve státní správě. Pozici Chief AI Officer (CAIO) bude zastávat Petr Plodík, který je známý díky byznysu s Nvidií. Plodík uspěl ve výběrovém řízení, jehož součástí bylo přes 80 uchazečů. Funkce se ujme prvního ledna roku 2027.",
+      "hero_image": "https://i.iinfo.cz/images/498/petr-plodik.png",
+      "source_id": "lupa_cz",
+      "source_name": "Lupa.cz",
+      "category": "cz"
+    },
+    {
+      "id": "dc98c927a2d7b01a",
+      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+      "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+      "published_at": "2026-12-08T08:53:06+00:00",
+      "author": "Isabella Ward",
+      "summary_raw": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
+      "hero_image": "https://media.wired.com/photos/6b1742fd2656b6b1127a702a/master/pass/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "3b7733155455176e",
+      "title": "Could the Huang-Trump Affair turn out to be the worst scandal in American history?",
+      "url": "https://garymarcus.substack.com/p/could-the-huang-trump-affair-turn",
+      "published_at": "2026-12-08T06:28:03+00:00",
+      "author": "Gary Marcus",
+      "summary_raw": "Infidelity and threats to national security may have just been the start",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!bqmT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F80f0abc6-c6b3-49c8-9e83-4bd0a2c721b0_1668x1708.jpeg",
+      "source_id": "marcus_on_ai",
+      "source_name": "Marcus on AI",
+      "category": "commentary"
+    },
+    {
+      "id": "681849a4a5fa2894",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "author": "",
+      "summary_raw": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "hero_image": null,
+      "source_id": "openai_blog",
+      "source_name": "OpenAI Blog",
+      "category": "labs"
+    },
     {
       "id": "7d2887b052302880",
       "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
@@ -197,6 +449,30 @@
       "source_id": "arstechnica",
       "source_name": "Ars Technica",
       "category": "news"
+    },
+    {
+      "id": "b689ea42f0d57753",
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "category": "labs"
+    },
+    {
+      "id": "2c2c897edfc578c8",
+      "title": "Stealth GPT 6.3 🤫, Grok Bot multiplayer 🤝, Cohere Transcribe 2 🎙️",
+      "url": "https://tldr.tech/ai/2026-12-08",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "author": "TLDR",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "tldr_ai",
+      "source_name": "TLDR AI",
+      "category": "newsletter"
     },
     {
       "id": "aecf4d1622c603a3",
@@ -257,6 +533,18 @@
       "source_id": "arstechnica",
       "source_name": "Ars Technica",
       "category": "news"
+    },
+    {
+      "id": "cc7e0c94331cb70b",
+      "title": "AI Research Into Cryptography Is Paused",
+      "url": "https://thezvi.substack.com/p/ai-research-into-cryptography-is",
+      "published_at": "2026-12-07T22:03:20+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "We have decided to pause AI research, but only into cryptography.",
+      "hero_image": "https://substack-post-media.s3.amazonaws.com/public/images/ee7c32c5-fbeb-4b0b-9b30-74ead6050808_1672x941.png",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
+      "category": "commentary"
     },
     {
       "id": "26c2f06b3cb506be",
@@ -391,18 +679,6 @@
       "category": "news"
     },
     {
-      "id": "8fbb7cf1d50086a1",
-      "title": "Ars Live: How to make sure AI benefits society",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "published_at": "2026-12-07T16:00:39+00:00",
-      "author": "John Timmer",
-      "summary_raw": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
-      "source_id": "arstechnica",
-      "source_name": "Ars Technica",
-      "category": "news"
-    },
-    {
       "id": "8c79978dfce695a3",
       "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
       "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
@@ -463,6 +739,18 @@
       "category": "news"
     },
     {
+      "id": "df7d165de35c75c3",
+      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "published_at": "2026-12-07T14:02:45+00:00",
+      "author": "Jack Clark",
+      "summary_raw": "Who decides about the moon?",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!3yYS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258.png",
+      "source_id": "import_ai",
+      "source_name": "Import AI (Jack Clark)",
+      "category": "newsletter"
+    },
+    {
       "id": "c4ffb849cbf796d6",
       "title": "Cohere updates its open source transcription model, launches a nano version",
       "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
@@ -504,7 +792,7 @@
       "url": "https://www.lupa.cz/aktuality/nejvetsi-vydavatelsti-v-cesku-propousti-korektory-nahradi-je-umela-inteligence/",
       "published_at": "2026-12-07T13:07:39+00:00",
       "author": "redakce@lupa.cz (Lupa.cz: Jan Sedlák)",
-      "summary_raw": "Nasazování prvků takzvané umělé inteligence postupuje různými vrstvami byznysu. Velký dopad pociťují programátoři a softwarové společnosti, ale změny nastávají i médiích. Vydavatelství Mafra, které je zřejmě největ&#353;ím producentem ti&#353;těného obsahu v Česku a velkým hráčem na internetu, ru&#353;í lidské korektury právě a nasazuje místo nich právě AI.",
+      "summary_raw": "Nasazování prvků takzvané umělé inteligence postupuje různými vrstvami byznysu. Velký dopad pociťují programátoři a softwarové společnosti, ale změny nastávají i médiích. Vydavatelství Mafra, které je zřejmě největ&#353;ím producentem ti&#353;těného obsahu v Česku a velkým hráčem na internetu, ru&#353;í lidské korektury a nasazuje místo nich právě AI.",
       "hero_image": "https://i.iinfo.cz/images/32/vypovedi-kvuli-ai.png",
       "source_id": "lupa_cz",
       "source_name": "Lupa.cz",
@@ -565,7 +853,7 @@
       "published_at": "2026-12-07T11:21:08+00:00",
       "author": "Will Douglas Heaven",
       "summary_raw": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that&#8230;",
-      "hero_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/241107_OAI_ExecPortraits_JakubPachocki_2422.jpg?w=840",
+      "hero_image": null,
       "source_id": "mit_tech_review",
       "source_name": "MIT Technology Review",
       "category": "news"
@@ -578,18 +866,6 @@
       "author": "redakce@lupa.cz (Lupa.cz: Jan Sedlák)",
       "summary_raw": "Krátce po spu&#353;tění služby Dots od OpenAI do Česka a Evropy přichází dal&#353;í podobná služba s původem ve Spojených státech. Společnost Meta, která provozuje Instagram, Facebook nebo WhatsApp, u nás spou&#353;tí nástroj Meta Muse. Jde o AI agenta, který za vás může nonstop ře&#353;it různé úlohy. K dispozici je skrze aplikace pro macOS, iOS a Android a jako roz&#353;íření pro Chrome.",
       "hero_image": "https://i.iinfo.cz/images/259/meta-muse.png",
-      "source_id": "lupa_cz",
-      "source_name": "Lupa.cz",
-      "category": "cz"
-    },
-    {
-      "id": "15594ec1cfd87eba",
-      "title": "Alza otevírá centrum pro lokální AI. Aby se lépe prodávalo, přidává i poradenství",
-      "url": "https://www.lupa.cz/aktuality/alza-otevira-centrum-pro-lokalni-ai-aby-se-lepe-prodavalo-pridava-i-poradenstvi/",
-      "published_at": "2026-12-07T09:38:27+00:00",
-      "author": "redakce@lupa.cz (Lupa.cz: Iva Brejlová)",
-      "summary_raw": "Alza otevřela v pražském showroomu v Hole&#353;ovicích technologickou zónu zaměřenou na lokální umělou inteligenci, robotiku a 3D tisk. Chce v ní firmám a institucím předvádět hardware pro provoz AI modelů na vlastní infrastruktuře a věří, že se tak z firem &#8211; pozorovatelů stanou uživatelé. Dříve tento rok už zařadila do nabídky počítače pro provoz umělé inteligence za 17 a více milionů nebo humanoidy.",
-      "hero_image": "https://i.iinfo.cz/images/550/alza-lokalni-ai.jpg",
       "source_id": "lupa_cz",
       "source_name": "Lupa.cz",
       "category": "cz"
@@ -617,30 +893,6 @@
       "source_id": "simonw",
       "source_name": "Simon Willison's Weblog",
       "category": "commentary"
-    },
-    {
-      "id": "0d266957cb2ac471",
-      "title": "Čech a Slovák proměnili obyčejnou chůzi v globální byznys. A záměrně z něj odstraňují AI",
-      "url": "https://cc.cz/cech-a-slovak-promenili-obycejnou-chuzi-v-globalni-byznys-a-zamerne-z-nej-odstranuji-ai/",
-      "published_at": "2026-12-07T05:18:43+00:00",
-      "author": "David Zlomek",
-      "summary_raw": "Zatímco konkurence sází na AI, oni ji ze své aplikace vědomě odstraňují. Jejich projektu si všiml i Apple a začal je doporučovat. Článek Čech a Slovák proměnili obyčejnou chůzi v globální byznys. A záměrně z něj odstraňují AI se nejdříve objevil na CzechCrunch .",
-      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/mysteryhike-mvp-815x509.jpg",
-      "source_id": "czechcrunch",
-      "source_name": "CzechCrunch",
-      "category": "cz"
-    },
-    {
-      "id": "b1109ea54356af68",
-      "title": "Začínali v dětských pokojích u rodičů. Na Valašsku pak potichu vybudovali miliardovou IT firmu",
-      "url": "https://cc.cz/zacinali-v-detskych-pokojich-u-rodicu-na-valassku-pak-potichu-vybudovali-miliardovou-it-firmu/",
-      "published_at": "2026-12-07T05:10:23+00:00",
-      "author": "Filip Magalhães",
-      "summary_raw": "Tam, kde se kdysi upravovala voda na barvení ponožek, dnes běží servery. Rožnovská Anafra dodává technologie do celého světa a sází na AI. Článek Začínali v dětských pokojích u rodičů. Na Valašsku pak potichu vybudovali miliardovou IT firmu se nejdříve objevil na CzechCrunch .",
-      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/anafra-01-1-815x509.jpg",
-      "source_id": "czechcrunch",
-      "source_name": "CzechCrunch",
-      "category": "cz"
     },
     {
       "id": "2bf598a3e6e10770",
@@ -787,6 +1039,18 @@
       "category": "news"
     },
     {
+      "id": "fcdac5d1c9a513df",
+      "title": "Congress Roasts Jensen Huang",
+      "url": "https://thezvi.substack.com/p/congress-roasts-jensen-huang",
+      "published_at": "2026-12-06T16:53:15+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "Jensen Huang was never going to have a good time testifying before Congress.",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!D_jb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb781754f-9e17-45ac-818c-50ecaa48fe9d_678x452.jpeg",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
+      "category": "commentary"
+    },
+    {
       "id": "77cef25fba79c570",
       "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
       "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
@@ -811,54 +1075,6 @@
       "category": "news"
     },
     {
-      "id": "311c0f3c4edcbef8",
-      "title": "Češi vyvinuli software pro AI, který má Evropu zbavit závislosti na USA. Servery s čipy Nvidia vzniknou v Pardubicích",
-      "url": "https://www.lupa.cz/aktuality/cesi-vyvinuli-software-pro-ai-ktery-ma-evropu-zbavit-zavislosti-na-usa-servery-s-cipy-nvidia-vzniknou-v-pardubicich/",
-      "published_at": "2026-12-06T13:08:28+00:00",
-      "author": "redakce@lupa.cz (Lupa.cz: Jan Sedlák)",
-      "summary_raw": "Evropa má nyní k dispozici software pro správu umělé inteligence. Jmenuje se Senuna AI a vytvořili jí Če&#353;i. Konkrétně vznikla ve francouzské společnosti Bull, která před časem koupila pražskou firmu DataSentics. Zatímco Bull se zabývá výrobou superpočítačů a AI serverů, divize DataSentics má na starost softwarovou vrstvu nad tím. Sekce je řízena z Prahy a Brna a nabrat chce asi tisíc lidí.",
-      "hero_image": "https://i.iinfo.cz/images/100/ai-server-foxconn-nvidia-vera-rubin-nvl72.png",
-      "source_id": "lupa_cz",
-      "source_name": "Lupa.cz",
-      "category": "cz"
-    },
-    {
-      "id": "5b2de909bb3d11e5",
-      "title": "OpenAI konečně v Česku spouští očekávanou novinku. AI za vás bude pracovat nonstop",
-      "url": "https://www.lupa.cz/aktuality/openai-konecne-v-cesku-spousti-ocekavanou-novinku-ai-za-vas-bude-pracovat-nonstop/",
-      "published_at": "2026-12-06T12:45:33+00:00",
-      "author": "redakce@lupa.cz (Lupa.cz: Jan Sedlák)",
-      "summary_raw": "OpenAI konečně v Česku a Evropě spou&#353;tí funkci Dots, což je alternativa například k podobným službám Grok Bots, Meta Muse a podobně. Dost jsou k dispozici v rámci tarifů Plus, Pro, Business Standard, Business Premium a ChatGPT Enterprise. Novinka nebyla nějakou dobu na starém kontinentu dostupná z důvodu regulace, respektive požadavkům na ochranu soukromí a nakládání s daty.",
-      "hero_image": "https://i.iinfo.cz/images/342/openai-dots-chatgpt.jpg",
-      "source_id": "lupa_cz",
-      "source_name": "Lupa.cz",
-      "category": "cz"
-    },
-    {
-      "id": "a234b249be1c3f6b",
-      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
-      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
-      "published_at": "2026-12-06T12:15:42+00:00",
-      "author": "Kyle Orland",
-      "summary_raw": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
-      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam.jpeg",
-      "source_id": "arstechnica",
-      "source_name": "Ars Technica",
-      "category": "news"
-    },
-    {
-      "id": "302884eb968180a2",
-      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-      "published_at": "2026-12-06T12:00:00+00:00",
-      "author": "Reece Rogers",
-      "summary_raw": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
-      "hero_image": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/master/pass/GettyImages-1245691514.jpg",
-      "source_id": "wired_ai",
-      "source_name": "Wired AI",
-      "category": "news"
-    },
-    {
       "id": "677e840e7828549d",
       "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
       "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
@@ -868,6 +1084,18 @@
       "hero_image": "https://i.ytimg.com/vi/w-qJVSKI0zk/maxresdefault.jpg",
       "source_id": "latent_space",
       "source_name": "Latent Space",
+      "category": "commentary"
+    },
+    {
+      "id": "62d33b8593ebe2e6",
+      "title": "AI Makes Breakthroughs in Cryptography",
+      "url": "https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography",
+      "published_at": "2026-12-05T13:05:19+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "For a while there were rumors that AI companies are sitting on discoveries that could compromise encryption in various ways.",
+      "hero_image": "https://substack-post-media.s3.amazonaws.com/public/images/7fed69f2-0eaa-4cbe-a717-c6a6d1d136e1_1672x941.png",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
       "category": "commentary"
     },
     {
@@ -955,6 +1183,18 @@
       "category": "labs"
     },
     {
+      "id": "a5bdea63a1da4263",
+      "title": "Being Against Handoverism",
+      "url": "https://thezvi.substack.com/p/being-against-handoverism",
+      "published_at": "2026-12-04T13:41:06+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "To what extent is the Anthropic plan, or those of other AI labs, functionally similar to &#8216;our AIs take over the world, except, you know, for the right reasons, and it&#8217;s good&#8217;?",
+      "hero_image": "https://substack-post-media.s3.amazonaws.com/public/images/5b0b15c6-bc75-4f0d-b3b4-c4666f4a2352_1672x941.png",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
+      "category": "commentary"
+    },
+    {
       "id": "2e23495f7e659b1d",
       "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
       "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
@@ -1027,6 +1267,18 @@
       "category": "news"
     },
     {
+      "id": "f17f9b0e53110995",
+      "title": "Jensen Huang’s timeline may be falling apart",
+      "url": "https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling",
+      "published_at": "2026-12-03T17:07:36+00:00",
+      "author": "Gary Marcus",
+      "summary_raw": "As I write this, Nvidia&#8217;s CEO Jensen Huang is testifying live in the US Senate. Senator Warren opened the proceedings by calling him a liar. Both parties are grilling him.",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!Pj04!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F60863326-0210-4fb6-9bd0-b040204bb9e3_1025x864.png",
+      "source_id": "marcus_on_ai",
+      "source_name": "Marcus on AI",
+      "category": "commentary"
+    },
+    {
       "id": "834f8fffb89f008c",
       "title": "The Great Cryptography Crisis of 2026: what’s happening and what should you do about it?",
       "url": "https://venturebeat.com/security/the-great-cryptography-crisis-of-2026-whats-happening-and-what-should-you-do-about-it",
@@ -1049,6 +1301,18 @@
       "source_id": "huggingface_blog",
       "source_name": "Hugging Face Blog",
       "category": "labs"
+    },
+    {
+      "id": "ba2f41fa18fd91f2",
+      "title": "AI #197: Beware the Handover",
+      "url": "https://thezvi.substack.com/p/ai-197-beware-the-handover",
+      "published_at": "2026-12-03T15:29:32+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "I had to go back to the full seven-day schedule this week now that I am back from vacation, and I am still behind.",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!YGKZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F41479453-18d8-4113-987e-f7b7b95b3889_1036x303.png",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
+      "category": "commentary"
     },
     {
       "id": "832499056d1397fe",
@@ -1123,6 +1387,18 @@
       "category": "commentary"
     },
     {
+      "id": "b620411982660926",
+      "title": "On Dario’s Second Pacing the Frontier Essay",
+      "url": "https://thezvi.substack.com/p/on-darios-second-pacing-the-frontier",
+      "published_at": "2026-12-02T20:18:08+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "What does it mean to pace the frontier? What concrete steps must be taken?",
+      "hero_image": "https://substack-post-media.s3.amazonaws.com/public/images/776f7d77-abd4-4e1f-a630-75361a6e0c48_1672x941.png",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
+      "category": "commentary"
+    },
+    {
       "id": "8a1c4303db3b2e22",
       "title": "The demand for frontier intelligence",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
@@ -1168,6 +1444,18 @@
       "hero_image": "https://substack-post-media.s3.amazonaws.com/public/images/73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif",
       "source_id": "dwarkesh",
       "source_name": "Dwarkesh Patel",
+      "category": "commentary"
+    },
+    {
+      "id": "7c0f809bca3edd87",
+      "title": "Something appears to be rotten in the state of Nvidia",
+      "url": "https://garymarcus.substack.com/p/something-appears-to-be-rotten-in",
+      "published_at": "2026-12-02T16:44:23+00:00",
+      "author": "Gary Marcus",
+      "summary_raw": "The main thing we learned yesterday is that we are unlikely to hear the full truth anytime soon",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!Oa9E!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa2c8dd14-953c-4543-9586-e097954ca818_1492x1063.jpeg",
+      "source_id": "marcus_on_ai",
+      "source_name": "Marcus on AI",
       "category": "commentary"
     },
     {
@@ -1267,6 +1555,18 @@
       "category": "labs"
     },
     {
+      "id": "e1fa61f24c90ed5e",
+      "title": "Generative AI’s “Total Addressable Profitable Market” remains low",
+      "url": "https://garymarcus.substack.com/p/generative-ais-total-addressable",
+      "published_at": "2026-12-01T21:21:41+00:00",
+      "author": "Gary Marcus",
+      "summary_raw": "Tech stocks may be back up (to some degree), but profits aren&#8217;t",
+      "hero_image": "https://substackcdn.com/image/youtube/w_728,c_limit/Gh7SoG6Lm-U",
+      "source_id": "marcus_on_ai",
+      "source_name": "Marcus on AI",
+      "category": "commentary"
+    },
+    {
       "id": "c42f15cd05f25b8a",
       "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
       "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
@@ -1325,30 +1625,6 @@
       "source_id": "huggingface_blog",
       "source_name": "Hugging Face Blog",
       "category": "labs"
-    },
-    {
-      "id": "0107e08cb965c42f",
-      "title": "How do you know what to ask AI",
-      "url": "https://www.bensbites.com/p/how-do-you-know-what-to-ask-ai",
-      "published_at": "2026-12-01T14:03:50+00:00",
-      "author": "Ben Tossell",
-      "summary_raw": "Nobody taught us how to Google",
-      "hero_image": "https://substackcdn.com/image/fetch/$s_!C8uq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9926cd1d-4024-4125-850c-a1649cde9057_1240x656.png",
-      "source_id": "bens_bites",
-      "source_name": "Ben's Bites",
-      "category": "newsletter"
-    },
-    {
-      "id": "8c003653c2d984c5",
-      "title": "Last Week in AI #349 - Jensen’s Back, AI solves Maths, Market Swings",
-      "url": "https://lastweekin.ai/p/last-week-in-ai-349-jensens-back",
-      "published_at": "2026-12-01T09:59:52+00:00",
-      "author": "Last Week in AI",
-      "summary_raw": "Nvidia reinstates Jensen Huang as CEO after Trump intervenes in ouster, Claude-assisted Riemann hypothesis proof sparks verification scramble and crypto fears, Anthropic&#8217;s record IPO swings as Nvidia",
-      "hero_image": "https://substackcdn.com/image/fetch/$s_!3tuf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8915962b-61c0-4b1b-b5e2-cdef82758931_1720x980.png",
-      "source_id": "last_week_ai",
-      "source_name": "Last Week in AI",
-      "category": "newsletter"
     },
     {
       "id": "ab36c3319ca56ef6",
