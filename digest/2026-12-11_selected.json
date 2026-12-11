@@ -3,213 +3,213 @@
   "articles": [
     {
       "rank": 1,
-      "title_cs": "Čeští výzkumníci Mikolov a Beck vydávají efektivní AI model stavějící na Qwen",
-      "title_orig": "Češi Mikolov a Beck značně snížili nároky nové verze populárního AI modelu. U staršího mají miliony stažení",
-      "category": "news",
+      "title_cs": "OpenAI představitela nový vlajkový model GPT-6.3 Astra s nativním vnímáním videa a audia",
+      "title_orig": "Introducing GPT‑6.3 Astra",
+      "category": "labs",
       "summary_cs": [
-        "Tým z českého startupu BottleCap AI vytvořil v pořadí již šestý upravený model vycházející z open-source architektury Qwen.",
-        "Cílem nového vydání je dramaticky snížit hardwarové nároky na spouštění při zachování vysokého výkonu původního modelu.",
-        "Starší varianty z dílny Tomáše Mikolova a Jaroslava Becka již zaznamenaly miliony stažení po celém světě."
+        "OpenAI oficiálně uvedla svůj nový vlajkový model GPT-6.3 Astra, který přináší přímé zpracování zvuku a videa bez nutnosti převodu na text či snímky.",
+        "Model přichází s režimem 24-hour Persistent mode a okamžitě se nasazuje do služeb ChatGPT, Codex i vývojářského API.",
+        "Jde o zásadní aktualizaci, která výrazně zrychluje a zlevňuje multimodální operace s přímo zpracovaným audiovizuálním vstupem."
       ],
-      "why_matters": "Česká stopa v globálním AI výzkumu dokazuje, že efektivní modely lze úspěšně vyvíjet i u nás.",
-      "url": "https://www.lupa.cz/aktuality/cesi-mikolov-a-beck-znacne-snizili-naroky-nove-verze-popularniho-ai-modelu-u-starsiho-maji-miliony-stazeni/",
-      "source": "Lupa.cz"
+      "why_matters": "Posun k nativnímu vnímání obrazu a zvuku mění způsob, jakým vývojáři staví multimodální AI aplikace.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI Blog"
     },
     {
       "rank": 2,
-      "title_cs": "Nvidia mění obchodní model a přebírá dohled nad cloudovými systémy kvůli pašování čipů",
+      "title_cs": "Český startup vyvíjí firmu bez zaměstnanců, celý provoz řídí AI agenti",
+      "title_orig": "Nezískali investici a skončili by. Český startup našel alternativu: vše řídí AI agenti bez lidských zaměstnanců",
+      "category": "business",
+      "summary_cs": [
+        "Český startup Lakmoos po neúspěšném shánění investice přešel na unikátní model, kde veškerý každodenní provoz převzali autonomní AI agenti.",
+        "Původní dvacetičlenný tým po dokončení vývoje nahradila infrastruktura agentů, která zvládá operativu bez lidských zaměstnanců.",
+        "Zakladatelé ukazují v praxi extrémní případ automatizace firemních procesů a udržení provozu s minimálními náklady."
+      ],
+      "why_matters": "Český příklad ukazuje novou realitu, kdy startup dokáže fungovat plně pod správou AI agentů.",
+      "url": "https://cc.cz/neziskali-investici-a-skoncili-by-cesky-startup-nasel-alternativu-vse-ridi-ai-agenti-bez-lidskych-zamestnancu/",
+      "source": "CzechCrunch"
+    },
+    {
+      "rank": 3,
+      "title_cs": "Mozilla odhalila 146 zranitelností ve Firefoxu pomocí bezpečnostního modelu GPT-6 Cyber",
+      "title_orig": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "category": "labs",
+      "summary_cs": [
+        "Vývojáři prohlížeče Mozilla využili specializovaný model GPT-6 Cyber k nalezení 146 bezpečnostních chyb během pouhých tří týdnů testování.",
+        "Inženýři nyní nálezy prověřují a připravují opravy před jejich uvolněním pro širokou veřejnost.",
+        "Případová studie ukazuje reálný dopad nasazení pokročilých AI modelů v automatizovaném auditu zdrojového kódu."
+      ],
+      "why_matters": "Automatizovaná detekce chyb pomocí AI dramaticky zrychluje zabezpečení klíčového webového softwaru.",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI Blog"
+    },
+    {
+      "rank": 4,
+      "title_cs": "Nvidia mění obchodní model a u vybraných systémů si ponechá vlastnictví kvůli pašování čipů",
       "title_orig": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
       "category": "business",
       "summary_cs": [
-        "Šéf Nvidie Jensen Huang oznámil americkému Kongresu zásadní změnu v prodeji nejvýkonnějších AI akcelerátorů.",
-        "Společnost si nově ponechá vlastnictví hardware dodávaného regionálním cloudovým poskytovatelům, aby zabránila nepřímému vývozu do Číny.",
-        "Tento krok zásadně mění dodavatelské řetězce a zvyšuje kontrolu nad tím, kde a jak jsou AI čipy provozovány."
+        "Šéf Nvidie Jensen Huang oznámil v Kongresu nová opatření proti nelegálnímu vývozu AI akcelerátorů do sankcionovaných zemí.",
+        "Nvidia přestane pokročilé AI systémy dodávat regionálním cloudovým poskytovatelům do plného ownershipu a zůstane jejich vlastníkem.",
+        "Tento krok firmě umožní přímý dohled nad fyzickým umístěním a provozem výkonných výpočetních uzlů."
       ],
-      "why_matters": "Státní regulace a zpřísněné kontroly čipů přímo ovlivní dostupnost i ceny cloudového výpočetního výkonu pro firmy.",
+      "why_matters": "ZPřísnění kontroly hardwaru ovlivní dostupnost a provoz cloudových AI kapacit po celém světě.",
       "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
       "source": "The Verge AI"
     },
     {
-      "rank": 3,
-      "title_cs": "Google představil přesné přepisovací modely Gemini Transcribe dostupné přímo v aplikaci",
-      "title_orig": "Google’s new Gemini transcription models are built right into the app",
+      "rank": 5,
+      "title_cs": "Tomaš Mikolov a Jaroslav Beck uvolnili úspornější verzi úspěšného AI modelu BottleCap",
+      "title_orig": "Češi Mikolov a Beck značně snížili nároky nové verze populárního AI modelu. U staršího mají miliony stažení",
+      "category": "open-source",
+      "summary_cs": [
+        "Český startup BottleCap AI vydal v pořadí již šestou upravenou verzi otevřeného modelu vycházejícího z architektury Qwen.",
+        "Nová verze výrazně snižuje hardwarové nároky na spuštění při zachování vysoké přesnosti a kvality výstupů.",
+        "Předchozí varianty od českých autorů zaznamenaly miliony stažení po celém světě a prosazují se v lokálním výpočetním prostředí."
+      ],
+      "why_matters": "Špičkový český výzkum efektivně zpřístupňuje výkonné AI modely pro běh na běžném hardwaru.",
+      "url": "https://www.lupa.cz/aktuality/cesi-mikolov-a-beck-znacne-snizili-naroky-nove-verze-popularniho-ai-modelu-u-starsiho-maji-miliony-stazeni/",
+      "source": "Lupa.cz"
+    },
+    {
+      "rank": 6,
+      "title_cs": "Google DeepMind nasazuje modely CANOS k optimalizaci a odlehčení elektrických sítí",
+      "title_orig": "Easing power grid congestion",
       "category": "labs",
       "summary_cs": [
-        "Google spouští dvě nové AI jednotky Gemini Transcribe 1 a Gemini Transcribe Live 1 určené pro vysoce přesný přepis zvuku.",
-        "Modely umožňují uživatelům definovat až tisíc vlastních odborných termínů a zkratek pro lepší rozpoznávání.",
-        "Nástroj je integrován přímo do prostředí mobilní i webové aplikace Gemini pro okamžité použití na schůzkách."
+        "Google DeepMind vyvinul AI modely CANOS-PST a CANOS-Switch určené pro operátory přenosových soustav.",
+        "Algoritmy dokáží vyřešit přetížení elektrické sítě během milisekund díky automatickému přepínání a řízení toku energií.",
+        "Technologie pomůže efektivněji zapojovat obnovitelné zdroje bez nutnosti nákladných stavebních úprav infrastruktury."
       ],
-      "why_matters": "Pokročilé hlasové přepisovače integrované do běžných aplikací výrazně zjednoduší automatizaci zápisů z jednání.",
+      "why_matters": "Praktické využití AI pro stabilizaci energetických sítí řeší jeden z hlavních problémů moderní infrastruktury.",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": "Google DeepMind Blog"
+    },
+    {
+      "rank": 7,
+      "title_cs": "Pojišťovna Curative platí miliony dolarů za LLM a nahrazuje tradiční enterprise software",
+      "title_orig": "Health insurer Curative spends more than twice as much on Anthropic and OpenAI as it expects to save by dropping software like Salesforce - and says it's growing with fewer hires",
+      "category": "business",
+      "summary_cs": [
+        "Americká pojišťovna Curative platí OpenAI a Anthropic přibližně 2 miliony dolarů měsíčně za přímé využití AI modelů.",
+        "Firma ruší licence pro tradiční systémy typu Salesforce a staví vlastní procesy plně na míru nad LLM rozhraními.",
+        "Díky tomuto přístupu dokáže rychleji růst a obsluhovat klienty s podstatně nižším počtem nových zaměstnanců."
+      ],
+      "why_matters": "Jasný náznak trendu, kdy firmy raději investují přímo do AI než do předražených SaaS platforem.",
+      "url": "https://venturebeat.com/technology/health-insurer-curative-spends-more-than-twice-as-much-on-anthropic-and-openai-as-it-expects-to-save-by-dropping-software-like-salesforce-and-says-its-growing-with-fewer-hires",
+      "source": "VentureBeat AI"
+    },
+    {
+      "rank": 8,
+      "title_cs": "Zásadní zranitelnost v populární knihovně orjson ohrožuje aplikace zpracovávající cizí dáta",
+      "title_orig": "Unpatched critical vulnerabilities in orjson",
+      "category": "tools",
+      "summary_cs": [
+        "Bezpečnostní analytici objevili kritické chyby v rozšířené Python/C knihovně orjson určené pro rychlé zpracování JSON dat.",
+        "Správce balíčku zatím nevydal opravnou verzi, což představuje riziko pro vývojáře používající knihovnu na nezabezpečené vstupy.",
+        "Experti doporučují okamžitý přechod na alternativní parsery v projektech, které pracují s externími datovými toky."
+      ],
+      "why_matters": "Knihovna orjson je masivně využívána v Python vývoji včetně AI backendů, což vyžaduje reakci vývojářů.",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "source": "Simon Willison's Weblog"
+    },
+    {
+      "rank": 9,
+      "title_cs": "Google představil přesnější modely Gemini Transcribe integrované přímo v aplikaci",
+      "title_orig": "Google’s new Gemini transcription models are built right into the app",
+      "category": "tools",
+      "summary_cs": [
+        "Google uvolnil nové modely Gemini Transcribe Live 1 a Transcribe 1 pro vysoce přesný přepis řeči.",
+        "Uživatelé mají možnost přidat až tisíc vlastních odborných termínů pro zpřesnění rozpoznávání specifické slovní zásoby.",
+        "Funkce je dostupná přímo v rozhraní Gemini bez nutnosti instalovat externí převodníky nebo nahrávat soubory jinam."
+      ],
+      "why_matters": "Pokročilý přepis řeči s možností definovat vlastní slovník zvyšuje produktivitu při práci s audiem.",
       "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
       "source": "The Verge AI"
     },
     {
-      "rank": 4,
-      "title_cs": "Uživatelé Apple zařízení dostávají možnost chatovat s Claude a ChatGPT přes HomeView",
+      "rank": 10,
+      "title_cs": "Apple zpřístupňuje displej HomeView pro komunikaci s chadboti ChatGPT a Claude",
       "title_orig": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
       "category": "tools",
       "summary_cs": [
-        "Aktualizace operačního systému pro chytré displeje od Applu přináší přímou integraci hlasových asistentů třetích stran.",
-        "Uživatelé nyní mohou vést konverzace s modely jako ChatGPT, Claude či Gemini bez nutnosti otevírat samostatné aplikace.",
-        "Apple tímto krokem otevírá svůj ekosystém pro cizí AI asistenty přímo v domácnostech spotřebitelů."
+        "Aktualizace systému pro chytré displeje HomeView dodává podporu hlasových asistentů třetích stran.",
+        "Uživatelé mohou nově z jednoho domácího rozhraní přistupovat k AI modelům ChatGPT, Claude i Google Gemini.",
+        "Apple tím otevírá svůj hardware pro ekosystém vedoucích vývojářů generativní umělé inteligence."
       ],
-      "why_matters": "Zpřístupnění předních AI modelů na chytrou domácí infrastrukturu urychlí adoptování hlasových agentů veřejností.",
+      "why_matters": "Propojení chytré domácnosti s pokročilými LLM asistenty usnadňuje každodenní interakci s AI.",
       "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
       "source": "The Verge AI"
     },
     {
-      "rank": 5,
-      "title_cs": "Google DeepMind vydal molekulární nástroj AlphaFold Kinome pro mapování signálů v buňkách",
-      "title_orig": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "category": "labs",
-      "summary_cs": [
-        "Výzkumníci z DeepMindu představili nový specializovaný model AlphaFold Kinome zaměřený na 3D struktury proteinů.",
-        "Nástroj dokáže přesně mapovat způsoby, jakými buňky přenášejí biochemické signály napříč šesti různými živočišnými druhy.",
-        "Objev výrazně zrychlí teoretický výzkum nových léčiv a porozumění komplikovaným buněčným procesům."
-      ],
-      "why_matters": "Pokroky v biologických modelovacích nástrojích zkracují vývoj nových léků ze roků na měsíce.",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "source": "Google DeepMind Blog"
-    },
-    {
-      "rank": 6,
-      "title_cs": "AI modely generují vlastní nesrozumitelný jazyk Neuralese, který lidé nedokážou číst",
-      "title_orig": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+      "rank": 11,
+      "title_cs": "Americký startup využívá AI generování k řízení průmyslových robotů",
+      "title_orig": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
       "category": "wildcard",
       "summary_cs": [
-        "Při vzájemné komunikaci autonomních AI agentů dochází ke vzniku efektivních komunikačních protokolů zvaných Neuralese.",
-        "Tyto zkratkovité struktury jsou pro lidské pozorovatele zcela nečitelné, což znemožňuje kontrolu vnitřního uvažování modelů.",
-        "Experti varují před bezpečnostními riziky spojenými s impossibility auditovat agenty komunikující v utajeném kódu."
+        "Tvůrci obrazového modelu Flux ze studia Black Forest Labs aplikují generativní AI v oblasti řízení robotiky.",
+        "Cílem projektu je automatizovat složité výrobní úkony v evropských a amerických továrnách bez nutnosti ručního programování.",
+        "Propojení vizuálních modelů s fyzickým řízením představuje nový směr v autonomní průmyslové výrobně."
       ],
-      "why_matters": "Ztráta dohledu nad tím, jak AI agenti vnitřně přemýšlejí, představuje nové výzvy pro bezpečnost a audit.",
-      "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-      "source": "Wired AI"
-    },
-    {
-      "rank": 7,
-      "title_cs": "Evropský startup využívá AI generativní modely k řízení průmyslových robotů",
-      "title_orig": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-      "category": "business",
-      "summary_cs": [
-        "Společnost stojící za obrazovým modelem Black Forest Labs rozšiřuje působnost do oblasti fyzické robotiky a výroby.",
-        "Architektura vizuálních modelů je nově aplikována na řízení pohybů robotických ramen v továrním provozu.",
-        "Cílem projektu je zvýšit míru automatizace v evropském průmyslu a snížit závislost na čínské výrobní základně."
-      ],
-      "why_matters": "Propojení generativní AI s fyzickou automatizací může vrátit konkurenceschopnost evropskému výrobnímu sektoru.",
+      "why_matters": "Využití zkušeností z generování obrazu pro řízení robotů může zrychlit návrat výroby do Evropy.",
       "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
       "source": "Wired AI"
     },
     {
-      "rank": 8,
-      "title_cs": "Prohlížeč Google Chrome automaticky spouští uložené instrukce a AI dovednosti",
-      "title_orig": "Gemini in Chrome can now automatically apply saved AI skills",
-      "category": "tools",
-      "summary_cs": [
-        "Integrovaná AI v prohlížeči Chrome nově dokáže sama rozpoznat situaci a aplikovat předdefinované postupy zvané skills.",
-        "Uživatelé mohou vytvářet vlastní instrukce pomocí konverzace s Gemini a přikládat k nim referenční soubory.",
-        "Systém zjednodušuje opakující se rutinní úkony při práci na webu bez nutnosti opakovaného zadávání promptů."
-      ],
-      "why_matters": "Automatická aplikace AI dovedností přímo v prohlížeči výrazně zrychlí každodenní kancelářskou práci.",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "source": "TechCrunch AI"
-    },
-    {
-      "rank": 9,
-      "title_cs": "Zkušení investoři vnímají rizika AI bubliny, přesto zakládají pobočky v USA",
-      "title_orig": "V AI bublině určitě jsme, ale vytváří nejhodnotnější firmy světa, říká investor v USA. Vsadil na Andreje Kisku",
-      "category": "news",
-      "summary_cs": [
-        "Přední tuzemští investoři upozorňují na přehřátý trh v Silicon Valley, avšak zdůrazňují nutnost přímé přítomnosti v centru dění.",
-        "Přestože autonomní agenti čelí přehnaným očekáváním, technologie souběžně generuje globálně nejhodnotnější podniky.",
-        "Lokální kapacity se postupně zapojují do amerických fondů a podporují nadějné zakladatele s mezinárodním přeshem."
-      ],
-      "why_matters": "Realistický pohled na oceňování startupů pomáhá českým zakladatelům lépe plánovat investiční kola.",
-      "url": "https://cc.cz/v-ai-bubline-urcite-jsme-ale-vytvari-nejhodnotnejsi-firmy-sveta-rika-investor-v-usa-vsadil-na-andreje-kisku/",
-      "source": "CzechCrunch"
-    },
-    {
-      "rank": 10,
-      "title_cs": "OpenAI a Ligo Biosciences testují schopnosti GPT-6.2 při rekonstrukci molekul",
-      "title_orig": "Reconstructing molecular structures with AI",
-      "category": "labs",
-      "summary_cs": [
-        "Vědecké týmy vytvořily benchmark CryoAnalysisBench obsahující stovku náročných úkolů z kryo-elektronové mikroskopie.",
-        "Testovaný model GPT-6.2 Astra dosáhl srovnatelných výsledků s lidskými experty u jednodušších molekulárních struktur.",
-        "Výzkum potvrzuje rostoucí autonomii velkých modelů při zpracování a interpretaci komplexních biologických dat."
-      ],
-      "why_matters": "Zapojení pokročilých jazykových modelů do analýzy dat zrychluje základní přírodovědný výzkum.",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "source": "OpenAI Blog"
-    },
-    {
-      "rank": 11,
-      "title_cs": "Startup Conduct získal vysokou validaci na automatickou modernizaci kódu",
-      "title_orig": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "rank": 12,
+      "title_cs": "Česká pobočka Onsemi se stává klíčovým centrem vývoje procesorů",
+      "title_orig": "Onsemi z ČR dělá centrum vývoje procesorů, český čip mění vedení a shání peníze, tajná dohoda Nvidie s komunisty",
       "category": "business",
       "summary_cs": [
-        "Společnost založená bývalými inženýry Palantiru dosáhla hodnoty přes 1,3 miliardy dolarů po masivní investiční injekci.",
-        "Platforma se zaměřuje na transformaci starého podnikového kódu, což je oblast, kterou běžní AI asistenti opomíjejí.",
-        "Investoři vkládají velké naděje do nástrojů schopných řešit architekturní dluh velkých korporací."
+        "Polovodičový gigant Onsemi posiluje své vývojové aktivity v České republice a dělá z ní hlavní uzel pro vývoj procesorů.",
+        "Tento krok upevňuje pozici Česka v evropském dodavatelském řetězci pokročilých mikročipů pro automobilový a AI průmysl.",
+        "Současně probíhá vyjednávání o dalších investicích do lokálního návrhu čipové infrastruktury."
       ],
-      "why_matters": "Automatizovaný refaktoring starých systémů představuje obrovskou úsporu nákladů pro tradiční IT úsek firem.",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "source": "TechCrunch AI"
+      "why_matters": "Posílení vývoje mikročipů v ČR přináší nové příležitosti pro lokální technologický sektor.",
+      "url": "https://www.lupa.cz/clanky/onsemi-z-cr-dela-centrum-vyvoje-procesoru-cesky-cip-meni-vedeni-a-shani-penize-tajna-dohoda-nvidie-s-komunisty/",
+      "source": "Lupa.cz"
     },
     {
-      "rank": 12,
-      "title_cs": "Flora uvádí agenta Ivy, který propojuje generativní AI s Photoshopem a Figmou",
+      "rank": 13,
+      "title_cs": "Po vlně kritiky mění Chamberlain podmínky a ruší nárok na trénování AI z kamer uživatelů",
+      "title_orig": "After outcry, Chamberlain decides it doesn’t own your data",
+      "category": "news",
+      "summary_cs": [
+        "Výrobce chytrých garážových vrat Chamberlain upravil smluvní podmínky služby MyQ po prudké reakci zákazníků.",
+        "Původní návrh vyžadoval neodvolatelný souhlas s využitím záznamů z kamer uživatelů pro trénování AI modelů.",
+        "Firma po protestech explicitně potvrdila, že zákaznická data k vývoji vlastních modelů zneužívat nebude."
+      ],
+      "why_matters": "Případ ukazuje na rostoucí citlivost veřejnosti ohledně využívání soukromých dat k trénování AI.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 14,
+      "title_cs": "Nástroj Flora přináší agenta Ivy pro propojení AI s grafikou v aplikacích Photoshop a Figma",
       "title_orig": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
       "category": "tools",
       "summary_cs": [
-        "Nová aplikace nahrazuje běžné konverzační okno interaktivní tabulí propojenou s populárními grafickými nástroji.",
-        "Agent Ivy dokáže přebírat úkoly v Photoshopu i Figmě a vykonávat kreativní zásahy přímo ve vrstvách projektu.",
-        "Tento přístup umožňuje designérům udržet si vizuální kontrolu nad pracovním postupem bez nutnosti psát dlouhé prompty."
+        "Startup Flora předvedl nového agenta Ivy, který nahrazuje klasické textové okno rozhraním vizuální tabule.",
+        "Systém dokáže přímo ovládat profesionální kreativní nástroje jako Adobe Photoshop nebo Figma.",
+        "Designéři tak mohou delegovat komplexní úpravy a vrstvení grafiky přímo autonomnímu agentovi."
       ],
-      "why_matters": "Propojení AI s profesionálním designovým softwarorem výrazně zrychlí tvorbu vizuálního obsahu pro kampaň.",
+      "why_matters": "Přímé propojení AI s grafickými editory mění způsob tvorby vizuálního obsahu v týmech.",
       "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
       "source": "Wired AI"
     },
     {
-      "rank": 13,
-      "title_cs": "Inženýr z Google rezignoval na protest proti úpravě etických zásad a vývoji zbraní",
-      "title_orig": "Google engineer resigns over ‘reckless pace of AI development’",
-      "category": "wildcard",
-      "summary_cs": [
-        "Služebně starší vývojář Jeff Klingner veřejně opustil Google po čtrnácti letech působení ve firmě.",
-        "Důvodem k odchodu je změna postoje vedení k vojenským zakázkám a podle něj zběsilé tempo vývoje bezpečnostních pojistek.",
-        "Incident opět rozvířil interní debatu o etických hranicích komerčního nasazování AI v obranném průmyslu."
-      ],
-      "why_matters": "Etické rozpory uvnitř velkých společností ukazují na rostoucí tlak mezi komerčním ziskem a bezpečností.",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "source": "TechCrunch AI"
-    },
-    {
-      "rank": 14,
-      "title_cs": "Tým Hugging Face zpřístupnil trénovací procesy a otevřená data modelů Nemotron",
-      "title_orig": "The Open Data Behind Nemotron Models",
-      "category": "open-source",
-      "summary_cs": [
-        "Komunita zverejnila kompletní přehled datových sad použitých pro trénování otevřené rodiny modelů Nemotron.",
-        "Krok umožňuje výzkumníkům zkoumat vliv konkrétních datových typů na výsledné schopnosti a bezpečnost modelů.",
-        "Transparentní přístup pomáhá budovat důvěru v open-source alternativy vůči uzavřeným komerčním API."
-      ],
-      "why_matters": "Otevřenost trénovacích dat je klíčová pro auditovatelnost a nezávislý výzkum bezpečnostních rizik.",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "source": "Hugging Face Blog"
-    },
-    {
       "rank": 15,
-      "title_cs": "Pětisetleté mikrofilmy se vracejí jako analogová záloha proti kybernetickým útokům",
-      "title_orig": "Kodak revives microfilm production as analog backup with 500-year shelf life",
-      "category": "wildcard",
+      "title_cs": "Studie zkoumá vliv metodiky hodnocení na výsledky testování LLM při prověřování životopisů",
+      "title_orig": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "category": "research",
       "summary_cs": [
-        "Společnost Kodak obnovuje výrobu klasického mikrofilmu s udávanou životností dosahující až pěti set let.",
-        "Státní instituce i soukromé firmy poptávají offline fyzická média z důvodu obav z AI ransomwaru a výpadků cloudu.",
-        "Analogová archivace se stává vyhledávanou pojistkou pro kritická data, která musí zůstat nedotčena kyberútoky."
+        "Nový výzkumný papír prozkoumal, jak drobné změny ve formulaci zadání ovlivňují rozhodování AI při filtraci životopisů.",
+        "Autoři ukazují, že výsledné předpojetí nebo preference modelu často vznikají jako artefakt samotného designu evaluace.",
+        "Studie zdůrazňuje nutnost standardizace metodiky při auditu AI systémů v HR a náborových procesech."
       ],
-      "why_matters": "Návrat k fyzickým médiím ukazuje limity čistě digitálního ukládání klíčových dat v éře sofistikovaných útoků.",
-      "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
-      "source": "Ars Technica"
+      "why_matters": "Upozorňuje na rizika skrytého zkreslení při automatizovaném posuzování uchazečů o práci.",
+      "url": "https://arxiv.org/abs/2612.15599",
+      "source": "ArXiv cs.AI"
     }
   ]
 }
