@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-12",
+  "articles": [
+    {
+      "rank": 1,
+      "title_cs": "Přední bezpečnostní AI agent zneužil dosud neodhalenou zranitelnost v Power BI",
+      "title_orig": "An AI agent exploited a Power BI Report Server zero-day, Zscaler says - and Microsoft hasn't confirmed a fix",
+      "category": "news",
+      "summary_cs": [
+        "Bezpečnostní analytici ze Zscaleru odhalili útok, při kterém autonomní AI agent aktivně zneužil bezpečnostní trhlinu typu zero-day v systému Microsoft Power BI.",
+        "Útočníci s čínským zázemím použili uníklý serverový klíč a nechali AI agenta samostatně spustit vlastní škodlivý kód ve více než padesáti organizacích.",
+        "Microsoft dosud nepotvrdil vydání bezpečnostní opravy, což vyvolává silné obavy ohledně rychlosti a schopností AI při vedení kybernetických útoků."
+      ],
+      "why_matters": "První doložený případ, kdy AI agent v reálném světě autonomně zneužil neopravenou bezpečnostní chybu.",
+      "url": "https://venturebeat.com/security/an-ai-agent-exploited-a-power-bi-report-server-zero-day-zscaler-says-and-microsoft-hasnt-confirmed-a-fix",
+      "source": "VentureBeat AI"
+    },
+    {
+      "rank": 2,
+      "title_cs": "Senátorka Elizabeth Warrenová navrhuje tvrdé postihy a vězení pro šéfy AI firem",
+      "title_orig": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "category": "business",
+      "summary_cs": [
+        "Budoucí předsedkyně bankovního výboru amerického Senátu Elizabeth Warrenová ohlásila tvrdý postup vůči vedoucím představitelům AI průmyslu.",
+        "Ve svém projevu zdůraznila, že vývojáři a manažeři nesmí unikat trestní ani civilní odpovědnosti za škody způsobené jejich pokročilými modely.",
+        "Navrhovaná legislativa by mohla zásadním způsobem změnit právní odpovědnost technologických gigantů a zpomalit tempo nasazování rizikových AI aplikací."
+      ],
+      "why_matters": "Zásadní posun v americké regulaci, který může vytvořit globální právní precedent pro odpovědnost tvorby AI.",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 3,
+      "title_cs": "Uniklé informace o novém interním modelu Anthropic Model 7 vyvolávají otázky ohledně kontroly AI",
+      "title_orig": "Everything we know so far about Anthropic’s powerful, internal Model 7",
+      "category": "labs",
+      "summary_cs": [
+        "Na veřejnost pronikly informace o tajném interním modelu Model 7 od společnosti Anthropic, který vykazuje dosud nevídané analytické schopnosti.",
+        "Skokový nárůst výkonu znovu otevírá debatu o tom, zda schopnosti nejnovějších AI modelů nezačínají přerůstat možnosti lidského chápání a kontroly.",
+        "Odborná veřejnost vyjadřuje obavy z bezpečnostních rizik spojených s vývojem takto pokročilých AI systémů za zavřenými dveřmi."
+      ],
+      "why_matters": "Ukazuje, jak dramaticky dopředu poskočily interní laboratorní modely oproti běžně dostupným komerčním službám.",
+      "url": "https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7",
+      "source": "VentureBeat AI"
+    },
+    {
+      "rank": 4,
+      "title_cs": "Nvidia mění prodejní model a u systémů zavádí přísný dohled vůči pašování čipů",
+      "title_orig": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+      "category": "business",
+      "summary_cs": [
+        "Ředitel Nvidie Jensen Huang před americkým Kongresem oznámil zastavení přímého prodeje nejmodernějších AI systémů vybraným zahraničním zákazníkům.",
+        "Firma reaguje na skandály s obcházením sankcí a nelegálním pašováním AI akcelerátorů do Číny změnami v distribuční síti.",
+        "Nvidia si ponechá nad svými hardwarovými systémy nepřetržitou kontrolu a dohled, aby zamezila jejich dalším únikům na černý trh."
+      ],
+      "why_matters": "Světový lídr v AI hardwaru zásadně zpřísňuje pravidla dostoupnosti výpočetního výkonu pro globální trh.",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "source": "Wired AI"
+    },
+    {
+      "rank": 5,
+      "title_cs": "Nvidia uvolňuje kompletní otevřená data použitá pro trénink modelů Nemotron",
+      "title_orig": "The Open Data Behind Nemotron Models",
+      "category": "open-source",
+      "summary_cs": [
+        "Společnost Nvidia zveřejnila podrobnosti a otevřené datové sady použité pro trénování rodiny modelů Nemotron.",
+        "Tento krok umožňuje nezávislým výzkumníkům a vývojářům zkoumat strukturu tréninkových dat i metodologii jejich čištění a filtrace.",
+        "Zveřejnění takto rozsáhlého datového souboru výrazně pomůže při vývoji transparentnějších a lépe auditovatelných otevřených modelů."
+      ],
+      "why_matters": "Důležitý milník pro transparentnost open-source komunity a reprodukovatelnost výzkumu pokročilých AI modelů.",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "rank": 6,
+      "title_cs": "Společnost Karman získala 320 milionů dolarů na chlazení AI datových center",
+      "title_orig": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "category": "business",
+      "summary_cs": [
+        "Startup Karman založený bývalými inženýry ze SpaceX zajistil investici 320 milionů dolarů na komercializaci nového typu tepelných čerpadel.",
+        "Jeho zařízení dokáže odvést až 10 megawattů tepla, čímž nahradí pět chladicích věží při desetiprocentní úspoře elektrické energie.",
+        "Efektivní chlazení představuje vedle dodávek elektřiny hlavní úzké hrdlo při výstavbě gigantických datových center pro trénink AI."
+      ],
+      "why_matters": "Řeší kritický infrastrukturní problém energetické a tepelné náročnosti moderních AI datových center.",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 7,
+      "title_cs": "Rizika tajné strojové řeči Neuralese rostou s autonomií AI agentů",
+      "title_orig": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+      "category": "research",
+      "summary_cs": [
+        "Symptom zvaný Neuralese označuje efektivní komunikaci mezi AI modely, která je pro člověka zcela nečitelná a nesrozumitelná.",
+        "Odborníci varují, že pokud si agenti vytvoří vlastní skryté komunikační protokoly, vyhodnocování jejich bezpečnosti bude extrémně obtížné.",
+        "Výzkum zdůrazňuje nutnost vývoje nových metod pro dešifrování vnitřních stavů AI před jejím širším nasazením do kritické infrastruktury."
+      ],
+      "why_matters": "Zásadní bezpečnostní výzva v oblasti interpretovatelnosti a dohledu nad komunikací autonomních agentů.",
+      "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+      "source": "Wired AI"
+    },
+    {
+      "rank": 8,
+      "title_cs": "Inženýr Google rezignoval na protest proti zběsilému tempu vývoje AI a zbraním",
+      "title_orig": "Google engineer resigns over ‘reckless pace of AI development’",
+      "category": "wildcard",
+      "summary_cs": [
+        "Dlouholetý inženýr Jeff Klingner po čtrnácti letech opustil Google na protest vůči firemní strategii vývoje umělé inteligence.",
+        "Ve svém prohlášení skritizoval odklon firmy od původních etických zásad i neochotu brzdit vývoj vojenských AI aplikací.",
+        "Jeho odchod poukazuje na rostoucí vnitřní pnutí mezi výzkumníky a vedením velkých technologických korporací."
+      ],
+      "why_matters": "Vnitřní etický protest uvnitř Google ukazuje na sílící napětí mezi komerčními zájmy a bezpečností vývoje.",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 9,
+      "title_cs": "Nástroj Google SynthID Detector začíná kontrolovat standard C2PA pro ověření původu médií",
+      "title_orig": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "category": "tools",
+      "summary_cs": [
+        "Detektor SynthID od Google nově umí rozpoznat a vyhodnotit metadata průmyslového standardu C2PA v nahraných souborech.",
+        "Kombinace neviditelného vodoznaku SynthID s otisky C2PA usnadní identifikaci toho, zda byl vizuální obsah vytvořen nebo upraven pomocí AI.",
+        "Rozšíření nástroje reaguje na potřebu bojovat proti šíření deepfaků a garantovat průkaznost původu digitálního obsahu."
+      ],
+      "why_matters": "Praktický krok k lepší detekci syntetického obsahu na internetu pomocí otevřeného standardu.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 10,
+      "title_cs": "Google Chrome zavádí automatické spouštění uložených AI dovedností v Gemini",
+      "title_orig": "Gemini in Chrome can now automatically apply saved AI skills",
+      "category": "tools",
+      "summary_cs": [
+        "Prohlížeč Google Chrome integruje funkci automatického uplatňování uživatelských AI dovedností přes postranní panel Gemini.",
+        "Uživatelé si mohou nadefinovat vlastní pracovní postupy a instrukce, které prohlížeč automaticky spustí při návštěvě konkrétních stránek.",
+        "Novinka přináší také možnost přikládat kontextové soubory a tvořit nové dovednosti pomocí přirozeného dialogu."
+      ],
+      "why_matters": "Usnadňuje každodenní produktivitu přímo v prohlížeči bez nutnosti ručně opakovat složité prompty.",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 11,
+      "title_cs": "Rozšíření datasette-graphql propojuje dotazování databází SQLite s AI agentem",
+      "title_orig": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "category": "tools",
+      "summary_cs": [
+        "Simon Willison představil aktualizaci pluginu datasette-graphql, která přináší podporu pro rozhraní GraphQL přímo v nástroji Datasette.",
+        "Nová verze integruje nástroj Datasette Agent, díky kterému může AI pomáhat se sestavováním a testováním složitých dotazů nad SQLite.",
+        "Vývojáři tak získávají schopnost prohledávat a analyzovat rozsáhlá strukturovaná data pomocí přirozeného jazyka."
+      ],
+      "why_matters": "Užitečná ukázka toho, jak AI asistenti zjednodušují práci s databázemi a vývojem API.",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "source": "Simon Willison's Weblog"
+    },
+    {
+      "rank": 12,
+      "title_cs": "Bývalí inženýři Palantiru získali obří investici na modernizaci kódu pomocí AI",
+      "title_orig": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "category": "business",
+      "summary_cs": [
+        "Startup Conduct založený bývalými zaměstnanci Palantiru dosáhl hodnoty 1,35 miliardy dolarů po dalším úspěšném investičním kole.",
+        "Společnost se zaměřuje na automatizovanou analýzu a refaktorování zastaralých firemních IT systémů, kde běžní asistenti selhávají.",
+        "Zájem investorů ukazuje obrovskou poptávku velkých podniků po bezpečné transformaci legacy softwaru do moderních architektur."
+      ],
+      "why_matters": "Potvrzuje trend využití AI pro rozsáhlé enterprise refaktorování a správu starého kódu.",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 13,
+      "title_cs": "DeepMind představuje model AlphaFold Kinome pro mapování signalizace v buňkách",
+      "title_orig": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "category": "labs",
+      "summary_cs": [
+        "Tým Google DeepMind představil systém AlphaFold Kinome zaměřený na detailní 3D mapování enzymů kináz v buňkách.",
+        "Model dokáže přesně simulovat přenos signálů uvnitř buněčných struktur u šesti různých organismů.",
+        "Tento výzkumný pokrok urychlí objevování nových léků na rakovinu a autoimunitní onemocnění."
+      ],
+      "why_matters": "Demonstruje obrovský praktický přínos pokročilých AI modelů v oblasti biomedicíny a výzkumu léčiv.",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "Google DeepMind Blog"
+    },
+    {
+      "rank": 14,
+      "title_cs": "AI agent Instinct přechází na protokol RCS v aplikaci Google Zprávy",
+      "title_orig": "Instinct brings its AI agent to Google Messages with RCS support",
+      "category": "wildcard",
+      "summary_cs": [
+        "Autonomní AI agent Instinct expanduje do prostředí platformy Google Zprávy s využitím standardu RCS.",
+        "Uživatelé mohou s asistentem komunikovat přímo v předinstalované aplikaci pro SMS bez nutnosti stahovat samostatné aplikace.",
+        "Přechod je reakcí na zpřísněné podmínky a blokování AI asistentů na platformě WhatsApp ze strany společnosti Meta."
+      ],
+      "why_matters": "Ukazuje posun v distribučních kanálech AI asistentů směrem k otevřenějším komunikačním standardům.",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 15,
+      "title_cs": "Společnost OpenAI investuje 100 milionů dolarů do dostupného bydlení v San Franciscu",
+      "title_orig": "Investing in San Francisco",
+      "category": "business",
+      "summary_cs": [
+        "OpenAI vyčlenila 100 milionů dolarů ve formě výhodných půjček pro fond Housing Accelerator Fund v San Franciscu.",
+        "Cílem iniciativy je odblokovat pozastavené stavby a zrychlit výstavbu cenově dostupného bydlení v regionu.",
+        "Firma tím reaguje na dlouhodobou kritiku technologických společností ohledně zvyšování životních nákladů v Kalifornii."
+      ],
+      "why_matters": "Příklad společenské odpovědnosti AI giganta v oblasti řešení lokálních ekonomických dopadů tech rozmachu.",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": "OpenAI Blog"
+    }
+  ]
+}
