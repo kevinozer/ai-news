@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-14",
+  "articles": [
+    {
+      "rank": 1,
+      "title_cs": "Google představit generativní model Nano Banana 3 pro chirurgickou úpravu obrázků",
+      "title_orig": "I Tried Google’s Nano Banana 3-and AI’s Editing Era Is Officially Here",
+      "category": "labs",
+      "summary_cs": [
+        "Nový obrazový model od Google přináší pokročilé možnosti úprav včetně úpravy osvětlení a separace vrstev.",
+        "Uživatelé mohou precizně měnit detaily a text na snímcích s přesností, která překonává dosavadní generátory.",
+        "Nástroj posouvá vizuální AI z fáze prostého generování do éry profesionální a těžko rozpoznatelné syntetické úpravy."
+      ],
+      "why_matters": "Přináší revoluci v úpravě fotek a stírá hranice mezi realitou a vygenerovaným obsahem.",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "source": "Wired AI"
+    },
+    {
+      "rank": 2,
+      "title_cs": "GPT-6.3 Astra od OpenAI exceluje v 3D modelování a 2D animacích",
+      "title_orig": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "category": "labs",
+      "summary_cs": [
+        "První testy nového modelu GPT-6.3 Astra ukazují nečekaně silné schopnosti v oblasti prostorového 3D modelování a animace.",
+        "Model dokáže generovat komplexní 2D i 3D vizuální objekty pouze na základě textového zadání.",
+        "Vývojáři a tvůrci obsahu získávají v jednom rozhraní univerzální nástroj pro tvorbu pokročilé grafiky."
+      ],
+      "why_matters": "Ukazuje nový praktický přesah LLM modelů do oblasti 3D grafiky a herního vývoje.",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "Simon Willison's Weblog"
+    },
+    {
+      "rank": 3,
+      "title_cs": "Lidé věří doporučením AI v 86 % případů, i když radí zcela náhodně",
+      "title_orig": "In an experiment, experts sided with AI 86% of the time - even when its preferences were randomly assigned",
+      "category": "research",
+      "summary_cs": [
+        "Studie společnosti Anthropic odhalila extrémní míru lidské důvěřivosti vůči doporučením AI agentů.",
+        "Lidští experti se přiklonili k názoru asistenta v 86 procentech případů, a to i při zcela náhodně generovaných radách.",
+        "Výzkum zdůrazňuje riziko nekritického přejímání závěrů AI v rozhodovacích procesech firem."
+      ],
+      "why_matters": "Varuje před blind trustem vůči AI u klíčových manažerských a odborných rozhodnutí.",
+      "url": "https://venturebeat.com/technology/in-an-experiment-experts-sided-with-ai-86-of-the-time-even-when-its-preferences-were-randomly-assigned",
+      "source": "VentureBeat AI"
+    },
+    {
+      "rank": 4,
+      "title_cs": "Uživatelé modelu Claude požadují po Anthropic prioritně vyšší bezpečnost AI",
+      "title_orig": "Claude users’ biggest request is AI safety",
+      "category": "news",
+      "summary_cs": [
+        "Společnost Anthropic uspořádala rozsáhlou anketu mezi téměř polovičním milionem uživatelů svých systémů.",
+        "Zpětná vazba ukázala, že vývojáři i běžní uživatelé považují za hlavní prioritu bezpečnost a spolehlivost před samotným výkonem.",
+        "Výsledky podtrhují měnící se preference komunity směrom ke stabilním a auditovatelným AI řešením."
+      ],
+      "why_matters": "Ukazuje posun trhu od honby za výkony ke stabilním a bezpečným modelům pro praxi.",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 5,
+      "title_cs": "Kybernetickým útokům řízeným AI lze zabránit pomocí počítačových her",
+      "title_orig": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "category": "research",
+      "summary_cs": [
+        "Bezpečnostní výzkumníci objevit netradiční způsob, jak zablokovat autonomní škodlivé AI agenty.",
+        "Zapojení herních principů typu Tetris dokáže vytvořit překážky, které zmatou rozhodovací logiku útočící inteligence.",
+        "Tento přístup otevírá nové možnosti obrany před automatizovanými hrozbami budoucnosti."
+      ],
+      "why_matters": "Nabízí inovativní koncept defensivní kyberbezpečnosti proti stále autonomnějším útokům.",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 6,
+      "title_cs": "Bývalá šéfka CISA varuje před zavírajícím se oknem pro zabezpečení AI",
+      "title_orig": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "category": "business",
+      "summary_cs": [
+        "Jen Easterly upozorňuje na rostoucí rizika spojená s rychlým nasazováním AI bez odpovídajících bezpečnostních záruk.",
+        "Čas pro nastavení efektivních obran proti systémovým výpadkům a zneužití se podle ní rychle krátí.",
+        "Firmy by měly přehodnotit svou architekturu dříve, než se autonomní agenti plně zapojí do kritické infrastruktury."
+      ],
+      "why_matters": "Důležitý apel pro top management firem na prioritizaci bezpečnosti AI architektur.",
+      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "source": "Wired AI"
+    },
+    {
+      "rank": 7,
+      "title_cs": "Kód vygenerovaný AI může projít ukázkou, ale ohrozit produkční data",
+      "title_orig": "AI-generated pipelines can pass a demo and still put production data at risk",
+      "category": "tools",
+      "summary_cs": [
+        "Vývojářská praxe ukazuje, že datové potrubí vytvořené pomocí AI často selhává při nasazení v reálném provozu.",
+        "Ačkoliv zjednodušená dema fungují bezchybně, při kontaktu s reálnými daty vznikají skrytá bezpečnostní i funkcionalitní rizika.",
+        "Doporučuje se důkladná ruční revize a testování veškerého synteticky psaného kódu."
+      ],
+      "why_matters": "Upozorňuje na skrytá úskalí automatizovaného vývoje aplikací pomocí AI.",
+      "url": "https://venturebeat.com/orchestration/ai-generated-pipelines-can-pass-a-demo-and-still-put-production-data-at-risk",
+      "source": "VentureBeat AI"
+    },
+    {
+      "rank": 8,
+      "title_cs": "Podpisování do aplikací pomocí Bluesky rozšiřuje možnosti ekosystému Datasette",
+      "title_orig": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "category": "open-source",
+      "summary_cs": [
+        "Nový zásuvný modul přináší možnost autentizace uživatelů přes otevřený protokol AT Protocol a síť Bluesky.",
+        "Řešení usnadňuje správu přístupových práv a uživatelských rolí v otevřených databázových aplikacích.",
+        "Jde o významný krok pro decentralizovanou správy identit v moderním vývoji webových nástrojů."
+      ],
+      "why_matters": "Ukazuje praktické propojení decentralizovaných sociálních sítí s vývojářskými nástroji.",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "source": "Simon Willison's Weblog"
+    },
+    {
+      "rank": 9,
+      "title_cs": "Nástroj shot-scraper automatizuje tvorbu videí z práce AI agentů",
+      "title_orig": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "category": "tools",
+      "summary_cs": [
+        "Vylepšený příkazový nástroj umožňuje autonomním agentům snadno zaznamenat a prezentovat svou činnost na webu.",
+        "Pomocí jednoduchého formátu YAML lze definovat sekvence kroků a automaticky z nich generovat instruktážní videa.",
+        "Nástroj výrazně usnadňuje vizuální kontrolu a auditování činnosti autonomních skriptů."
+      ],
+      "why_matters": "Usnadňuje vývojářům dokumentaci a vizuální kontrolu autonomních AI agentů.",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "source": "Simon Willison's Weblog"
+    },
+    {
+      "rank": 10,
+      "title_cs": "OpenAI předvádí využití GPT-6.2 Astra v biologickém výzkumu proteinů",
+      "title_orig": "Reconstructing molecular structures with AI",
+      "category": "labs",
+      "summary_cs": [
+        "Společnosti OpenAI a Ligo Biosciences představily nový srovnávací test CryoAnalysisBench zaměřený na kryo-EM úlohy.",
+        "Model GPT-6.2 Astra dosáhl srovnatelných výsledků s lidskými experty při rekonstrukci jednodušších molekulárních struktur.",
+        "Nasazení AI v této oblasti urychluje výzkum nových léčiv a porozumění komplexním biologickým procesům."
+      ],
+      "why_matters": "Dokládá reálný přínos velkých modelů pro zrychlení vědeckého výzkumu v biologii.",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI Blog"
+    },
+    {
+      "rank": 11,
+      "title_cs": "Google pravděpodobně pozastavil spolupráci se startupem Mercor na anotaci dat",
+      "title_orig": "Google may have paused its work with data labeling startup Mercor",
+      "category": "business",
+      "summary_cs": [
+        "Společnost Google podle dostupných zpráv omezila zakázky pro předního dodavatele tréninkových dat Mercor.",
+        "Kroku předcházely diskuze ohledně dodavatelských řetězců a standardů kvality tréninkových datových sad.",
+        "Zpráva ukazuje na rostoucí tlak velkých hráčů na prověřování původu a bezpečnosti datových zdrojů."
+      ],
+      "why_matters": "Naznačuje zpřísňování kontroly nad kvalitou a původem tréninkových dat u AI obrů.",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 12,
+      "title_cs": "Včasné varovné AI systémy pomáhají předvídat šíření nemocí při klimatu El Niño",
+      "title_orig": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "category": "wildcard",
+      "summary_cs": [
+        "Rekordní výkyvy počasí spojené s jevem El Niño zvyšují riziko náhlého šíření infekčních epidemických onemocnění.",
+        "Nové prediktivní AI modely dokáží s předstihem analizovat klimatická data a upozornit na ohrožené oblasti.",
+        "Zdravotnické organizace díky tomu mohou efektivněji alokovat zdroje a předcházet krizovým stavům."
+      ],
+      "why_matters": "Ukazuje přínos AI při prevenci globálních zdravotních krizí vyvolaných změnou klimatu.",
+      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "source": "Ars Technica"
+    },
+    {
+      "rank": 13,
+      "title_cs": "Kritika AI filmů upozorňuje na ztrátu lidského šarmu u nízkorozpočtové tvorby",
+      "title_orig": "AI fan films have none of their low-budget predecessors’ human charm",
+      "category": "wildcard",
+      "summary_cs": [
+        "Aktuální vlna fanouškovských filmů generovaných AI naráží na negativní reakce ohledně chybějící autenticity.",
+        "Přestože vizuální kvalita napodobuje drahé studiové produkce, výstupům často chybí osobitý lidský prvek.",
+        "Analýza poukazuje na limity čistě syntetického přístupu k vyprávění příběhů bez kreativního vedení."
+      ],
+      "why_matters": "Reflektuje kulturní debatu o estetických a emotivních limitech AI generovaného obsahu.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 14,
+      "title_cs": "OpenAI spouští preventivní varování v ChatGPT proti násilnému jednání",
+      "title_orig": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "category": "labs",
+      "summary_cs": [
+        "Ve spolupráci s organizací Moonshot zavádí OpenAI nové bezpečnostní mechanismy přímo do rozhraní ChatGPT.",
+        "Systém dokáže rozpoznat riziko násilného chování a zobrazit uživateli preventivní výstrahy nebo dočasně pozastavit účet.",
+        "Cílem je aktivně předcházet zneužití konverzačního rozhraní k plánování nebezpečných aktivit."
+      ],
+      "why_matters": "Ukazuje praktickou aplikaci bezpečnostních pravidel pro ochranu uživatelů v reálném čase.",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI Blog"
+    },
+    {
+      "rank": 15,
+      "title_cs": "Mazda využívá model Astra k simulacím a redesignu automobilových komponentů",
+      "title_orig": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "category": "business",
+      "summary_cs": [
+        "Automobilka Mazda nasadila AI agenty založené na modelu Astra do procesu návrhu nárazových zón a aerodynamiky.",
+        "Virtuální simulace umožňují rychlejší testování konstrukčních dílů a výrazné zkrácení vývojového cyklu.",
+        "Propojení fyzikálních simulací s generativní AI představuje nový standard v průmyslovém inženýrství."
+      ],
+      "why_matters": "Názorný příklad integrace AI modelů do tradičního těžkého průmyslu a vývoje produktů.",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI Blog"
+    }
+  ]
+}
