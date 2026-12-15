@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-15",
+  "articles": [
+    {
+      "rank": 1,
+      "title_cs": "OpenAI představit Skydive pro hlasové ovládání počítače v reálném čase",
+      "title_orig": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime",
+      "category": "labs",
+      "summary_cs": [
+        "OpenAI spouští rozhraní Skydive integrované přímo do desktopové aplikace ChatGPT pro macOS.",
+        "Agent sleduje obrazovku přes živý video kanál a dokáže v reálném čase ovládat myš i klávesnici pomocí hlasových příkazů.",
+        "Systém využívá nový model GPT-6.1 Terra a dosahuje výrazně vyšší rychlosti než předchozí řešení."
+      ],
+      "why_matters": "Posouvá ovládání počítače hlasem na zcela novou úroveň reálné použitelnosti.",
+      "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime",
+      "source": "VentureBeat AI"
+    },
+    {
+      "rank": 2,
+      "title_cs": "Google spouští autonomního agenta Gemini v aplikacích pro web i desktop",
+      "title_orig": "The free Gemini Agent begins rolling out in Gemini app today",
+      "category": "labs",
+      "summary_cs": [
+        "Google uvolňuje svého nového autonomního agenta bezplatně pro všechny uživatele v prvních vlnách zemí.",
+        "Agent Gemini funguje v rámci jediného nepřetržitého vlákna napříč mobilními i desktopovými platformami.",
+        "Systém dokáže proaktivně nabízet pomoc a navazovat na rozpracovaný kontext bez nutnosti nových dotazů."
+      ],
+      "why_matters": "Google zpřístupňuje pokročilé agentní funkce široké veřejnosti zcela zdarma.",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "source": "Ars Technica"
+    },
+    {
+      "rank": 3,
+      "title_cs": "Daniel Vávra o využití AI při vývoji her a výzvách oboru",
+      "title_orig": null,
+      "category": "wildcard",
+      "summary_cs": [
+        "Známý český vývojář Daniel Vávra popisuje, jak aktivně zapojuje umělou inteligenci do vývoje nového herního titulu.",
+        "Odmítá odpor k moderním technologiím v herním průmyslu a považuje jej za nepochopení vývoje.",
+        "Tvrdí, že s dnešními nástroji AI by vývoj komplexních her trval pouhý zlomek původního času."
+      ],
+      "why_matters": "Pohled předního českého vývojáře na praktický dopad AI v herním průmyslu.",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI Blog"
+    },
+    {
+      "rank": 4,
+      "title_cs": "Perplexity získává novou investici a dosahuje hodnocení 35 miliard dolarů",
+      "title_orig": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "category": "business",
+      "summary_cs": [
+        "AI vyhledávač Perplexity dokončil další kolo financování za účasti společnosti Nvidia.",
+        "Hodnota vyhledávacího startupu tím vzrostla na úctyhodných 35 miliard dolarů.",
+        "Růst je tažen především úspěšným přechodem na firemní zákazníky a enterprise řešení."
+      ],
+      "why_matters": "Potvrzuje masivní komerční úspěch alternativních AI vyhledávačů na trhu.",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 5,
+      "title_cs": "Rozsáhlý kyberútok na ČVUT pravděpodobně řídili autonomní AI agenti",
+      "title_orig": null,
+      "category": "wildcard",
+      "summary_cs": [
+        "Detailní analýza kybernetického incidentu na ČVUT ukazuje na využití pokročilých AI agentů.",
+        "Útočníci nezneužili dříve uváděnou zranitelnost PHP2Shell, ale jinou slabinu v infrastruktuře.",
+        "Rozsah a rychlost útoku předčily dosavadní zkušenosti bezpečnostních týmů na českých vysokých školách."
+      ],
+      "why_matters": "První velký případ využití AI agentů k pokročilému kyberútoku v ČR.",
+      "url": "https://www.lupa.cz/clanky/slo-nejspis-o-utok-s-vyuzitim-ai-agentu-podivejte-se-do-zakulisi-velkeho-kyberincidentu-na-cvut/",
+      "source": "Lupa.cz"
+    },
+    {
+      "rank": 6,
+      "title_cs": "Apple vydává iOS 27.3 s rozšiřujícími AI funkcemi pro Siri",
+      "title_orig": "Apple’s iOS 27.3 update expands Siri AI",
+      "category": "news",
+      "summary_cs": [
+        "Apple uvolnil aktualizaci iOS 27.3, která přináší další rozšíření schopností chytré asistentky Siri.",
+        "Vylepšení se dočkaly také integrované aplikace Safari, Zdraví a Apple TV.",
+        "Jde o další krok v postupné transformaci ekosystému po zářijovém představení generativní Siri."
+      ],
+      "why_matters": "Přináší pokročilejší AI schopnosti přímo do zařízení milionů uživatelů.",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 7,
+      "title_cs": "Apple odkládá funkce Siri Recap a Live Rewind kvůli ladění",
+      "title_orig": "Apple is delaying Siri Recap and Live Rewind",
+      "category": "news",
+      "summary_cs": [
+        "Funkce pro neustálé odposlouchávání na Apple Watch nebudou součástí nejnovější verze systému.",
+        "Apple reaguje na zpětnou vazbu ohledně soukromí a potvrdil potřebu dalšího ladění technologií.",
+        "Společnost chce nejprve vyřešit obavy komunity, než umožní trvalý záznam zvuku."
+      ],
+      "why_matters": "Ukazuje opatrnost velkých hráčů při zavádění funkcí narušujících soukromí.",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 8,
+      "title_cs": "OpenAI představuje strategii k zachování lidského dohledu nad superinteligencí",
+      "title_orig": "Preserving human understanding in the age of superintelligence",
+      "category": "labs",
+      "summary_cs": [
+        "OpenAI publikovala plán na zachování lidského řízení výzkumu AI i při příchodu pokročilých modelů.",
+        "Firma explicitně uvedla, že nebude usilovat o plné rekurzivní samovylepšování bez kontroly.",
+        "Prioritou zůstává srozumitelnost vnitřních pochodů systémů pro lidské výzkumníky."
+      ],
+      "why_matters": "Zásadní vyjádření lídra trhu k bezpečnostním rizikům autonomní AI.",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI Blog"
+    },
+    {
+      "rank": 9,
+      "title_cs": "Hugging Face uvádí programmatic inference pro kompilaci požadavků",
+      "title_orig": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "category": "open-source",
+      "summary_cs": [
+        "Nový přístup převedení uživatelských dotazů do samozkontrolujících se spustitelných programů.",
+        "Metoda výrazně zvyšuje spolehlivost výstupů u složitých logických úloh a kódování.",
+        "Systém ověřuje správnost generovaného řešení ještě před vrácením finální odpovědi."
+      ],
+      "why_matters": "Nová technika zvyšující přesnost a spolehlivost otevřených AI modelů.",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "rank": 10,
+      "title_cs": "SledováníTV zavádí rozdělení zpravodajství podle témat pomocí AI",
+      "title_orig": null,
+      "category": "news",
+      "summary_cs": [
+        "Internetová televize SledováníTV spustila novou funkci Momenty pro automatické členění pořadů.",
+        "Umělá inteligence sama identifikuje jednotlivé reportáže ve vysílání ČT1, Novy a Primy.",
+        "Diváci tak mohou snadno přecházet na konkrétní témata bez ručního přetáčení záznamu."
+      ],
+      "why_matters": "Praktické využití AI pro zjednodušení konzumace médií v České republice.",
+      "url": "https://www.lupa.cz/aktuality/sledovanitv-rozdeli-televizni-zpravy-pomoci-umele-inteligence-divak-si-vybere-co-ho-zajima/",
+      "source": "Lupa.cz"
+    },
+    {
+      "rank": 11,
+      "title_cs": "Meta čelí žalobám kvůli tajnému skenování miliónů tištěných knih pro trénink AI",
+      "title_orig": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "category": "business",
+      "summary_cs": [
+        "Interní dokumenty odhalily plán Mety obcházet autorská práva nakupováním a ničením fyzických knih.",
+        "Průmyslové skenery měly digitalizovat miliony titulů bez souhlasu držitelů práv.",
+        "Vydavatelé využívají tato zjištění v probíhajících právních sporech týkajících se trénovacích dat."
+      ],
+      "why_matters": "Klíčový precedens pro posuzování legality trénování AI na autorských dílech.",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 12,
+      "title_cs": "Startup Kara získal investici na chlazení čipů pomocí syntetických diamantů",
+      "title_orig": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "category": "tools",
+      "summary_cs": [
+        "Společnost Kara získala 8,2 milionu dolarů na vývoj pokročilého chlazení pro AI hardware.",
+        "K odvodu tepla z extrémně zatížených procesorů využívá synteticky pěstované diamanty.",
+        "Chlazení se stává jedním z největších technických a finančních omezení moderních datacentrem."
+      ],
+      "why_matters": "Inovativní řešení kritického problému se spotřebou a přehříváním AI hardwaru.",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 13,
+      "title_cs": "Farmaceutické firmy platí lékařům za vytváření jejich AI klonů",
+      "title_orig": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "category": "news",
+      "summary_cs": [
+        "Startupy platí specialistům až 500 dolarů za hodinu za vytvoření jejich digitálních dvojníků.",
+        "Farmaceutické firmy následně dělají průzkumy trhu s týmito AI klony místo reálných doktorů.",
+        "Postup šetří čas i náklady, ale vyvolává otázky ohledně přesnosti a etiky takových dat."
+      ],
+      "why_matters": "Ukazuje nový trend automatizace průzkumu trhu v citlivých oborech.",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "rank": 14,
+      "title_cs": "Český startup Macromo škáluje marketing pomocí AI hlasů a překladů",
+      "title_orig": null,
+      "category": "news",
+      "summary_cs": [
+        "Longevity startup Macromo dokázal expandovat na dva nové trhy s redukovaným týmem.",
+        "Klonování hlasů a automatizované překlady agentů nahradily práci seniorních pracovníků.",
+        "Firma se však záměrně vyhýbá plně generovaným videím kvůli ztrátě důvěryhodnosti u zákazníků."
+      ],
+      "why_matters": "Ukázka efektivního využití AI agentů pro zahraniční expanzi české firmy.",
+      "url": "https://cc.cz/ze-tri-marketeru-zustala-jen-ta-nejjuniornejsi-jak-startup-z-cuprovy-skupiny-diky-ai-vyrazil-na-dva-nove-trhy/",
+      "source": "CzechCrunch"
+    },
+    {
+      "rank": 15,
+      "title_cs": "Oracle deklaruje plné finanční krytí AI infrastruktury až do roku 2030",
+      "title_orig": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+      "category": "business",
+      "summary_cs": [
+        "Oracle odmítá obavy ze splasknutí AI bubliny a potvrzuje zajištění financí na investice.",
+        "Infrastruktura pro AI trénink a provoz má být plně pokryta pro celou druhou polovinu dekády.",
+        "Analytici však stále poukazují na mezeru mezi kapitálovými výdaji a reálnými příjmy z AI služeb."
+      ],
+      "why_matters": "Signalizuje odhodlání velkých technologických firem pokračovat v masivních investicích.",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "source": "TechCrunch AI"
+    }
+  ]
+}
