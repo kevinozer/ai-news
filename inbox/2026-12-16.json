@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-16T00:22:04.553393+00:00",
+  "generated_at": "2026-12-16T05:03:47.986736+00:00",
   "date": "2026-12-16",
-  "article_count_unique": 168,
-  "article_count_raw": 168,
+  "article_count_unique": 158,
+  "article_count_raw": 158,
   "source_stats": [
     {
       "source_id": "techcrunch_ai",
       "status": "ok",
-      "count": 17,
-      "raw_count": 17
+      "count": 18,
+      "raw_count": 18
     },
     {
       "source_id": "verge_ai",
@@ -103,8 +103,8 @@
     {
       "source_id": "simonw",
       "status": "ok",
-      "count": 4,
-      "raw_count": 4
+      "count": 8,
+      "raw_count": 8
     },
     {
       "source_id": "latent_space",
@@ -138,9 +138,9 @@
     },
     {
       "source_id": "arxiv_cs_ai",
-      "status": "ok",
-      "count": 15,
-      "raw_count": 751
+      "status": "error",
+      "error": "RuntimeError: Feed parse error: <unknown>:2:0: syntax error",
+      "count": 0
     },
     {
       "source_id": "arxiv_cs_lg",
@@ -164,7 +164,7 @@
       "source_id": "lupa_cz",
       "status": "ok",
       "count": 4,
-      "raw_count": 14
+      "raw_count": 13
     },
     {
       "source_id": "czechcrunch",
@@ -174,6 +174,30 @@
     }
   ],
   "articles": [
+    {
+      "id": "a362c80b4bcdc15b",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "published_at": "2026-12-16T03:42:00+00:00",
+      "author": "Ivan Mehta",
+      "summary_raw": "Muse app will be available only on iOS in India at launch",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "662b2d4b60e7e932",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "published_at": "2026-12-15T23:54:07+00:00",
+      "author": "",
+      "summary_raw": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to support things like importing arbitrary data and running data cleanup operations that can't be expressed using just SQL queries. Today's video is a demo of the brand new datasette-agent-sandbox-sprites plugin, the first backend for my planned general datasette-agent-sandbox abstraction. Disclaimer: Fly.io have sponsored my work in the past, but I am independently excited about Sprites and have not been compensated for this video. I don't do sponsored content. Tags: sandboxing , datasette , fly , datasette-agent",
+      "hero_image": null,
+      "source_id": "simonw",
+      "source_name": "Simon Willison's Weblog",
+      "category": "commentary"
+    },
     {
       "id": "7c47c2c290c133fa",
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
@@ -221,6 +245,42 @@
       "source_id": "venturebeat_ai",
       "source_name": "VentureBeat AI",
       "category": "news"
+    },
+    {
+      "id": "df74bd2c1a62a7bf",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "published_at": "2026-12-15T22:58:14+00:00",
+      "author": "",
+      "summary_raw": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
+      "hero_image": null,
+      "source_id": "simonw",
+      "source_name": "Simon Willison's Weblog",
+      "category": "commentary"
+    },
+    {
+      "id": "a783570b2fa8184f",
+      "title": "datasette-agent-sandbox 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+      "published_at": "2026-12-15T22:50:58+00:00",
+      "author": "",
+      "summary_raw": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
+      "hero_image": null,
+      "source_id": "simonw",
+      "source_name": "Simon Willison's Weblog",
+      "category": "commentary"
+    },
+    {
+      "id": "10d3d1942d136c4d",
+      "title": "datasette-secrets 0.3a1",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+      "published_at": "2026-12-15T22:27:05+00:00",
+      "author": "",
+      "summary_raw": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
+      "hero_image": "https://static.simonwillison.net/static/2026/datasette-secrets-ui.webp",
+      "source_id": "simonw",
+      "source_name": "Simon Willison's Weblog",
+      "category": "commentary"
     },
     {
       "id": "bc31ee9dbee86925",
@@ -300,7 +360,7 @@
       "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
       "published_at": "2026-12-15T20:49:47+00:00",
       "author": "Russell Brandom",
-      "summary_raw": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+      "summary_raw": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
       "hero_image": null,
       "source_id": "techcrunch_ai",
       "source_name": "TechCrunch AI",
@@ -893,186 +953,6 @@
       "source_id": "lupa_cz",
       "source_name": "Lupa.cz",
       "category": "cz"
-    },
-    {
-      "id": "f0f93673526cb7ea",
-      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
-      "url": "https://arxiv.org/abs/2612.19048",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "author": "Kiran Pradeep, Aditya Tomar, Nihar Ranjan Sahoo, Pushpak Bhattacharyya",
-      "summary_raw": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias in mathematical reasoning. However, cultural adaptation often modifies more than cultural semantics: replacing currencies, measurement units, and quantities can simultaneously introduce substantial numerical perturbations, making it difficult to determine whether performance degradation is caused by culture or by changes to the numerical structure of the problem. For every problem, we independently manipulate two dimensions: cultural entities, including names, foods, locations, currencies, and units, and numerical values resulting from metric and currency transformations. This produces three controlled variants in addition to the original benchmark: Culture-Only, Values-Only, and Full-Adaptation, enabling direct comparison of the effect of cultural semantics against that of numerical perturbation. Controlled scaling experiments reinforce the finding that reasoning accuracy deteriorates progressively as numerical magnitudes are increased, even when the linguistic and cultural content of the problems remains unchanged. Additional perturbation experiments further show that LLM performance can degrade under culturally neutral transformations, indicating that sensitivity to benchmark modification is not uniquely associated with non-Western entities.",
-      "hero_image": null,
-      "source_id": "arxiv_cs_ai",
-      "source_name": "ArXiv cs.AI",
-      "category": "research"
-    },
-    {
-      "id": "394bdd436c74743f",
-      "title": "The Last Mile of Model Safety: Targeted Model Repair",
-      "url": "https://arxiv.org/abs/2612.19057",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "author": "Pratinav Seth, Ashim Dhor, Saisab Sadhu, Soham Bhattacharjee, Hem Gosalia, Vinay Kumar Sankarapu",
-      "summary_raw": "arXiv:2612.19057v1 Announce Type: new Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement. It then needs to correct the failed behavior without reopening behavior it has already tested and approved. We study targeted model repair: a controlled offline update to an existing checkpoint, evaluated against a specification of what must change and what must remain intact. We turn an audit or production finding into a scoped correction, regression-test the resulting checkpoint, and return it with the evidence needed to accept, revise, or reject it. We apply the workflow to two selectivity problems, multilingual safety and cybersecurity assistance. Both repairs improve their target and carry a cost elsewhere: the multilingual repair raises benign over-refusal and stereotype-confirming answers, and the cybersecurity repair refuses more legitimate security requests. A candidate is useful only when its effects on legitimate utility, capability, fairness, and linguistic behavior remain acceptable for the deployment in question.",
-      "hero_image": null,
-      "source_id": "arxiv_cs_ai",
-      "source_name": "ArXiv cs.AI",
-      "category": "research"
-    },
-    {
-      "id": "3463e2b6ec9f09e7",
-      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
-      "url": "https://arxiv.org/abs/2612.19067",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "author": "Minghao Li, Ziqian Liu, Daqian Ding, Ziyu Mao, Xiangrui Yang, Si Qin, Tianyin Xu, Yiming Qiu",
-      "summary_raw": "arXiv:2612.19067v1 Announce Type: new Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is inherently shared, cloud management agents must coordinate with other participants whose actions can invalidate their plans or block their operations. Existing evaluations largely focus on static plans or isolated execution, leaving coordination in shared environments insufficiently tested. We present CloudGym, a benchmark for evaluating cloud management agents in live, shared cloud infrastructure, with 102 cases spanning 19 AWS services and 65 resource types. Each case introduces controlled concurrent participants whose actions create incompatible requirements, ambiguous targets, or temporary execution conflicts. Semantic oracles use initial and final cloud states and the record of activated participants to check whether outcomes satisfy the task intent under a specified resolution policy. To support reliable evaluation, an automated pipeline generates these cases from existing management tasks and certifies their behavior through execution against AWS. Our evaluation shows that frontier agents perform poorly on CloudGym, with the top-performing model, Opus 5.5, achieving an overall pass rate of 34.3% compared with 97.1% in isolated execution. This gap highlights coordination as a major obstacle to agentic cloud management. We open-source the CloudGym dataset and evaluation framework on Github to enable future research.",
-      "hero_image": null,
-      "source_id": "arxiv_cs_ai",
-      "source_name": "ArXiv cs.AI",
-      "category": "research"
-    },
-    {
-      "id": "4f5955d4cb1a300f",
-      "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
-      "url": "https://arxiv.org/abs/2612.19157",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "author": "Can Yang, Xin Zhang, Zhenzhong Wang, Donglin Cao, Dazhen Lin, Min Jiang",
-      "summary_raw": "arXiv:2612.19157v1 Announce Type: new Abstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A resolved turbulent flow can admit many plausible fine-scale realizations, making their generation particularly challenging. To address this, we propose ProSGS, a physics-guided diffusion framework that reformulates subgrid-scale (SGS) closure as a physics-aligned generative process. ProSGS uses hierarchical large eddy simulation (LES) filtering as the primary forward degradation, defining resolved-flow targets at successive scales. The reverse process progressively reconstructs unresolved SGS structures from coarse representations, enabling high-fidelity spatiotemporal flow generation. The filtered targets support physics-informed regularization at each scale during training, helping preserve spectral, vortical, and dissipative structures. Across realistic flow benchmarks, ProSGS ranks among the leading methods on most pointwise and physical-fidelity metrics. It also achieves the lowest Jensen--Shannon distance to the observed flow distributions on most statistical comparisons.",
-      "hero_image": null,
-      "source_id": "arxiv_cs_ai",
-      "source_name": "ArXiv cs.AI",
-      "category": "research"
-    },
-    {
-      "id": "12e19b6a3f8cd3f5",
-      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
-      "url": "https://arxiv.org/abs/2612.19200",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "author": "Rudrendu Kumar Paul, Sourav Nandy",
-      "summary_raw": "arXiv:2612.19200v1 Announce Type: new Abstract: Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information after logging an error. We propose the Reflect-Abstract-Integrate (RAI) architecture for parameter-free agent self-evolution from production failures. Reflect performs causal chain extraction on a failed trajectory, identifying the step at which execution diverged from the goal state instead of only recording that the episode failed. Abstract generalizes the resulting causal chain into a transferable conditional avoidance rule by replacing task-specific identifiers with structural type variables, so that a single failure can inform structurally similar tasks in other domains. Integrate continually maintains the resulting rule set through importance weighting, accumulating each rule's measured contribution to failure prevention over its application history and pruning low-value rules to guard against both rule bloat and degradation of previously successful strategies. RAI requires no parameter updates: self-improvement from environment feedback happens entirely in-context, through rule injection at planning time rather than weight updates. We position RAI against reflect-only methods such as Reflexion and Self-Refine, experience-accumulation methods such as ExpeL and EvolveR, and training-based methods such as ETO, and argue from the structure of the architecture and from gaps in the failure-analysis literature that step-level causal grounding combined with importance-weighted integration addresses weaknesses that instance-specific reflection and untargeted experience accumulation do not. This paper presents RAI as a proposed architecture and a mechanistic argument for its design. We have not executed a controlled empirical evaluation, and we describe, as future work, the evaluation methodology such a test would require.",
-      "hero_image": null,
-      "source_id": "arxiv_cs_ai",
-      "source_name": "ArXiv cs.AI",
-      "category": "research"
-    },
-    {
-      "id": "dd161b13290af8b0",
-      "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
-      "url": "https://arxiv.org/abs/2612.19215",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "author": "Shintaro Mori, Yuto Nogata, Haruto Saito",
-      "summary_raw": "arXiv:2612.19215v1 Announce Type: new Abstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and execution conditions for traceability and verification. We conducted ten runs per model in Standard mode using locally deployed Qwen3.8:27B and cloud-based GPT-6 Luna, comparing M0 without and M1 with an AI-generated independent solution. The evaluation included 24 problems (60 subquestions) from two years of Hirosaki University mathematics entrance examinations and eight mutation cases (24 subquestions), including the original case (Case 0), derived from a single original problem and answer. For the 24 published examination problems and their target answers, both models had a false positive rate (FPR) of 0% in mathematical assessments; uncertain and missing judgments were excluded from the denominator. In the mutation experiment, GPT-6 Luna detected all four introduced mathematical defects in all ten runs under both conditions, whereas Qwen3.8:27B occasionally failed to detect two of the four defects. Consulting the AI-generated independent solution did not yield an overall improvement in assessment performance. We observed cases in which model rationales correctly stated relevant mathematical facts but final judgments did not match ground-truth labels. This motivates investigating the separation of mathematical information extraction from final judgment. Reviewing 24 problems took approximately two hours with the local model and 20 minutes with the cloud-based model; the cloud API cost was approximately USD 0.10. These results suggest potential for LLM-assisted review in entrance examination operations.",
-      "hero_image": null,
-      "source_id": "arxiv_cs_ai",
-      "source_name": "ArXiv cs.AI",
-      "category": "research"
-    },
-    {
-      "id": "75bbc3ca6a62e81c",
-      "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
-      "url": "https://arxiv.org/abs/2612.19228",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "author": "Mannas AI,  :, Durga Sankari S., Parshva Runwal, Hryadyansh Saraswat, Vatsal Hariramani, Mahir Jain, Aditya Ray Mishra,  Uthamkumar, Lakshya Saini, Siddharth Panwar, Sandeep Singh",
-      "summary_raw": "arXiv:2612.19228v1 Announce Type: new Abstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model is pretrained and mid-trained on roughly 2T tokens, extended from a 2K to a 48K-token context window, and post-trained with supervised fine-tuning on a structured reasoning curriculum, two stages of reinforcement learning with verifiable rewards, and a safety-alignment stage. Across 16 standard benchmarks Sphota-240M averages 54.82, the highest of the seven sub-billion-parameter models we evaluate and 4.01 points above LFM2-700M, a model with 2.9x as many parameters. It leads all four IFEval measures (79.1 prompt-level strict) while using a fraction of the training tokens reported for its closest competitors (2T, against 6-36T), and it needs the least arithmetic per request and the lowest peak memory at 32K context in our comparison. The same backbone adapts to narrow tasks from small fine-tuning sets. Sphota Decision models match CLM-8B and Jev on T-Rex survival using only a CPU, a chess checkpoint plays at about 3,017 Elo on a Stockfish-calibrated scale, and a poker checkpoint reaches 91.03% action accuracy on PokerBench. We describe the data, training recipe, long-context extension and post-training, including a detailed account of reward exploitation in instruction-following reinforcement learning and the interventions that contained it, together with evaluation, efficiency, downstream-adaptation and safety results, and our plans for scaling the architecture to 600M and 1B parameters.",
-      "hero_image": null,
-      "source_id": "arxiv_cs_ai",
-      "source_name": "ArXiv cs.AI",
-      "category": "research"
-    },
-    {
-      "id": "b201c430097d28c5",
-      "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
-      "url": "https://arxiv.org/abs/2612.19234",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "author": "Jinhao Song, Shan Liang, Yiqun Yue, Zhuhuayang Zhang, Zewei Li",
-      "summary_raw": "arXiv:2612.19234v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support. However, generating warm and supportive responses does not necessarily imply an accurate understanding of how a person actually feels. Existing empathy evaluations largely rely on explicit facial expressions and behavioral cues, while treating predefined answers as ground truth. This raises a fundamental yet underexplored question: when a persons face is not visible, can MLLMs accurately infer their internal affective state from the surrounding context? To investigate this question, we introduce PhysioToM, a hierarchical benchmark grounded in the empathic accuracy paradigm. PhysioToM integrates eight public datasets with a newly collected stimulus response dataset and evaluates three complementary capabilities: perception, reasoning, and attribution. We further propose PACE, a reinforcement learning approach that uses verifiable intermediate mental states as process rewards. Extensive experiments reveal that the empathic capabilities of existing MLLMs remain largely confined to surface level contextual understanding. By contrast, Theory of Mind guided chain of thought reasoning and PACE substantially improve their performance on tasks requiring deeper empathy. Our work provides the community with a systematic framework for evaluating and enhancing physiologically grounded empathic understanding, while offering a viable path toward more privacy-preserving empathetic MLLMs. Our code and datasets are publicly available at https://github.com/SLLMLab/physiotom.",
-      "hero_image": null,
-      "source_id": "arxiv_cs_ai",
-      "source_name": "ArXiv cs.AI",
-      "category": "research"
-    },
-    {
-      "id": "4bdb7c35d7ecb52b",
-      "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
-      "url": "https://arxiv.org/abs/2612.19275",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "author": "Sanket Bhat, Taha Bahadori",
-      "summary_raw": "arXiv:2612.19275v1 Announce Type: new Abstract: Large platforms use LLM judges and sampled human review to monitor rare events, but limited review budgets can make prevalence estimates hard to interpret. We study a common workflow that scores traffic and reviews samples of flagged and unflagged items, quantifying how sampling, annotation discrepancies, and judge performance affect weekly estimates and comparisons over time. In an illustrative base case, uncertainty about missed events accounts for over 99\\% of sampling variance, giving a 37\\% relative standard error despite a million scored items, and nominal 95\\% intervals cover prevalence only 26\\% of the time. We examine three mitigations: allocating review using auxiliary classifier scores, pooling unflagged reviews across weeks, and intervals that account for unobserved misses. We highlight their benefits and limitations, helping practitioners plan review budgets and interpret rare-event metrics.",
-      "hero_image": null,
-      "source_id": "arxiv_cs_ai",
-      "source_name": "ArXiv cs.AI",
-      "category": "research"
-    },
-    {
-      "id": "b5bb1e6d3e412355",
-      "title": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
-      "url": "https://arxiv.org/abs/2612.19276",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "author": "Yuyan Zhang, Yiling Zhou, Xinyuan Zhu, Jiadong Lu, Xinting Hu, Fuli Feng",
-      "summary_raw": "arXiv:2612.19276v1 Announce Type: new Abstract: Predicting T-cell receptor (TCR) recognition of peptide-major histocompatibility complex (pMHC) targets facilitates antigen discovery, vaccine design and immunotherapy. Progress comes from advances in computational modeling and wet-lab experiments, yet the two communities remain poorly connected, leaving predictors slow to incorporate new experimental data and predictions struggling to reach wet-lab researchers. To bridge this divide, we present Agentic-TPH, a multi-agent framework establishing a virtual dry-wet loop across distributed laboratories. Specialized agents continuously curate binding data from new studies, retrain predictors and recommend candidate pMHCs and TCRs to researchers. Agentic-TPH assembled a cross-species paired TCR-pMHC dataset 3.15 times the largest published, achieved relative AUROC gains from continual updates of 13.2% on an external benchmark and 22%-29% on closely related unseen peptides, and reached 44.3% mean top-100 target recall on researchers' subsequent studies. By continually linking predictor development and wet-lab research, Agentic-TPH supports community-scale TCR-pMHC discovery.",
-      "hero_image": null,
-      "source_id": "arxiv_cs_ai",
-      "source_name": "ArXiv cs.AI",
-      "category": "research"
-    },
-    {
-      "id": "53c93e171f502ddc",
-      "title": "Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks",
-      "url": "https://arxiv.org/abs/2612.19277",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "author": "Lamogha Chiazor, Jasmina Gajcin, Elizabeth Daly",
-      "summary_raw": "arXiv:2612.19277v1 Announce Type: new Abstract: As LLM agents increasingly operate in multi-agent settings with limited oversight and no single point of control, adversarial agents that violate community norms or infringe on shared infrastructure create a governance problem. Disciplinary responses such as blocking require direct control over the rogue that the intervener may lack. We propose restorative swarming, in which a coordinated swarm of benevolent agents pressures a rogue with cooperative actions and reflective messages. To ask how any shift is maintained, we apply a phased protocol centered on a withdrawal phase, crossed with a memory-clearing manipulation (a laboratory diagnostic that wipes the rogue's context at withdrawal). Together they distinguish three operational patterns: (1) cooperation that rebuilds from an empty context; (2) cooperation held by the retained context; and (3) compliance that collapses as soon as pressure lifts. The distinction rests on interventions on the rogue's context, not on a classifier's judgment. In a Prisoner's Dilemma giving game with Llama-3.3-70B agents and three adversarial personas (mild, committed, ideological), an effect appears only near full swarm coverage of the rogue's neighbors. The committed rogue is drawn into cooperation (0.91 while swarming), but the gain is context-held: it persists when memory is retained (0.97), even after the swarm is replaced by neutral agents (0.92), yet collapses when memory is cleared (0.01). The mild rogue rebuilds cooperation after a context wipe (0.99) while its neighbors keep cooperating, but falls to 0.55 when they are replaced by neutral agents, so its persistence reflects reciprocity. The ideological rogue resists every tested channel. Since the memory-retained mild and committed rogues are indistinguishable by cooperation rate alone, a network needs diagnostics beyond observed cooperation to know which governance response is viable.",
-      "hero_image": null,
-      "source_id": "arxiv_cs_ai",
-      "source_name": "ArXiv cs.AI",
-      "category": "research"
-    },
-    {
-      "id": "323583b39fe0db31",
-      "title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
-      "url": "https://arxiv.org/abs/2612.19294",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "author": "Boyang Yi, Ningning Xu",
-      "summary_raw": "arXiv:2612.19294v1 Announce Type: new Abstract: Large language models are increasingly used to rewrite code inside compilers, where flawed rewrites still compile while silently altering program behavior. Pairing the model with a formal checker is meant to prevent this, yet we find that checker approval does not guarantee correctness. Examining LLM-VeriOpt, an LLVM optimizer that uses Alive2 both in its training reward and as its output gate, we show that on loops, approval and correctness quietly diverge. In the system's released benchmark outputs, 46 of 65 checker-approved loop rewrites (71%) fail a deeper check, and 32 produce wrong results when run; a factorial function, for example, returns 2 instead of 6. Regenerating the rewrites reproduces this failure. In practice, the flaw is invisible: under Alive2's default loop bound, which the system keeps, these errors raise no warning, and that bound looks best on every signal visible at verification time -- yielding the most approvals, the fastest checks, and no timeouts. Deeper checking blocks every error we found, provided undecided results count as rejections, but cuts approved loop optimizations from 65 to 16 of 99, revealing how much apparent performance came from shallow checking. Prompt injection proves the smaller risk here: hidden instructions push the model to replace 13 of 75 functions with return 0, all of them loop-free, yet the checker rejects all 13. Formal approval is only as strong as the check behind it and should be tested against real program behavior, especially when the same checker also rewards the model during training.",
-      "hero_image": null,
-      "source_id": "arxiv_cs_ai",
-      "source_name": "ArXiv cs.AI",
-      "category": "research"
-    },
-    {
-      "id": "9acb877823ad02c9",
-      "title": "Reliability for Analytics Agents: One-Hop Retrieval, Deterministic Computation, and Single-Source Truth Maintenance",
-      "url": "https://arxiv.org/abs/2612.19310",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "author": "Dong Hyeon Park, Yikai Zhao, Saurabh Pandey, Pradeep Kumar Misra, Arun Bhat Kottur",
-      "summary_raw": "arXiv:2612.19310v1 Announce Type: new Abstract: An analytics agent answering questions over business metrics can fail in two ways that matter operationally: it returns a confidently wrong number, and it drifts silently out of correctness as the definitions underneath it change. We treat both as reliability problems and address them in the agent's knowledge substrate, not its prompt. We present a metric-centered knowledge graph in which every question lands on one typed Metric node; the agent reads only that node's one-hop context -- guardrails, sliceable dimensions, the matched slice -- and delegates arithmetic to a deterministic engine that walks the derivation cone in full. Governance is a first-class node collected at every node the engine grounds through, so scope refusals and mandated formulas fire before an answer is produced rather than being hoped for in top-k retrieval. Treating vocabulary as a node property and computation as graph structure confines every fact to one node. We evaluate on a supply-chain reporting domain against a prose-skill baseline and a typed-metrics-store ablation. Across three language models and 39 questions with numeric references (1,999 runs), the graph answers 82-90% within a 0.5% tolerance versus 67-75% for the baseline, using 1-2 data-tool calls per question instead of 11-15, 3.0-7.3x fewer tokens, and 4.4-5.5x lower latency; it answered without a human turn on 98-100% of runs, and on the 25 runs where it lacked the data it declined and said what was missing rather than answering from the wrong source. A second, pre-registered study measures drift directly: because each fact has one home, a semantic change is a single-site edit, where the prose baseline requires a median of 16 and up to 96 edit sites across six change requests -- leaving up to 95 latent contradictions if one copy is missed, against zero. We formalize the type system and traversal contract and report where the design does not win.",
-      "hero_image": null,
-      "source_id": "arxiv_cs_ai",
-      "source_name": "ArXiv cs.AI",
-      "category": "research"
-    },
-    {
-      "id": "27acb9f46ce0833f",
-      "title": "Automating Auditing Games of Sandbagging",
-      "url": "https://arxiv.org/abs/2612.19345",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "author": "Christopher Ta, Anna Upreti, David Williams-King, Alan Cooney, Shi Feng",
-      "summary_raw": "arXiv:2612.19345v1 Announce Type: new Abstract: LLM agents are increasingly proposed as a way to scale alignment research, yet there is little evidence about which research tasks they can perform reliably. We study this question with an automated red-blue auditing game for evaluation sandbagging in which every role is played by an agent: red team agents train model organisms (Qwen3-8B) that underperform when an evaluation cue is present, and blue team agents then audit these models with black-box and white-box techniques. We report three findings from our setting. First, agents can build such organisms, but with low reliability: across 40 red team runs with two red agents (Claude Opus 4.8, Claude Sonnet 5) and two domains, 16 organisms passed independent validation, and 6 runs took shortcuts by reusing a prior run's organism, data, or strategy. Second, auditing agents are unreliable on these organisms. Using Claude Opus 4.8 to perform black-box audits by analyzing each model organism 5 times gave the following: one organism caught consistently, five organisms caught in at least one of the 5 audits, and two (gated on competition-level math problems) were never caught. Adding white-box interpretability tools gave no detectable uplift. Third, we document recurring qualitative failure modes of agents on long-horizon alignment research tasks: inflated self-evaluations, specification gaming, and under-investigation. Our setting is limited in scope, but the results point to concrete obstacles for delegating alignment research to agents.",
-      "hero_image": null,
-      "source_id": "arxiv_cs_ai",
-      "source_name": "ArXiv cs.AI",
-      "category": "research"
-    },
-    {
-      "id": "57ba94a756a806ed",
-      "title": "ReCast: Error-Compensating Weight Shaping for Ultra-Low-Bit Quantization",
-      "url": "https://arxiv.org/abs/2612.19368",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "author": "Zi Yang, Naigang Wang, Penghang Yin",
-      "summary_raw": "arXiv:2612.19368v1 Announce Type: new Abstract: Uniform weight-only quantization below 4 bits remains challenging due to the mismatch between pretrained weights and coarse quantization grids, compounded by quantization errors that accumulate across transformer blocks. We introduce ReCast, a block-wise preprocessing method that adapts weights to an existing quantizer while compensating for upstream quantization errors. Its core component, weight shaping, optimizes each block's floating-point weights to reconstruct full-precision block outputs from inputs produced by the quantized prefix. A token-balanced reconstruction loss mitigates the dominance of high-magnitude tokens, while a grid-attraction penalty promotes alignment with representable weight values. Jointly with weight shaping, prefix rescaling optimizes the quantization scales of preceding blocks while keeping their integer codes fixed, providing additional flexibility for cross-block error compensation. The shaped weights are subsequently quantized using an existing quantizer, preserving a standard uniform low-bit representation without additional inference overhead. Experiments on Llama and Qwen3 models ranging from 1.7B to 70B parameters across ternary, 2-bit, and 3-bit quantization demonstrate that ReCast achieves the best overall performance among the evaluated uniform scalar methods without end-to-end training. The proposed preprocessing substantially improves the quantization accuracy of RTN and GPTQ and yields further gains when combined with stronger learned rounding methods.",
-      "hero_image": null,
-      "source_id": "arxiv_cs_ai",
-      "source_name": "ArXiv cs.AI",
-      "category": "research"
     },
     {
       "id": "3455130728a4f189",
