@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T05:03:05.903386+00:00",
+  "generated_at": "2026-12-17T10:59:08.150439+00:00",
   "date": "2026-12-17",
-  "article_count_unique": 150,
-  "article_count_raw": 150,
+  "article_count_unique": 170,
+  "article_count_raw": 170,
   "source_stats": [
     {
       "source_id": "techcrunch_ai",
@@ -60,21 +60,21 @@
     },
     {
       "source_id": "microsoft_ai",
-      "status": "ok",
-      "count": 0,
-      "raw_count": 0
+      "status": "error",
+      "error": "RuntimeError: Feed parse error: <unknown>:8:18: undefined entity",
+      "count": 0
     },
     {
       "source_id": "huggingface_blog",
       "status": "ok",
-      "count": 11,
-      "raw_count": 11
+      "count": 10,
+      "raw_count": 10
     },
     {
       "source_id": "import_ai",
-      "status": "error",
-      "error": "RuntimeError: Feed parse error: <unknown>:2:1326: not well-formed (invalid token)",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "raw_count": 0
     },
     {
       "source_id": "tldr_ai",
@@ -109,14 +109,14 @@
     {
       "source_id": "latent_space",
       "status": "ok",
-      "count": 8,
-      "raw_count": 8
+      "count": 9,
+      "raw_count": 9
     },
     {
       "source_id": "marcus_on_ai",
-      "status": "error",
-      "error": "RuntimeError: Feed parse error: <unknown>:2:1326: not well-formed (invalid token)",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "raw_count": 0
     },
     {
       "source_id": "dwarkesh",
@@ -126,9 +126,9 @@
     },
     {
       "source_id": "zvi_vase",
-      "status": "error",
-      "error": "RuntimeError: Feed parse error: <unknown>:2:1326: not well-formed (invalid token)",
-      "count": 0
+      "status": "ok",
+      "count": 7,
+      "raw_count": 7
     },
     {
       "source_id": "interconnects",
@@ -138,9 +138,9 @@
     },
     {
       "source_id": "arxiv_cs_ai",
-      "status": "error",
-      "error": "RuntimeError: Feed parse error: <unknown>:2:0: syntax error",
-      "count": 0
+      "status": "ok",
+      "count": 15,
+      "raw_count": 359
     },
     {
       "source_id": "arxiv_cs_lg",
@@ -163,17 +163,245 @@
     {
       "source_id": "lupa_cz",
       "status": "ok",
-      "count": 5,
-      "raw_count": 14
+      "count": 4,
+      "raw_count": 13
     },
     {
       "source_id": "czechcrunch",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "raw_count": 10
     }
   ],
   "articles": [
+    {
+      "id": "a5e0a45a76f517d9",
+      "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+      "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "author": "Jason Parham",
+      "summary_raw": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
+      "hero_image": "https://media.wired.com/photos/6b231292e9f5edbd1c777042/master/pass/AI-Therapist-Culture.jpg",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "1f0f4980ecb91d08",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "published_at": "2026-12-17T09:40:09+00:00",
+      "author": "Michelle Kim",
+      "summary_raw": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&#8230;",
+      "hero_image": null,
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "0217374684007c22",
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+      "published_at": "2026-12-17T08:45:17+00:00",
+      "author": "swyx .ai",
+      "summary_raw": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
+      "hero_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/efad1f7f-48cf-4f46-a41e-e2d87b5d9a62/image.png?t=1797495153",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "category": "commentary"
+    },
+    {
+      "id": "ca55db949ccf2bc1",
+      "title": "Jejich AI sbírá informace ve firmách, a ty za to radostně platí. Technologie z Česka teď má šanci rozvinout se ve světě",
+      "url": "https://www.lupa.cz/clanky/jejich-ai-sbira-informace-ve-firmach-a-ty-ji-za-to-radostne-plati-technologie-z-ceska-ted-ma-sanci-rozvinout-se-ve-svete/",
+      "published_at": "2026-12-17T05:30:00+00:00",
+      "author": "redakce@lupa.cz (Lupa.cz: Iva Brejlová)",
+      "summary_raw": "Díky spojení s velkou americkou společností se rozšiřuje česká hlasová technologie, která během rozhovorů zachycuje důležité informace, radí mluvčím, co mají říct, a dál s nimi pracuje. Firmy se za pohodlí rády soukromí vzdají, říká zakladatel.",
+      "hero_image": "https://i.iinfo.cz/images/184/rene-bystron-matus-ondreicka-a-michal-studnicka.jpg",
+      "source_id": "lupa_cz",
+      "source_name": "Lupa.cz",
+      "category": "cz"
+    },
+    {
+      "id": "c6a592657d06bd1d",
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "url": "https://arxiv.org/abs/2612.25152",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "author": "Amal Alamri, Jiaming Cui",
+      "summary_raw": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph into subgraphs and distribute the resulting reasoning subtasks across a multi-agent system. However, the effectiveness of this divide-and-conquer strategy depends critically on graph partitioning and task decomposition. The structural information needed for reasoning varies with both the graph topology and the query, making a single fixed decomposition strategy poorly suited to diverse tasks. To address this challenge, we propose RSIGraph, a recursively self-improving planner that refines explicit agent skills for graph partitioning through execution feedback. Specifically, the planner produces task-aware partitions, decomposes the original problem into subgraph-specific questions, and assigns these questions to specialized agents for local reasoning. A master agent then combines their outputs with inter-subgraph information to reconstruct the final solution. Through successive rounds of skill evolution, RSIGraph improves how reasoning is organized, reducing the burden on individual agents while preserving the structural relationships required for global inference. Extensive experiments show that RSIGraph consistently outperforms existing methods across diverse tasks and scales, especially on larger instances where direct end-to-end reasoning is less reliable.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "8b8160f70a38a75b",
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "url": "https://arxiv.org/abs/2612.25160",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "author": "Zheqi Lv, Fuying Ding, Meihan Wei, Haoyang Li, Christos Faloutsos, Fei Wang, Chengxi Zang",
+      "summary_raw": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately reflect absolute clinical risk) remains largely unknown. This gap limits their use in high-stakes medical settings, where well-calibrated risk estimates are essential for guiding treatment and prevention decision-making. In this work, we provide conditional theoretical analyses of how agentic LLM architectures, task knowledge, and tool use affect calibration performance in clinical prediction. Motivated by these analyses, we propose $C^2$Align, a Calibrated and Clinically Aligned framework, to optimize calibration while maintaining or even improving discrimination. $C^2$Align aligns two complementary agent branches: an ensemble of task-homogeneous LLM agents and a set of clinical task-inspired LLM agents. This alignment is achieved through a novel discrimination- and calibration-aware loss that encourages clinically meaningful agreement while controlling probabilistic miscalibration. We evaluate this framework on four clinical prediction benchmarks (spanning prognostic prediction and disease diagnosis tasks) using diverse LLMs, agent architectures, and calibration methods over both MIMIC-III and MIMIC-IV datasets, and on an external in-hospital mortality cohort from an independent hospital (TJH). Extensive experiments, supported by theoretical motivation under assumptions, demonstrate that $C^2$Align improves calibration while maintaining or enhancing discrimination. Our work provides a theoretical, methodological, and benchmark reference for developing well-calibrated agentic LLMs for trustworthy clinical prediction.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "41bb79fb0c0a8cdf",
+      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      "url": "https://arxiv.org/abs/2612.25177",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "author": "Nisarg Parikh, Andrew Lan",
+      "summary_raw": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly studies this relationship by progressively removing grade-level math ability from a pre-trained model, producing a series of grade-level models that have shared architecture and pretraining. Across three downstream student-facing tasks, knowledge tracing, answer scoring and student simulation, math ability generally correlates with zero-shot performance but matters primarily when task data is scarce: lower math ability models require 2.5\\times more data to match higher math ability models. With sufficient finetuning, all grade-level models converge without recovering the removed math ability. These results show that student-facing tasks require a different set of skills than solving math problems, so an LLM's math ability matters only when task data for these tasks is scarce.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "e35b44efac130c9f",
+      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+      "url": "https://arxiv.org/abs/2612.25198",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "author": "Zheng Zhang, Dewei Feng, Kefei Wang, Ruijie Xi, Xiaoshan Lin, Balakrishnan Varadarajan",
+      "summary_raw": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarchical rubrics, but creating them is expensive and difficult to scale. A rubric-generation agent could automate this process, yet its quality would ordinarily depend on a manually designed prompt and workflow. We ask whether such an agent can instead improve itself from experience. Starting from a minimal single-pass generator, an editor proposes revisions to its shared generation policy while keeping model weights fixed. A validation gate accepts only candidates that improve an objective combining Code Development projected score calibration, full rubric paper-derived requirement coverage, and Code Development matched-leaf agreement. The selected agent is frozen before evaluation on papers held out from optimization. On a fixed split of 20 PaperBench papers, optimization accepts four updates within 30 rounds. We additionally compare against a substantially more detailed author-designed policy, created with AI assistance but without access to development metrics, optimization outcomes, or held-out results. Across 330 held-out submissions, the final agent reduces MAE from $0.1276$ to $0.0943$, raises Spearman correlation from $0.8269$ to $0.8950$, and raises hierarchical coverage from $0.6868$ to $0.7627$. These results show that validation-gated self-improvement can improve a reusable rubric-generation policy that transfers to papers held out from optimization.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "11540a7a7a0279e9",
+      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+      "url": "https://arxiv.org/abs/2612.25217",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "author": "Xinyi Lin, Zheliang Wang, Lezhi Gu, Yuyang Zhang, Hang Yang, Alexander Vladimirov Papazov, Xianke Feng, Yuhao Xu, Shicheng Qiu, Na Li, Jia Liu, Nanshu Lu",
+      "summary_raw": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features that improve stretchability often compromise electrical performance. Here we present AIDE, an autonomous multi-agent framework in which large language models and vision-language models drive an end-to-end reasoning-simulation-optimization loop, coupling finite-element analysis with active-learning optimization to guide each design decision. An AIDE-designed serpentine interconnect for chest-mounted e-tattoos reaches a measured stretchability of 121.6%, eightfold that of the initial user-provided design and within 1% of the simulation prediction. For stretchable interconnects with motif design, AIDE identifies more than three times as many mechanical-electrical Pareto-optimal geometries as random sampling within the same 50-simulation budget. In a human benchmark on a buckling-dominated filamentary serpentine network, AIDE completes inverse design 93-fold faster than novices and 35-fold faster than a domain expert, with the highest score in blinded expert evaluation. These results demonstrate autonomous, efficient and simulation-grounded inverse design of stretchable electronic structures and suggest a scalable route to structural design under coupled mechanical and electrical constraints.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "d716a51ffd6bf71a",
+      "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
+      "url": "https://arxiv.org/abs/2612.25247",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "author": "Junjie Zhou, Chenhua Wang, Kang Wang, Menglin Huang, Shiyou Chen",
+      "summary_raw": "arXiv:2612.25247v1 Announce Type: new Abstract: Conventional technology computer-aided design (TCAD) automation faces challenges arising from complex scripting syntax and demanding debugging requirements. Although existing TCAD agents have established an initial paradigm for natural-language-driven device optimization using large language models, their heavy reliance on domain-specific fine-tuning and fixed prompting workflows makes preliminary data preparation laborious. With the rapid development of harness-style coding agents, it has become increasingly feasible to use brief initial instructions to drive task decomposition, code editing, command execution, and iterative refinement. We present a template-driven general-purpose coding-agent paradigm as an alternative to the conventional route based on specialized fine-tuned models. Executable device templates provide structural priors, while the coding agent autonomously performs code editing, simulation execution, error recovery, and iterative parameter optimization based on physical feedback. Given only an initial prompt, a template, and optimization objectives, the proposed agent workflow completes closed-loop optimization without human intervention, successfully optimizing nanosheet and SiGe fin field-effect transistor devices. These results point to a shift in TCAD automation from fine-tuning specialized models and constructing fixed prompting workflows toward building closed-loop agent workflows based on templates, tool calls, and physical feedback.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "94becea783f6ee89",
+      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+      "url": "https://arxiv.org/abs/2612.25282",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "author": "Hui Liu, Ziwei Wu, Ziwei Dong, Yan Han, Juanhui Li, Xing Wu, Hongye Sun, Rui Mao, Zhiji Liu, Qi He",
+      "summary_raw": "arXiv:2612.25282v1 Announce Type: new Abstract: Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In industrial systems, this improvement must continue as user needs and operating conditions change. Providing high-quality feedback for such ongoing evolution can require costly human review or specialized evaluation infrastructure. A more natural choice is to leverage feedback that is generated through everyday user and system interactions and can reflect the evolving needs and conditions of the deployment environment. Yet these readily available signals are often noisy, e.g., incomplete, inconsistent, or incorrect. Although many RSI methods have demonstrated gains by repeatedly optimizing agents against reliable feedback on fixed task sets, applying the same process to noisy feedback can reward a modification for reproducing an error in the feedback that motivated it, even when it does not help on subsequent tasks. To tackle the challenge of continual improvement from noisy feedback, we introduce RoVeRSI in this work, a ROlling-VErified workflow for Recursive Self-Improvement. RoVeRSI proposes changes from incoming feedback and evaluates their effects on subsequent tasks that did not inform their generation or selection. Evidence accumulated across these tasks guides merging, while continued verification of merged changes supports their retention, revision, or removal. Both learning and verification use the same noisy feedback stream, without requiring a separate source of clean supervision. Experiments on an internal industrial dataset and a public continual-learning benchmark show that \\roversi can evolve incrementally as new batches of noisy feedback arrive, achieving higher held-out performance than the evaluated RSI baselines while preserving most of its clean-feedback gains.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "462fce6c9cdf0a6c",
+      "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+      "url": "https://arxiv.org/abs/2612.25352",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "author": "Bing Dai, Junlin Liu",
+      "summary_raw": "arXiv:2612.25352v1 Announce Type: new Abstract: Language agents manage two categories of context: Memory holds what the agent knows (Park et al., 2023; Packer et al., 2023), and Skills hold how it works (Wang et al., 2023; Anthropic, 2025). Both decide what enters the prompt, but neither governs what the prompt costs. For long-running agents, input cost is dominated by the provider's prompt cache. Across 206,753 model calls and 14,022 sessions recorded in a single developer's production workspace on an agent harness for coding and productivity work between July and November 2026, 89.9% of prompt tokens were served from cache. Cache writes were only 9.3% of prompt tokens, yet they accounted for 54-68% of input spend. A hit-rate dashboard reports such an agent as healthy while most of its input budget goes to rewrites. We propose Frames as a third category of agent context. A Frame is a named, versioned, byte-stable prompt prefix paired with a sharing and lifetime policy, a per-call cost and reset ledger, and a replay evaluation that prices policy changes on recorded traffic before deployment. Like a skill, a Frame is a declarative file (FRAME.md) owned and versioned by the user.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "1f153779badcb6d5",
+      "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
+      "url": "https://arxiv.org/abs/2612.25357",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "author": "Thomas Paviot, Virginie Fortineau, Samir Lamouri",
+      "summary_raw": "arXiv:2612.25357v1 Announce Type: new Abstract: This paper introduces a symbolic AI workflow that combines knowledge representation (geometric theories, bridge morphisms) with automated reasoning (SMT solving) to verify semantic correspondences between heterogeneous data models and to diagnose why they fail. It targets interoperability between engineering, manufacturing and service Bill-of-Materials views in product lifecycle management, where data exchanged between platforms may be structurally correct yet semantically wrong. Schema-matching, ontology-alignment and model-transformation approaches help build correspondences, but rarely give formal evidence that a transferred fragment keeps its meaning. The method encodes schemas as geometric theories and correspondences as bridge morphisms, following Caramello's \"Toposes as Bridges\" program, and uses SMT solving to decide whether a fragment preserves meaning under stated applicability conditions or, if not, to localize the obstruction. Three layers are evaluated: a pedagogical Part-Material example; a curated aerospace-style eBOM/mBOM/sBOM case with 16 entity sorts, 77 function symbols and 33 axioms; and a public NIST benchmark used as a reproducible coverage study. Over 31 solver-backed checks, median runtimes range from 2.8 ms to 204.9 ms, all below 1 s. On the NIST data, the method supports exact manufacturing-to-inspection correspondence for 56 of 60 runs (93.3%) and traces the four unmatched runs to identifier-level obstructions. Symbolic AI can thus deliver verifiable semantic-assurance evidence on bounded lifecycle-integration corridors.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "ecca524c3a257c41",
+      "title": "Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations",
+      "url": "https://arxiv.org/abs/2612.25373",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "author": "Francisco Emiliano Lopez, Toluwaleke Olutayo, Ga\\'etan Marceau Caron, Hager Radi Abdelwahed",
+      "summary_raw": "arXiv:2612.25373v1 Announce Type: new Abstract: Canadian wildfires pose a growing threat to ecosystems, communities, and infrastructure, highlighting the need for reliable spatial predictions of wildfire risk. While process-based simulators (such as BurnP3/BurnP3+) are widely used for long-term hazard assessment, they are not designed to forecast interannual variations in observed fire activity. In this work, we develop a national-scale, 100~m resolution data-driven AI model, trained on observed burned areas rather than simulator outputs, that predicts next-year wildfire burn probability from forest structure, fire history, human influence, and pre-season weather. We evaluate the model against process-based simulators in two out-of-sample settings: spatial holdout testing on the 2023 and 2025 fire seasons against the national BurnP3 map, and a retrospective forecast on the 2026 fire season against the latest BurnP3+ map. In both, the data-driven model concentrates more of the observed burned area in its highest-ranked pixels than the simulator, achieving a mean AUC-PR lift (over a random baseline) of 2.07 versus 1.44 in geographically held-out regions for 2023 and 2025, and 5.2 versus 3.4 across $544$ million pixels nationally for 2026. However, predictive skill drops in held-out regions relative to training regions and varies substantially across provinces. Moreover, both approaches underestimate total burned area in 2026. These findings demonstrate the potential of training data-driven models for annual wildfire risk prediction while highlighting their complementary role alongside process-based simulators for long-term hazard assessment.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "d7a9d2fff69f1c1e",
+      "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
+      "url": "https://arxiv.org/abs/2612.25399",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "author": "Luca W\\\"urker",
+      "summary_raw": "arXiv:2612.25399v1 Announce Type: new Abstract: Alpha factors are the predictive market signals at the core of systematic investing. Their discovery is automated today by evolutionary search over candidate formulas, and the newest systems place large language models inside that loop for mutation and recombination. In this paper, we built an agentic alpha-research system built in this tradition and then measured which of its parts actually earn their place. Agents ground their hypotheses in a knowledge graph over 1,723 papers whose queries point them at documented but still unexploited economic mechanisms; every candidate becomes executable code, is scored by a deterministic multi-objective evaluator, and counts toward a multiple-testing correction, and the decisive evidence is a five-year walk-forward record in which each half-year block is scored before the system may adapt to it. An ablation of nine configurations against a genetic-programming baseline and a published collection of 101 formulaic alphas then inverts the field's emphasis. A state-of-the-art model prompted on its own produces a collection whose record is no better than what a search over as many candidates without any predictive content would have found by chance. The component that carries the performance is not the evolutionary loop but the grounding of ideas in the literature, which matches the quality of the full system at roughly an eighth of its cost. An adversarial review stage adds no value. The grounded collections rival the published benchmark in combined predictive power while being several times less internally redundant, and this combination survives replication across seeds and transfer to a second, never-seen market. The scarce resource in automated alpha research turns out to be well-directed ideas rather than search intensity. The framework is open source at https://github.com/lucawuerker/alpha-factor-agents.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "a9a003fcb8118685",
+      "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
+      "url": "https://arxiv.org/abs/2612.25402",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "author": "Marzieh Karimi, Mehran Safayani, Alireza Basiri",
+      "summary_raw": "arXiv:2612.25402v1 Announce Type: new Abstract: Legal article retrieval remains challenging because users often describe legal problems using informal and context-dependent language, whereas legal statutes rely on formal and abstract terminology. Existing retrieval approaches mainly focus on textual similarity and struggle to bridge the gap between user expressions, statutory language, and practical legal knowledge. This study proposes Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory (CLAREX), a graph-augmented multi-agent framework for Persian legal article retrieval. CLAREX integrates a Legal Terminology Expansion Agent to align user expressions with legal concepts, a Query Representation and Reformulation Agent to generate diverse representations of legal information needs, a Graph-Based Experiential Memory built from historical legal consultations to capture practical patterns of legal article usage, and a Dual Graph-Based Re-ranking mechanism combining semantic relevance with structural evidence. The framework was evaluated on a Persian legal benchmark containing statutory resources, annotated real-world legal consultations, and legal reasoning tasks. CLAREX consistently outperforms representative semantic, reasoning-based, graph-based, and case-based retrieval approaches, achieving 66.6% Recall@5 and 48.6% MAP@5, improving upon the strongest baseline by 12.8 and 10.0 percentage points, respectively. Furthermore, CLAREX improves bar examination accuracy from 33.0% without retrieval and 36.8% with conventional retrieval-augmented generation to 40.0%. These results demonstrate that integrating multi-agent query transformation with graph-based experiential knowledge provides an effective approach for improving legal retrieval and reasoning in low-resource legal domains.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "2c6d8bbb38ca156a",
+      "title": "Towards Pretraining and Scaling Pure Boolean Language Models",
+      "url": "https://arxiv.org/abs/2612.25444",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "author": "Huzi Cheng, Jiachen Zhao",
+      "summary_raw": "arXiv:2612.25444v1 Announce Type: new Abstract: Language models normally store real-valued weight matrices in every layer and update them by gradient descent. Training a Boolean logic circuit instead requires choosing the input wires and truth table of each gate while earlier layers are also changing. We ask whether next-token prediction can guide these discrete choices directly, without keeping a floating-point copy of the gate parameters. We introduce BoolGPT, an autoregressive language model whose Transformer trunk replaces all dense linear layers with four-input Boolean gates (LUT-4) and runs with multiplier-free integer and bitwise operations. During training, one backward pass propagates approximate gradients across layer activations, while each layer accumulates evidence across token chunks to rewire gates and update truth tables in place and the trunk itself contains zero trainable floating-point parameters. Pretraining from scratch on FineWeb up to 20M tokens and 155M gates, BoolGPT scales consistently with both data and circuit size, with learned gates substantially outperforming frozen-circuit baselines, especially at larger scales. Compared to floating-point training, BoolGPT surpasses standard SGD entirely and Adam in early stages, while cutting peak training memory by 72.5% to 4.18 GiB at 155M gates. Together, these results take a step toward pretraining and scaling pure Boolean language models directly in discrete logic, without floating-point weights.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "d102dbaae4577b66",
+      "title": "Learning Latent Specifications from Structural Peers",
+      "url": "https://arxiv.org/abs/2612.25449",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "author": "Leyi Cui, Saikat Chakraborty, Madanlal Musuvathi, Sarah Fakhoury",
+      "summary_raw": "arXiv:2612.25449v1 Announce Type: new Abstract: Evaluating software correctness, from testing to formal verification, requires validating a program against a complete set of specifications, yet many codebases lack complete descriptions of their intended behavior. General properties such as memory safety rule out important classes of errors without application-specific knowledge, but functional errors can only be detected against application-specific constraints. Inferring those constraints from code alone risks enshrining existing bugs, while documentation often leaves functional contracts underspecified. We propose a neuro-symbolic approach to infer latent specifications: constraints on intended behavior that are not documented but can be recovered by reconciling multiple sources of evidence. Our central hypothesis is that structurally related implementations within a codebase are evidence of shared invariants. Symbolic program analysis identifies groups of such structural peers and LLM agents then reconcile evidence from the peers, documentation, and domain knowledge to infer candidate specifications and to decide whether differences between implementations are legitimate variation or deviations from intent (i.e. bugs). We evaluate the specifications our approach infers and assess their correctness using bug-detection as a proxy task. On a fixed checkout of wolfSSH, it recalls 5/5 CVEs and 72.8% of defects fixed upstream after the pin (513 of 705), compared with 4/5 CVEs and 47.2% (333 of 705) for an unstructured LLM baseline given the same code scope.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "75105c4e63954615",
+      "title": "When Do Attribution Graphs Recover Model Interactions? A Held-Out Audit for Feature Modules",
+      "url": "https://arxiv.org/abs/2612.25463",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "author": "Ehsan Moradi",
+      "summary_raw": "arXiv:2612.25463v1 Announce Type: new Abstract: When do feature attributions reveal which inputs a predictor uses together? Under a common product distribution for background and evaluation, the connected components of the positive covariance graph of exact marginal Shapley values identify the finest additive partition. Yet two predictors can have the same joint distribution of predictions and attributions observed without the corresponding inputs while their material interaction rates differ. We measure how often a four-prediction contrast exceeds a chosen magnitude among admissible queries. At a 2\\% prevalence cutoff, rates of 2.25\\% and 1.6875\\% give the two predictors different feature groups. Simultaneous intervals establish which features belong together or apart across prevalence cutoffs. If an analyst needs to confirm just one proposed partition, we use independent queries to test its spanning trees and all pairs crossing its groups. In a controlled experiment, moving one weak edge to create a second route between groups raised exact recovery from 56.39\\% to 80.23\\% at fixed cost. With one route, 2,048 draws per pair and 0.5\\% background prevalence, the one-sided audit recovered the partition with probability 99.994\\%. The single-partition test confirmed it with probability 96.27\\%, whereas simultaneous all-pairs intervals established it with probability 2.35\\%. At 1\\% background prevalence, both confirmation probabilities fell below $10^{-14}$. The value of testing one partition depends on how far the crossing rates lie below the cutoff.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
     {
       "id": "2459ab23a4ff3276",
       "title": "How Higgsfield built a fast-growing business around AI video",
@@ -245,6 +473,18 @@
       "source_id": "techcrunch_ai",
       "source_name": "TechCrunch AI",
       "category": "news"
+    },
+    {
+      "id": "57705a2be3f98f90",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "author": "",
+      "summary_raw": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "hero_image": null,
+      "source_id": "openai_blog",
+      "source_name": "OpenAI Blog",
+      "category": "labs"
     },
     {
       "id": "ee28baa020597154",
@@ -679,6 +919,18 @@
       "category": "news"
     },
     {
+      "id": "6a01818daec859fb",
+      "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
+      "url": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment",
+      "published_at": "2026-12-16T12:07:11+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "Dario Amodei and his co-founders are having a moment in the spotlight.",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!k9pA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a9f50b4-c10a-4ad9-a338-0038208afd2c_480x638.jpeg",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
+      "category": "commentary"
+    },
+    {
       "id": "fd792ee7bf247b27",
       "title": "AI shopping is glitchy, messy, and maybe great for business",
       "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
@@ -725,18 +977,6 @@
       "source_id": "mit_tech_review",
       "source_name": "MIT Technology Review",
       "category": "news"
-    },
-    {
-      "id": "9dccbe54011e3546",
-      "title": "Seděl v radě ČNB a říká: Se sazbami by mohla být razantnější, to samé platí i u hypoték",
-      "url": "https://cc.cz/zvladne-spolecnost-nastup-ai-jako-celek-asi-ne-rika-vlivny-banker-do-ekonomiky-se-muze-propisovat-dekady/",
-      "published_at": "2026-12-16T05:32:30+00:00",
-      "author": "Peter Brejčák",
-      "summary_raw": "Bývalý člen bankovní rady ČNB Tomáš Holub o váhavosti centrální banky, hypotékách, nechuti Čechů měnit práci i o tom, kdy AI zvedne produktivitu. Článek Seděl v radě ČNB a říká: Se sazbami by mohla být razantnější, to samé platí i u hypoték se nejdříve objevil na CzechCrunch .",
-      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/tomas-holub-1-815x509.jpg",
-      "source_id": "czechcrunch",
-      "source_name": "CzechCrunch",
-      "category": "cz"
     },
     {
       "id": "874e8a6682f690f7",
@@ -1099,24 +1339,24 @@
       "category": "news"
     },
     {
-      "id": "3b8c582c015b9ba3",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "published_at": "2026-12-15T18:00:00+00:00",
-      "author": "",
-      "summary_raw": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "hero_image": null,
-      "source_id": "openai_blog",
-      "source_name": "OpenAI Blog",
-      "category": "labs"
-    },
-    {
       "id": "95eca3e09d689b03",
       "title": "The judgement bubble",
       "url": "https://openai.com/index/the-judgement-bubble",
       "published_at": "2026-12-15T18:00:00+00:00",
       "author": "",
       "summary_raw": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "hero_image": null,
+      "source_id": "openai_blog",
+      "source_name": "OpenAI Blog",
+      "category": "labs"
+    },
+    {
+      "id": "3b8c582c015b9ba3",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "author": "",
+      "summary_raw": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "hero_image": null,
       "source_id": "openai_blog",
       "source_name": "OpenAI Blog",
@@ -1255,6 +1495,18 @@
       "category": "newsletter"
     },
     {
+      "id": "3d5e8d87204ddf24",
+      "title": "Almost Everybody Likes Astra 6.3",
+      "url": "https://thezvi.substack.com/p/almost-everybody-likes-astra-63",
+      "published_at": "2026-12-15T13:54:39+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "To the extent that OpenAI was ever gone, OpenAI is back.",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!MPA7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F70ff447b-f509-4498-a009-ebcf3a19aeb8_1672x941.png",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
+      "category": "commentary"
+    },
+    {
       "id": "7e3567953717adc7",
       "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
       "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
@@ -1291,18 +1543,6 @@
       "category": "commentary"
     },
     {
-      "id": "0965da73498326a5",
-      "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-      "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
-      "published_at": "2026-12-15T10:00:00+00:00",
-      "author": "Reece Rogers",
-      "summary_raw": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
-      "hero_image": "https://media.wired.com/photos/6b206e22eb95fc872b8d09c6/master/pass/Nano%20Banana%203%20Promo%20(Dark).png",
-      "source_id": "wired_ai",
-      "source_name": "Wired AI",
-      "category": "news"
-    },
-    {
       "id": "5c528828933bf212",
       "title": "Gemini Decision 2: A frontier decision model",
       "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
@@ -1313,18 +1553,6 @@
       "source_id": "deepmind_blog",
       "source_name": "Google DeepMind Blog",
       "category": "labs"
-    },
-    {
-      "id": "610ddd40443692e9",
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "published_at": "2026-12-15T08:24:23+00:00",
-      "author": "Pulkit Agrawal",
-      "summary_raw": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at&#8230;",
-      "hero_image": null,
-      "source_id": "mit_tech_review",
-      "source_name": "MIT Technology Review",
-      "category": "news"
     },
     {
       "id": "c14b090ace72dd36",
@@ -1361,30 +1589,6 @@
       "source_id": "openai_blog",
       "source_name": "OpenAI Blog",
       "category": "labs"
-    },
-    {
-      "id": "5aa12f501404f7ed",
-      "title": "Že se datacentra utrhla ze řetězu? Nové AI čipy žerou tolik, že je problém je neuškvařit a protlačit k nim elektřinu",
-      "url": "https://www.lupa.cz/clanky/ze-se-datacentra-utrhla-ze-retezu-nove-ai-cipy-zerou-tolik-ze-je-problem-je-neuskvarit-a-protlacit-k-nim-elektrinu/",
-      "published_at": "2026-12-15T05:30:01+00:00",
-      "author": "redakce@lupa.cz (Lupa.cz: Jan Sedlák)",
-      "summary_raw": "V Česku zatím nemáme infrastrukturu, která by zvládla to, co přichází. AI servery nepůjde chladit vzduchem a blíží se stejnosměrné napájení.",
-      "hero_image": "https://i.iinfo.cz/images/445/chladici-system-schneider-electric-pro-ai-datacentra.png",
-      "source_id": "lupa_cz",
-      "source_name": "Lupa.cz",
-      "category": "cz"
-    },
-    {
-      "id": "115fcf5f717c1ef1",
-      "title": "Firmu nechali bez lidí a sami jí hodlají věnovat pár hodin týdně. Vedení převzala umělá inteligence",
-      "url": "https://www.lupa.cz/clanky/firmu-nechali-bez-lidi-a-sami-ji-hodlaji-venovat-par-hodin-tydne-vedeni-prevzala-umela-inteligence/",
-      "published_at": "2026-12-15T05:30:00+00:00",
-      "author": "redakce@lupa.cz (Lupa.cz: Iva Brejlová)",
-      "summary_raw": "Když startupu došly síly i peníze na další růst, zakladatelé zkusili jiný experiment: místo zavření firmy předali její provoz AI agentům. Věří, že stačí věnovat jí pár hodin týdně, aby dál zůstala ve funkčním, i když udržovacím módu.",
-      "hero_image": "https://i.iinfo.cz/images/329/umela-inteligence-ai-1.jpg",
-      "source_id": "lupa_cz",
-      "source_name": "Lupa.cz",
-      "category": "cz"
     },
     {
       "id": "8b4eae27bc810cf1",
@@ -1447,6 +1651,18 @@
       "category": "labs"
     },
     {
+      "id": "f421b86740340e29",
+      "title": "Astra 6.3: The System Card",
+      "url": "https://thezvi.substack.com/p/astra-63-the-system-card",
+      "published_at": "2026-12-14T17:39:31+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "OpenAI has dropped yet another upgrade, so it&#8217;s time to read another system card.",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!Vlin!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fedd474da-2152-416e-b6b5-08c5b58ea004_1672x941.png",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
+      "category": "commentary"
+    },
+    {
       "id": "a73caf7a7004f3b5",
       "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
       "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
@@ -1471,12 +1687,12 @@
       "category": "labs"
     },
     {
-      "id": "c78be1081678a26e",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "id": "fc798b68f38b0bd1",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "published_at": "2026-12-14T00:00:00+00:00",
       "author": "",
-      "summary_raw": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "summary_raw": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
       "hero_image": null,
       "source_id": "openai_blog",
       "source_name": "OpenAI Blog",
@@ -1495,16 +1711,40 @@
       "category": "labs"
     },
     {
-      "id": "fc798b68f38b0bd1",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "id": "c78be1081678a26e",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "published_at": "2026-12-14T00:00:00+00:00",
       "author": "",
-      "summary_raw": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "summary_raw": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "hero_image": null,
       "source_id": "openai_blog",
       "source_name": "OpenAI Blog",
       "category": "labs"
+    },
+    {
+      "id": "f9b861bf7348fc8f",
+      "title": "Risk Rises For Anthropic’s Model 7",
+      "url": "https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
+      "published_at": "2026-12-13T13:31:37+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "Anthropic recently trained an internal model, known as Model 7, that could pose a new level of risk related to high-stakes misalignment or automated AI R&amp;D.",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!IamG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7d0473b8-d01f-49b0-9843-6a4870d45a10_988x688.png",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
+      "category": "commentary"
+    },
+    {
+      "id": "9744a0d4e4a34f4d",
+      "title": "Alignment: Fake It Until You Make It",
+      "url": "https://thezvi.substack.com/p/alignment-fake-it-until-you-make",
+      "published_at": "2026-12-12T17:30:39+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "A common concern for many alignment researchers is that AIs might be aware they are being trained or evaluated, and that those AIs might then change their behaviors.",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!HnYb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa61409ce-ba2b-49f6-a37d-24406135dc14_2048x1593.png",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
+      "category": "commentary"
     },
     {
       "id": "a3f63095e1ee64c2",
@@ -1541,6 +1781,18 @@
       "source_id": "openai_blog",
       "source_name": "OpenAI Blog",
       "category": "labs"
+    },
+    {
+      "id": "125fd61d9bb8f271",
+      "title": "Pivots, Warnings and Revealed Preferences",
+      "url": "https://thezvi.substack.com/p/pivots-warnings-and-revealed-preferences",
+      "published_at": "2026-12-11T17:23:03+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "The warnings are not getting less ominous, or less timely.",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!mS56!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5afa6237-ffbf-4c5c-b315-d0081bbe23dd_1200x561.jpeg",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
+      "category": "commentary"
     },
     {
       "id": "e09e7086f4b96ed8",
@@ -1663,6 +1915,18 @@
       "category": "labs"
     },
     {
+      "id": "dc5622bd39fef548",
+      "title": "AI #198: Introduction to Cryptography",
+      "url": "https://thezvi.substack.com/p/ai-198-introduction-to-cryptography",
+      "published_at": "2026-12-10T14:38:07+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "In case you are wondering why I&#8217;m posting every day, or why I&#8217;m looking to hire a chief of staff or executive assistant or potentially both, this was a summary of the big news stories from the first nine days, which was accurate for three hours before the",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!igPs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F13b3e0bc-8e4d-4e0e-ad4a-55bbb5aaa3cf_705x1200.jpeg",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
+      "category": "commentary"
+    },
+    {
       "id": "73cf602b918749fe",
       "title": "Honoring human rights defenders",
       "url": "https://openai.com/index/honoring-human-rights-defenders",
@@ -1705,30 +1969,6 @@
       "published_at": "2026-12-10T12:00:00+00:00",
       "author": "",
       "summary_raw": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "hero_image": null,
-      "source_id": "openai_blog",
-      "source_name": "OpenAI Blog",
-      "category": "labs"
-    },
-    {
-      "id": "84d79dc1bad7fa55",
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "published_at": "2026-12-10T09:18:08+00:00",
-      "author": "",
-      "summary_raw": "",
-      "hero_image": null,
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face Blog",
-      "category": "labs"
-    },
-    {
-      "id": "f8ea1a7b7e87a5ca",
-      "title": "Reconstructing molecular structures with AI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "published_at": "2026-12-10T08:00:00+00:00",
-      "author": "",
-      "summary_raw": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
       "hero_image": null,
       "source_id": "openai_blog",
       "source_name": "OpenAI Blog",
