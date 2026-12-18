@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-18",
+  "articles": [
+    {
+      "rank": 1,
+      "title_cs": "Anthropic vyčleňuje 100 milionů dolarů na ověřování AI hypotéz v biologii",
+      "title_orig": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+      "category": "labs",
+      "summary_cs": [
+        "Společnost Anthropic spouští grantový program s rozpočtem až 100 milionů dolarů zaměřený na vědecký výzkum.",
+        "Cílem je zapojit biology do testování a ověřování teoretických hypotéz vytvořených modelem Claude.",
+        "Iniciativa vyvolává diskusi o tom, zda by výzkumné priority v přírodních vědách měla určovat AI."
+      ],
+      "why_matters": "Rozsáhlé investice do AI výzkumu biology urychlí rozvoj medicíny i v evropském vědeckém prostoru.",
+      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "source": "Wired AI"
+    },
+    {
+      "rank": 2,
+      "title_cs": "Mistral vydává dvě open-weight AI s nízkými náklady proti čínské konkurenci",
+      "title_orig": "Mistral takes aim at China’s open AI dominance with two new models",
+      "category": "open-source",
+      "summary_cs": [
+        "Francouzský startup Mistral představil dva menší otevřené modely navržené s důrazem na vysokou efektivitu.",
+        "Reaguje tím na rostoucí dominanci čínských vývojářů v oblasti open-source AI modelů.",
+        "Firma vsází na mimořádně nízké provozní náklady, které mají vyvážit drobný odstup v hrubém výkonu."
+      ],
+      "why_matters": "Evropská otevřená alternativa snižuje závislost lokálních vývojářů na amerických i čínských modelech.",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 3,
+      "title_cs": "Claude nově umožňuje hlasové psaní v libovolných aplikacích",
+      "title_orig": "You can use Claude to dictate text in other apps and websites now",
+      "category": "tools",
+      "summary_cs": [
+        "Desktopová aplikace Claude získává v beta verzi novou funkci pro přímé diktování textu.",
+        "Uživatelé mohou pomocí hlasu diktovat text přímo do libovolných okien na Windows, Macu i Linuxu.",
+        "Funkce eliminuje potřebu ručního kopírování přepsaného textu z okna asistenta."
+      ],
+      "why_matters": "Zvýšení produktivity pro každého uživatele díky plynulému hlasovému ovládání napříč celým systémem.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 4,
+      "title_cs": "Lutnick navrhuje povinný softwarový zámek pro čipy vyvážené do Číny",
+      "title_orig": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "category": "business",
+      "summary_cs": [
+        "Americké úřady požadují po výrobcích hardware implementaci vzdáleného vypnutí pokročilých AI čipů.",
+        "Opatření má zabránit nelegálnímu pašování procesorů Nvidia a dalších značek do zakázaných destinací.",
+        "Čip by se měl automaticky zablokovat, pokud zachytí provoz v nepovolené geografické lokalitě."
+      ],
+      "why_matters": "Státní regulace hardwaru může ovlivnit globální dodavatelské řetězce i bezpečnost datových center.",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 5,
+      "title_cs": "Lovable rozšiřuje AI generování z webu na mobilní aplikace iOS a Android",
+      "title_orig": "Lovable now lets you vibe-code native iOS and Android apps",
+      "category": "tools",
+      "summary_cs": [
+        "Populární vývojářský AI nástroj Lovable posouvá své hranice od tvorby webů k nativním aplikacím.",
+        "Uživatelé mohou pomocí přirozeného jazyka generovat, testovat a připravit mobilní aplikace k publikaci.",
+        "Nástroj zjednodušuje schvalovací proces pro oficiální obchody App Store a Google Play."
+      ],
+      "why_matters": "Zrychluje vývoj mobilních produktů pro startupy i jednotlivce bez nutnosti hlubokých znalostí Swiftu či Kotlinu.",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 6,
+      "title_cs": "Thinking Machines spouští svůj první AI model v reálném čase",
+      "title_orig": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "category": "labs",
+      "summary_cs": [
+        "Startup Miry Murati zpřístupnil v omezeném režimu svůj dlouho očekávaný AI model pro reálný čas.",
+        "Vydání přichází po několika měsících vývoje a vnitřních restrukturalizací uvnitř společnosti.",
+        "Model je navržen pro okamžité reakce a interakce bez znatelné latence."
+      ],
+      "why_matters": "Vstup nového konkurenta do segmentu modalit s nízkou latencí zrychlí vývoj hlasových agentů.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 7,
+      "title_cs": "Alza spouští vzdálené testování AI hardwaru za miliony korun",
+      "title_orig": "Alza půjčuje AI počítače za až 15 milionů. Otestujete je na dálku, ale plácnete se přes kapsu",
+      "category": "wildcard",
+      "summary_cs": [
+        "Největší český e-shop rozšiřuje své služby zaměřené na infrastrukturu pro umělou inteligenci.",
+        "Firmy si nyní mohou na dálku vyzkoušet extrémně výkonné výpočetní sestavy určené k lokálnímu běhu LLM.",
+        "Služba ai.alza.cz míří na vývojáře a společnosti, které nechtějí investovat do vlastního drahého HW."
+      ],
+      "why_matters": "Unikátní možnost pro české firmy otestovat náročné lokální AI systémy bez nutnosti prvotního nákupu.",
+      "url": "https://www.lupa.cz/aktuality/alza-pujcuje-ai-pocitace-za-az-15-milionu-otestujete-ho-na-dalku-ale-placnete-se-pres-kapsu/",
+      "source": "Lupa.cz"
+    },
+    {
+      "rank": 8,
+      "title_cs": "Česká hlasová AI technologie expanduje do světa díky americkému partnerství",
+      "title_orig": "Jejich AI sbírá informace ve firmách, a ty za to radostně platí. Technologie z Česka teď má šanci rozvinout se ve světě",
+      "category": "wildcard",
+      "summary_cs": [
+        "Český projekt pro analýzu hlasové komunikace získává silné zázemí pro globální expanzi.",
+        "Systém v reálném čase zachycuje klíčové firemní informace a navrhuje správné reakce mluvčím.",
+        "Firmy upřednostňují efektivitu a komfort automatického sběru dat před obavami ze ztráty soukromí."
+      ],
+      "why_matters": "Důkaz úspěchu českého AI výzkumu a komerčních aplikací na globálním trhu.",
+      "url": "https://www.lupa.cz/clanky/jejich-ai-sbira-informace-ve-firmach-a-ty-ji-za-to-radostne-plati-technologie-z-ceska-ted-ma-sanci-rozvinout-se-ve-svete/",
+      "source": "Lupa.cz"
+    },
+    {
+      "rank": 9,
+      "title_cs": "Výzkumníci navrhují auditovat AI laboratoře pomocí autonomních agentů",
+      "title_orig": "AI Insiders Want to Audit Frontier Labs Using-You Guessed It-More AI",
+      "category": "news",
+      "summary_cs": [
+        "Skupina specialistů z OpenAI a Anthropicu navrhuje nový systém nezávislé kontroly vývoje AI.",
+        "Do interních procesů firem by měli být nasazeni prověření AI agenti hlídající bezpečné chování modelů.",
+        "Tento přístup má zajistit nepřetržitý dohled nad pokročilými systémy bez úniku know-how."
+      ],
+      "why_matters": "Nový systém auditu může posloužit jako standard pro budoucí evropskou regulaci pokročilých modelů.",
+      "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+      "source": "Wired AI"
+    },
+    {
+      "rank": 10,
+      "title_cs": "Uživatelé mění nový model GPT-6.3 Astra na dohledové zařízení",
+      "title_orig": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "category": "news",
+      "summary_cs": [
+        "Na sociálních sítích se šíří ukázky pokročilých schopností nejnovějšího modelu od OpenAI.",
+        "Uživatelé předvádějí schopnost modelu číst ze rtů, luštit rukopis podle pohybu pera či rekonstruovat skartované dokumenty.",
+        "Videa vyvolávají značné obavy z dopadů takto detailního rozboru obrazu na osobní soukromí."
+      ],
+      "why_matters": "Ukazuje nová rizika zneužití multimodálních modelů pro narušení soukromí a sledování.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 11,
+      "title_cs": "Finanční domy odmítají nést odpovědnost za škody způsobené AI agenty",
+      "title_orig": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "category": "news",
+      "summary_cs": [
+        "Přední světové banky aktualizují smluvní podmínky v reakci na nástup autonomních finančních agentů.",
+        "Uživatelé jsou varováni, že udělí-li agentovi přístup k účtu, nese veškerá rizika ztrát sám majitel.",
+        "Právní rámec pro odpovědnost za chyby autonomních transakcí zůstává nejasný."
+      ],
+      "why_matters": "Varovný signál pro uživatele, kteří plánují automatizovat své osobní nebo firemní finance přes AI.",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 12,
+      "title_cs": "Vývojářské AI agenty naráží na problém hodnocení správnosti zásahů",
+      "title_orig": "The State of Agent Engineering - Harrison Chase & Julia Schottenstein, LangChain",
+      "category": "tools",
+      "summary_cs": [
+        "Tvůrci frameworku LangChain se zamýšlejí nad aktuálním stavem vývoje autonomních systémů.",
+        "Poukazují na paradox, kdy agent splní cíl destruktivním způsobem bez porušení definovaných podmínek.",
+        "Hlavní výzvou oboru zůstává spolehlivé vyhodnocování a nastavení mantinelů pro složité úkoly."
+      ],
+      "why_matters": "Důležité poznatky pro inženýry stavějící autonomní agenty ve firemním prostředí.",
+      "url": "https://latent.space/p/langchain-agents/",
+      "source": "Latent Space"
+    },
+    {
+      "rank": 13,
+      "title_cs": "Signal varuje před koncem soukromé komunikace do dvou let kvůli AI",
+      "title_orig": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "category": "news",
+      "summary_cs": [
+        "Šéfka vývojářské nadace Signal upozorňuje na rostoucí rizika pro zašifrovanou komunikaci.",
+        "Masivní nasazení analytických AI nástrojů přímo na zařízeních může narušit principy soukromí.",
+        "Pokročilá analýza dat dokáže rekonstruovat kontext konverzací i bez prolomení samotného šifrování."
+      ],
+      "why_matters": "Upozorňuje na technologické trendy, které mohou zásadně dopadnout na bezpečnost osobních dat.",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 14,
+      "title_cs": "Meta čelí kritice kvůli spotřebě energie nového datacentra",
+      "title_orig": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "category": "business",
+      "summary_cs": [
+        "Stavba obřího datového centra Mety v Louisianě vyžaduje výstavbu sedmi nových plynových elektráren.",
+        "Projekt testuje nové americké schvalovací zákony týkající se urychlení infrastruktury.",
+        "Místní obyvatelé se obávají zdražení elektřiny z důvodu pokrytí nákladů na nové zdroje."
+      ],
+      "why_matters": "Ukazuje obří energetickou náročnost AI infrastruktury, což je téma řešené i v evropském prostředí.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 15,
+      "title_cs": "Část zákazníků Mercoru pozastavuje projekty kvůli bezpečnostnímu incidentu",
+      "title_orig": "Mercor acknowledges customers paused projects after security incident",
+      "category": "business",
+      "summary_cs": [
+        "Náborový AI startup Mercor potvrdil dočasné pozastavení zakázek u části svých klientů.",
+        "Krok je reakcí na nedávný bezpečnostní incident a obvinění týkající se aktivit v Číně.",
+        "Vedení firmy odmítá neoprávněná tvrzení a snaží se uklidnit partnerské organizace."
+      ],
+      "why_matters": "Příklad toho, jak citlivě reaguje trh na bezpečnostní incidenty u dodavatelů AI služeb.",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "source": "TechCrunch AI"
+    }
+  ]
+}
