@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T05:03:14.294249+00:00",
+  "generated_at": "2026-12-19T10:02:23.947706+00:00",
   "date": "2026-12-19",
-  "article_count_unique": 159,
-  "article_count_raw": 159,
+  "article_count_unique": 157,
+  "article_count_raw": 157,
   "source_stats": [
     {
       "source_id": "techcrunch_ai",
@@ -25,14 +25,14 @@
     {
       "source_id": "mit_tech_review",
       "status": "ok",
-      "count": 7,
-      "raw_count": 7
+      "count": 6,
+      "raw_count": 6
     },
     {
       "source_id": "wired_ai",
       "status": "ok",
-      "count": 10,
-      "raw_count": 10
+      "count": 9,
+      "raw_count": 9
     },
     {
       "source_id": "venturebeat_ai",
@@ -109,8 +109,8 @@
     {
       "source_id": "latent_space",
       "status": "ok",
-      "count": 10,
-      "raw_count": 10
+      "count": 11,
+      "raw_count": 11
     },
     {
       "source_id": "marcus_on_ai",
@@ -138,9 +138,9 @@
     },
     {
       "source_id": "arxiv_cs_ai",
-      "status": "error",
-      "error": "RuntimeError: Feed parse error: <unknown>:2:0: syntax error",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "raw_count": 0
     },
     {
       "source_id": "arxiv_cs_lg",
@@ -163,8 +163,8 @@
     {
       "source_id": "lupa_cz",
       "status": "ok",
-      "count": 4,
-      "raw_count": 10
+      "count": 3,
+      "raw_count": 9
     },
     {
       "source_id": "czechcrunch",
@@ -174,6 +174,18 @@
     }
   ],
   "articles": [
+    {
+      "id": "1760c467bed910fe",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "published_at": "2026-12-19T06:17:33+00:00",
+      "author": "swyx .ai",
+      "summary_raw": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+      "hero_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/37ee8c70-0a4c-4e85-bf1e-cb5c5e6cfe23/image.png?t=1797660282",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "category": "commentary"
+    },
     {
       "id": "51898e8756c7de58",
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -1387,30 +1399,6 @@
       "category": "news"
     },
     {
-      "id": "d9645a8e7159ee40",
-      "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
-      "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
-      "published_at": "2026-12-17T10:00:00+00:00",
-      "author": "Jason Parham",
-      "summary_raw": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
-      "hero_image": "https://media.wired.com/photos/6b231292e9f5edbd1c777042/master/pass/AI-Therapist-Culture.jpg",
-      "source_id": "wired_ai",
-      "source_name": "Wired AI",
-      "category": "news"
-    },
-    {
-      "id": "1f0f4980ecb91d08",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "published_at": "2026-12-17T09:40:09+00:00",
-      "author": "Michelle Kim",
-      "summary_raw": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&#8230;",
-      "hero_image": null,
-      "source_id": "mit_tech_review",
-      "source_name": "MIT Technology Review",
-      "category": "news"
-    },
-    {
       "id": "0217374684007c22",
       "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
       "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
@@ -1421,18 +1409,6 @@
       "source_id": "latent_space",
       "source_name": "Latent Space",
       "category": "commentary"
-    },
-    {
-      "id": "ca55db949ccf2bc1",
-      "title": "Jejich AI sbírá informace ve firmách, a ty za to radostně platí. Technologie z Česka teď má šanci rozvinout se ve světě",
-      "url": "https://www.lupa.cz/clanky/jejich-ai-sbira-informace-ve-firmach-a-ty-ji-za-to-radostne-plati-technologie-z-ceska-ted-ma-sanci-rozvinout-se-ve-svete/",
-      "published_at": "2026-12-17T05:30:00+00:00",
-      "author": "redakce@lupa.cz (Lupa.cz: Iva Brejlová)",
-      "summary_raw": "Díky spojení s velkou americkou společností se rozšiřuje česká hlasová technologie, která během rozhovorů zachycuje důležité informace, radí mluvčím, co mají říct, a dál s nimi pracuje. Firmy se za pohodlí rády soukromí vzdají, říká zakladatel.",
-      "hero_image": "https://i.iinfo.cz/images/184/rene-bystron-matus-ondreicka-a-michal-studnicka.jpg",
-      "source_id": "lupa_cz",
-      "source_name": "Lupa.cz",
-      "category": "cz"
     },
     {
       "id": "490522e51102daae",
