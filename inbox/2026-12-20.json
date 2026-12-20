@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T05:04:08.429351+00:00",
+  "generated_at": "2026-12-20T10:08:24.429113+00:00",
   "date": "2026-12-20",
-  "article_count_unique": 130,
-  "article_count_raw": 130,
+  "article_count_unique": 125,
+  "article_count_raw": 125,
   "source_stats": [
     {
       "source_id": "techcrunch_ai",
@@ -25,8 +25,8 @@
     {
       "source_id": "mit_tech_review",
       "status": "ok",
-      "count": 3,
-      "raw_count": 3
+      "count": 1,
+      "raw_count": 1
     },
     {
       "source_id": "wired_ai",
@@ -103,8 +103,8 @@
     {
       "source_id": "simonw",
       "status": "ok",
-      "count": 9,
-      "raw_count": 9
+      "count": 7,
+      "raw_count": 7
     },
     {
       "source_id": "latent_space",
@@ -138,9 +138,9 @@
     },
     {
       "source_id": "arxiv_cs_ai",
-      "status": "error",
-      "error": "RuntimeError: Feed parse error: <unknown>:2:0: syntax error",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "raw_count": 0
     },
     {
       "source_id": "arxiv_cs_lg",
@@ -163,17 +163,29 @@
     {
       "source_id": "lupa_cz",
       "status": "ok",
-      "count": 2,
-      "raw_count": 6
+      "count": 0,
+      "raw_count": 4
     },
     {
       "source_id": "czechcrunch",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "raw_count": 10
     }
   ],
   "articles": [
+    {
+      "id": "389bb2eda8727c81",
+      "title": "Nemá v Googlu žádnou funkci, a přesto ho řídí. Spoluzakladatel Sergey Brin se vrátil a obrací obra naruby",
+      "url": "https://cc.cz/nema-v-googlu-zadnou-funkci-a-presto-ho-ridi-spoluzakladatel-sergey-brin-se-vratil-a-obraci-obra-narubysergey-brin-nema-v-googlu-funkci-a-presto-ho-ridi/",
+      "published_at": "2026-12-20T06:04:48+00:00",
+      "author": "Ondřej Holzman",
+      "summary_raw": "Brinovi lidé tvrdí, že prosekal byrokracii a vrátil Gemini na špičku. Kritici mluví o toxickém prostředí, akcie jsou dole o třetinu. Článek Nemá v Googlu žádnou funkci, a přesto ho řídí. Spoluzakladatel Sergey Brin se vrátil a obrací obra naruby se nejdříve objevil na CzechCrunch .",
+      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/brin-815x509.jpg",
+      "source_id": "czechcrunch",
+      "source_name": "CzechCrunch",
+      "category": "cz"
+    },
     {
       "id": "40e6ef4379ce8ffe",
       "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
@@ -799,54 +811,6 @@
       "category": "news"
     },
     {
-      "id": "e6f0cd6bd6c011a4",
-      "title": "Why people aren’t always on board with longevity research",
-      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
-      "published_at": "2026-12-18T10:00:00+00:00",
-      "author": "Jessica Hamzelou",
-      "summary_raw": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll&#8230;",
-      "hero_image": null,
-      "source_id": "mit_tech_review",
-      "source_name": "MIT Technology Review",
-      "category": "news"
-    },
-    {
-      "id": "30e1732a454b9a45",
-      "title": "The shocking methane math of the data center boom",
-      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-      "published_at": "2026-12-18T10:00:00+00:00",
-      "author": "James Temple",
-      "summary_raw": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to&#8230;",
-      "hero_image": null,
-      "source_id": "mit_tech_review",
-      "source_name": "MIT Technology Review",
-      "category": "news"
-    },
-    {
-      "id": "1cf9d52fe1b40c1d",
-      "title": "Česko by rádo vedlo evropský výbor pro AI. Vládní zmocněnec musí přesvědčit další země",
-      "url": "https://www.lupa.cz/aktuality/cesko-by-rado-vedlo-evropsky-vybor-pro-ai-vladni-zmocnenec-musi-presvedcit-dalsi-zeme/",
-      "published_at": "2026-12-18T09:01:41+00:00",
-      "author": "redakce@lupa.cz (Lupa.cz: Iva Brejlová)",
-      "summary_raw": "Česko se chce ucházet o předsednictví Evropského výboru pro umělou inteligenci (AI Board). Uvedl to vládní zmocněnec pro AI Luká&#353; Kačena. Výbor sdružuje zástupce v&#353;ech členských států EU a dosud jej automaticky vedla země předsedající Radě EU, nově to má být volený předseda s dvouletým mandátem.",
-      "hero_image": "https://i.iinfo.cz/images/101/lukas-kacena.jpg",
-      "source_id": "lupa_cz",
-      "source_name": "Lupa.cz",
-      "category": "cz"
-    },
-    {
-      "id": "8ebf5c6d8d6c9d77",
-      "title": "Quoting Hang Xu",
-      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-      "published_at": "2026-12-18T08:03:51+00:00",
-      "author": "",
-      "summary_raw": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. &mdash; Hang Xu , with the perfect illustration of working with coding agents Tags: coding-agents , llms , ai , generative-ai",
-      "hero_image": "https://static.simonwillison.net/static/2026-12-17/IMG_0670.webp",
-      "source_id": "simonw",
-      "source_name": "Simon Willison's Weblog",
-      "category": "commentary"
-    },
-    {
       "id": "3f197935ef1f6830",
       "title": "How we built Intelligent UI in ChatGPT",
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
@@ -869,30 +833,6 @@
       "source_id": "openai_blog",
       "source_name": "OpenAI Blog",
       "category": "labs"
-    },
-    {
-      "id": "7cc315df00370bb8",
-      "title": "llm-openai-via-codex 0.1a1",
-      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-      "published_at": "2026-12-18T07:10:13+00:00",
-      "author": "",
-      "summary_raw": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
-      "hero_image": null,
-      "source_id": "simonw",
-      "source_name": "Simon Willison's Weblog",
-      "category": "commentary"
-    },
-    {
-      "id": "dd843cd0a2d8f04c",
-      "title": "Microsoft posílá miliardy z ČR do Irska, Windows 11 na některých PC nebudou fungovat, DNS 1.1.1.1 končí v Belgii",
-      "url": "https://www.lupa.cz/clanky/microsoft-posila-miliardy-z-cr-do-irska-windows-11-na-nekterych-pc-nebudou-fungovat-dns-1-1-1-1-konci-v-belgii/",
-      "published_at": "2026-12-18T05:30:00+00:00",
-      "author": "redakce@lupa.cz (Lupa.cz: Jan Sedlák)",
-      "summary_raw": "Česká firma přesla z Anthropicu na vlastní hardware a ušetřila. OpenAI GPT-6.3 Astra je zde. Zprávy z technologií, každý pátek na Lupě.",
-      "hero_image": "https://i.iinfo.cz/images/674/satya-nadella-microsoft.png",
-      "source_id": "lupa_cz",
-      "source_name": "Lupa.cz",
-      "category": "cz"
     },
     {
       "id": "b3c768115aceb7c1",
