@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T05:04:06.221245+00:00",
+  "generated_at": "2026-12-21T11:48:42.344143+00:00",
   "date": "2026-12-21",
-  "article_count_unique": 102,
-  "article_count_raw": 102,
+  "article_count_unique": 132,
+  "article_count_raw": 132,
   "source_stats": [
     {
       "source_id": "techcrunch_ai",
@@ -25,14 +25,14 @@
     {
       "source_id": "mit_tech_review",
       "status": "ok",
-      "count": 0,
-      "raw_count": 0
+      "count": 1,
+      "raw_count": 1
     },
     {
       "source_id": "wired_ai",
       "status": "ok",
-      "count": 3,
-      "raw_count": 3
+      "count": 5,
+      "raw_count": 5
     },
     {
       "source_id": "venturebeat_ai",
@@ -60,9 +60,9 @@
     },
     {
       "source_id": "microsoft_ai",
-      "status": "error",
-      "error": "RuntimeError: Feed parse error: <unknown>:8:18: undefined entity",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "raw_count": 0
     },
     {
       "source_id": "huggingface_blog",
@@ -72,9 +72,9 @@
     },
     {
       "source_id": "import_ai",
-      "status": "error",
-      "error": "RuntimeError: Feed parse error: <unknown>:2:1326: not well-formed (invalid token)",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "raw_count": 0
     },
     {
       "source_id": "tldr_ai",
@@ -114,9 +114,9 @@
     },
     {
       "source_id": "marcus_on_ai",
-      "status": "error",
-      "error": "RuntimeError: Feed parse error: <unknown>:2:1326: not well-formed (invalid token)",
-      "count": 0
+      "status": "ok",
+      "count": 1,
+      "raw_count": 1
     },
     {
       "source_id": "dwarkesh",
@@ -126,9 +126,9 @@
     },
     {
       "source_id": "zvi_vase",
-      "status": "error",
-      "error": "RuntimeError: Feed parse error: <unknown>:2:1326: not well-formed (invalid token)",
-      "count": 0
+      "status": "ok",
+      "count": 7,
+      "raw_count": 7
     },
     {
       "source_id": "interconnects",
@@ -138,9 +138,9 @@
     },
     {
       "source_id": "arxiv_cs_ai",
-      "status": "error",
-      "error": "RuntimeError: Feed parse error: <unknown>:2:0: syntax error",
-      "count": 0
+      "status": "ok",
+      "count": 15,
+      "raw_count": 399
     },
     {
       "source_id": "arxiv_cs_lg",
@@ -163,17 +163,305 @@
     {
       "source_id": "lupa_cz",
       "status": "ok",
-      "count": 0,
-      "raw_count": 3
+      "count": 2,
+      "raw_count": 7
     },
     {
       "source_id": "czechcrunch",
       "status": "ok",
-      "count": 3,
+      "count": 5,
       "raw_count": 10
     }
   ],
   "articles": [
+    {
+      "id": "cf318600c153cca3",
+      "title": "Anthropic pohoří jako aerolinky. Známý kritik umělé inteligence rozcupoval i Altmana a burzovní horečku",
+      "url": "https://cc.cz/anthropic-pohori-jako-aerolinky-znamy-kritik-umele-inteligence-rozcupoval-i-altmana-a-burzovni-horecku/",
+      "published_at": "2026-12-21T11:47:38+00:00",
+      "author": "Michaela Prešinská",
+      "summary_raw": "Akcie Anthropicu letí vzhůru. Americký expert Gary Marcus přesto tvrdí, že se AI společnosti spálí tak, jako se dřív spálily ty letecké. Článek Anthropic pohoří jako aerolinky. Známý kritik umělé inteligence rozcupoval i Altmana a burzovní horečku se nejdříve objevil na CzechCrunch .",
+      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/dario-sam-815x509.jpg",
+      "source_id": "czechcrunch",
+      "source_name": "CzechCrunch",
+      "category": "cz"
+    },
+    {
+      "id": "cde94c469e56e926",
+      "title": "AI zvyšuje tlak na výměnu šifrování. Stát vydal praktickou příručku",
+      "url": "https://www.lupa.cz/aktuality/ai-zvysuje-tlak-na-vymenu-sifrovani-stat-vydal-praktickou-prirucku/",
+      "published_at": "2026-12-21T11:43:12+00:00",
+      "author": "redakce@lupa.cz (Lupa.cz: Jan Sedlák)",
+      "summary_raw": "Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB) vydal praktická doporučení pro modernizaci kryptografie, respektive dokument pro přechod na postkvantovou kryptografii (PQC). Jde o přehled pro tuzemské organizace s doporučeními, jak se připravit na budoucí změny.",
+      "hero_image": "https://i.iinfo.cz/images/570/nukib.jpg",
+      "source_id": "lupa_cz",
+      "source_name": "Lupa.cz",
+      "category": "cz"
+    },
+    {
+      "id": "94c3827571fdadeb",
+      "title": "Why People Hate Data Centers This Time Around",
+      "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "published_at": "2026-12-21T11:00:00+00:00",
+      "author": "Molly Taft",
+      "summary_raw": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+      "hero_image": "https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "0e0ad5a476e15167",
+      "title": "2026 Was the Year of ‘Too Big to Fire’",
+      "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+      "published_at": "2026-12-21T11:00:00+00:00",
+      "author": "Caroline Haskins",
+      "summary_raw": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
+      "hero_image": "https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "480ff0d0623c99f4",
+      "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+      "published_at": "2026-12-21T10:45:00+00:00",
+      "author": "Will Knight",
+      "summary_raw": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
+      "hero_image": "https://media.wired.com/photos/6b2179e25a9e1e8d9793e450/master/pass/Huawei-Zany-AI-Machine-Already-Making-Nvidia-Less-Relevant-Business-1661659011.jpg",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "b75525848b374960",
+      "title": "Propustil tisíce lidí a manažery přejmenoval na kouče. Zakladatel Twitteru ukazuje, jak s AI mění firmu",
+      "url": "https://cc.cz/propustil-tisice-lidi-a-manazery-prejmenoval-na-kouce-zakladatel-twitteru-ukazuje-jak-s-ai-meni-firmu/",
+      "published_at": "2026-12-21T10:17:28+00:00",
+      "author": "Ondřej Holzman",
+      "summary_raw": "Šéf Blocku Jack Dorsey popisuje, jak firmu po masivním propouštění řídí. Do přestavby mu teď vstoupila i pokuta za téměř miliardu dolarů. Článek Propustil tisíce lidí a manažery přejmenoval na kouče. Zakladatel Twitteru ukazuje, jak s AI mění firmu se nejdříve objevil na CzechCrunch .",
+      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/jack-1-815x509.jpg",
+      "source_id": "czechcrunch",
+      "source_name": "CzechCrunch",
+      "category": "cz"
+    },
+    {
+      "id": "b9784e25f2c959fd",
+      "title": "The six worst technologies of 2026",
+      "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+      "published_at": "2026-12-21T10:00:00+00:00",
+      "author": "Antonio Regalado",
+      "summary_raw": "Hello, and welcome to MIT Technologies Review’s list of the top technological mistakes, menaces, and misfires of 2026.&#160; The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than&#8230;",
+      "hero_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/prime-air-mk30-drones.jpg?w=840",
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "189f71a8b5e7309e",
+      "title": "Anthropic zakáže používání svých budoucích modelů k předtrénování nových AI",
+      "url": "https://www.lupa.cz/aktuality/anthropic-zakaze-pouzivani-svych-budoucich-modelu-k-predtrenovani-novych-ai/",
+      "published_at": "2026-12-21T08:09:01+00:00",
+      "author": "redakce@lupa.cz (Lupa.cz: David Slížek)",
+      "summary_raw": "&#8222;Víme, že ná&#353; přístup nebude populární,&#8220; uznal v oznámení novinky v nastavení AI modelů firmy Anthropic spoluzakladatel společnosti Sam McCandlis. Firma podle něj začne od pří&#353;tí verze modelu Opus blokovat možnost používat jej k výzkumu postupů používaných v raných fázích vývoje velkých jazykových modelů (LLM).",
+      "hero_image": "https://i.iinfo.cz/images/632/anthropic.jpg",
+      "source_id": "lupa_cz",
+      "source_name": "Lupa.cz",
+      "category": "cz"
+    },
+    {
+      "id": "cef808bdfaeda3d1",
+      "title": "Práce v Indii ji přivedla k veganství a vaření. Po tisících prodaných kuchařek spouští díky AI i aplikaci",
+      "url": "https://cc.cz/prace-v-indii-ji-privedla-k-veganstvi-a-vareni-po-tisicich-prodanych-kucharek-spousti-diky-ai-i-aplikaci/",
+      "published_at": "2026-12-21T05:34:30+00:00",
+      "author": "Markéta Veselá",
+      "summary_raw": "Nikoleta Kováčová alias Surová dcérka má přes 120 tisíc sledujících a prodala přes 30 tisíc kuchařek. Nyní s manželem rozjíždí aplikaci Tofu. Článek Práce v Indii ji přivedla k veganství a vaření. Po tisících prodaných kuchařek spouští díky AI i aplikaci se nejdříve objevil na CzechCrunch .",
+      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/tofu_11-815x509.jpg",
+      "source_id": "czechcrunch",
+      "source_name": "CzechCrunch",
+      "category": "cz"
+    },
+    {
+      "id": "721f295e99c8eae8",
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "url": "https://arxiv.org/abs/2612.29581",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "author": "Keertana Chidambaram, Myungha Jang, Adith Swaminathan, Nathan Kallus",
+      "summary_raw": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict poorly in new contexts if competing explanations fit the history. For example, a user who reads political articles by one journalist may like politics or that journalist; only articles separating topic from journalist tell the two apart. Under an invariance assumption, we derive a finite-sample bound on the prediction error of every explanation that fits the history, depending on the number of distinguishing observations rather than the history's length. This motivates our new method, consilient persona induction, which asks a language model for claims that hold across contrasting contexts. On restaurant choice by synthetic users and newspaper authorship attribution, it improves held-out accuracy over the best baseline by $13.8$ and $11.1$ percentage points. On proprietary streaming-company data, it raises the log probability of the chosen title, relative to the titles shown, by $0.165$ over no persona. Reasoning about when observed behaviour identifies response distributions in new contexts can thus improve the personas from which language models simulate users for synthetic experiments.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "0db42e3652e5c57f",
+      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+      "url": "https://arxiv.org/abs/2612.29645",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "author": "Xuelin Li, Abhishek Pillai, Samir Kumar Nayak, Yuan Chen, Samyak Shrimali, Sanjana Somayajula, Michael Fu, Kris Murphy, Nicola Sessions",
+      "summary_raw": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's authority while it reads content that anyone may have written, so the central security question is whether it can complete an authorized task while controls outside the model keep its effects within the task's scope. We present NVIDIA-Labs Open Computer Agent (NOCA), an open-source research framework for studying secure computer use. NOCA separates proposal from authority: models propose plans, actions, and completion assessments, while a task runtime outside the model decides which proposals take effect, maintains the task state, and determines when the task is complete. NOCA (1) divides authority across agent, host, and target, running the agent in an OpenShell sandbox with provider and tool credentials kept on the host and reaching the target only through authenticated controllers; (2) completes a task only when each requirement cites an eligible recorded observation and no action has an unresolved outcome; and (3) binds each graphical action to the observation it was chosen from, records in-flight actions before dispatch, and reconciles uncertain effects after an interruption instead of replaying them. We also describe how secure computer use can be measured with controls and evaluation outside the authority of the agent under test. NOCA reaches 90.8% mean partial credit on the updated 360-task OSWorld 1.0 suite. On OSWorld 2.1 it ranks first by mean partial score (83.0%) among the leaderboard entries we reviewed, with 44.4% full success on 108 tasks. On MyPCBench and WeaveBench it scores higher than each leaderboard entry that uses the same model with a different harness, and it passes 76.4% of the WebArena-Verified tasks it ran.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "2b880dee4cc5c217",
+      "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+      "url": "https://arxiv.org/abs/2612.29654",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "author": "T. J. Barton",
+      "summary_raw": "arXiv:2612.29654v1 Announce Type: new Abstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curve summation ideals, integer straight-line programs, and combinatorics on words: (1) Division-free resultant circuits over arbitrary commutative rings computing the monic cubic resultant $\\mathrm{Res}_{3,3}$ in 12 generic multiplications (down from 15 via Bezoutian expansion and 65 via Sylvester determinants, with an $\\mathbb{F}_2$-optimal 5-product bilinear stage), $\\mathrm{Res}_{3,2}$ in 6, $\\mathrm{Res}_{4,3}$ in 15, the symmetric $4 \\times 4$ determinant in 22, and non-native elliptic-curve zero-knowledge witness tables in 219 columns ($3.73\\times$ down from 817). (2) A depth-3 eight-arm cyclic-arc Voronoi join solving modular subset-sum in certified time $< 2^{0.339998 n} < 2^{0.3400 n}$ and space $< 2^{0.2500 n}$ across all densities $\\rho = n / \\log_2 p \\in (0, \\infty)$. (3) Syzygy structure for Semaev summation polynomials on $E_7 : y^2 = x^3 + 7$, including Kronecker rank $5 \\cdot 3^{m-1}$, an 18-term self-isotropic quartic dropping $f_6(3 \\mid 3)$ to rank $68 < 70$, right-way 3-SAT and modular subset-sum reductions into arbitrary-point zero-sum ideals, and $84.26\\text{ KiB}$ evaluation of degree-$2^{35}$ doubling-orbit polynomials. (4) Torsion-layer Hilbert polynomials through depth 5 ($1024 d - 10260$ at $d_5^\\star = 23$), central trinomial $\\mathrm{SL}_3$ pullback spectra, and Cauchy separation rank $2 \\cdot 4^m + 4k - 3$. (5) Hasse-binomial stencils proving minimum integer moment-annihilating norms $2 \\gcd(M, H^k(2k)!/k!)$ on $H\\mathbb{Z} \\cup (H\\mathbb{Z}+1)$. (6) Extremal endpoints $(W-1)^2$, $W(W-1)$ and step bound $c \\ge 2^k - 1$ ($k \\ge 4$) for monochromatic dyadic Thue-Morse progressions.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "f8c75e67dcd02afd",
+      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+      "url": "https://arxiv.org/abs/2612.29685",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "author": "Elijah N. Boardman",
+      "summary_raw": "arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol over 60 models spanning 20 model families from 0.26B to 402B non-embedding parameters. Many self-related metrics increase with model scale, including stated goal-guarding, verbal eval-awareness, persona consistency, self-prediction, and paired text self-recognition (but the relationship disappears after text quality control). Across these metrics, self-related size scaling is largely inseparable from capability on multiple-choice tests (MMLU-Pro). Model family effects (spec, architecture, training, etc.) explain more variability than scale in some cases, including two-role self-preservation tendencies and stated goal-guarding for changes that are neutral or more-HHH (helpful, honest, and harmless). For example, although a model's stated resistance to changing its goals generally increases with scale (for neutral changes: about 10 percentage points more likely to decline for every 10x of parameters), some families consistently decline goal changes more frequently than others. Model family is especially important (92% of explained variance) for predicting resistance to changes that would make a model more aligned with the assistant persona (more-HHH). Larger, more capable models appear better at adopting the assistant persona, including declining less-HHH changes, while family traits may be more important for driving generic goal-guarding and self-preservation. The family-dominated metrics tend to describe hypothesized instrumental convergent behaviors. Post-training at fixed size can shift family-dominated metrics by amounts equivalent to a several-fold size increase, suggesting the potential to research aspects of self-modeling at relatively small scales.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "c54e52f9c45b9616",
+      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+      "url": "https://arxiv.org/abs/2612.29693",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "author": "Wenhan Gao, Jiarui Feng, Alvin Chen, Jian Luo, Ruichen Xu, Wenyu Wang, Limei Wang, Junjie Yang, Dongqi Fu, Chenglin Wei, Tao Jia, Ke Pan, Li Yu, Sri Reddy, Jerry Fu, Nipun Mathur, Hong Li, Lars Backstrom",
+      "summary_raw": "arXiv:2612.29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing GR frameworks flatten an $N$-item sequence into $N \\times L$ tokens for $L$ SID layers, imposing quantization loss and additional computational costs ($O(N^2L^2)$ for attention and $O(NL)$ for linear layers). Although seminal GR literature implicitly assumes that user history must be tokenized into SIDs to predict SID targets, this input discretization is not necessary. Sequential embedding-based retrieval (Seq-EBR, e.g., SASRec, HSTU) can be trained generatively, but it neither discretizes items nor suffers from these issues. We present a core equivalence between GR and Sequential EBR, and based on this insight, we propose Continuous Representations with Isolated Semantic-ID Prediction (CRISP). CRISP aims to decouple item sequence modeling from discrete SID generation to leverage the strengths of both GR and Seq-EBR. To do this, CRISP introduces span-isolated attention, a hierarchical history pointer (HHP), and an SID output head such that inference only sees a compact item embedding sequence, retains ANN-free generative retrieval ability, and benefits from in-context learning like LLMs. Experiments demonstrate that CRISP achieves SOTA performance, on average +33.8% Recall@32 on RecIF-Bench alongside a $>4\\times$ inference speedup and +9.6% HR@10 on Amazon over OneRec.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "649f90cbc4dd8e46",
+      "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+      "url": "https://arxiv.org/abs/2612.29697",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "author": "Ricardo Santana, Ekaterina Torubarova, Julia Udden, Andre Pereira",
+      "summary_raw": "arXiv:2612.29697v1 Announce Type: new Abstract: In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain fMRI foundation models, however, are pretrained and evaluated almost exclusively on passive perception. We test whether such a model transfers to live dialogue by adapting TRIBE v2 to a dataset of unscripted participant-confederate conversations, with separate audio streams for the two speakers. Given the same text, audio, and video features, the adapted model predicts held-out BOLD 17% better than a participant-specific ridge encoder (r=0.187 vs. 0.160), a gain that depends on both pretrained initialization and fine-tuning the shared trunk. The adapted model transfers zero-shot to an independent conversational corpus (r=0.100 vs. 0.018 for raw TRIBE v2) and is a better initialization for fine-tuning there, on measured and motion-denoised targets alike. To separate stimulus content from temporal turn structure, we compare against the same architecture given only the sequence of speaking, listening, overlap, and silence states. Turn structure alone already outperforms every linear encoder, including ridge given the same 100s context. Beyond turn structure, stimulus features still improve our model on both corpora, and on NeuroEngage the margin grows after motion denoising. These results show that pretraining on passive perception transfers to live dialogue, and that conversational brain encoders should be benchmarked against turn-structure baselines.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "3e3324ecbd97235a",
+      "title": "Encoding Move Recommendations using Hanabi Hints",
+      "url": "https://arxiv.org/abs/2612.29698",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "author": "Yongtai Wan",
+      "summary_raw": "arXiv:2612.29698v1 Announce Type: new Abstract: Hanabi allows only rank and color hints. However, the choice among legitimate hints can carry a conventional message. We generalize Cox et al. (2015)'s Recommendation Strategy from 5-player only to 3-, 4-, and 5- player games without permitting non-official zero-card hints. Across 500 seeded simulations per setting, our Simple Recommendation strategy achieved mean scores of 23.55, 23.65, and 23.03. We also introduced a more complex and stateful 3-player Dynamic Recommendation strategy, which achieved mean score of 24.59 with 77.0% perfect games; compared with 24.94 for a heuristic full-information benchmark. Our results show that positional distinctions among legitimate hints can support simple, compact, high-performing recommendation conventions that are possible for human players to master.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "6e42450e0fe93e4f",
+      "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
+      "url": "https://arxiv.org/abs/2612.29743",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "author": "Pascal Nsunba Kanuayi, Jean Frederic Isingizwe Nturambirwe, Clement Nthambazale Nyirenda",
+      "summary_raw": "arXiv:2612.29743v1 Announce Type: new Abstract: Linking environmental sensing to apple-quality prediction requires a reproducible connection between recorded sensor histories, specified future environmental conditions and independently measured quality responses. We present and evaluate a history-conditioned firmness-prediction workflow that combines an observed prefix of smart-apple sensor readings, a requested forecast horizon and declared future temperature and relative humidity. Seventeen laboratory assessment conditions, each comprising 180 firmness readings, are divided into twelve training and five test conditions. Four forward validation folds restrict scaling, candidate selection and forecast-error calibration to the training data. LSTM and GRU networks and eight tabular comparators predict condition-mean firmness in the unit reported by the laboratory (kg). Validation on training data alone selects ordinary least squares (OLS), which yields a test mean absolute error (MAE) of 0.1373 kg. Ridge regression gives the lowest observed test MAE (0.1166 kg); GRU and LSTM give 0.1430 and 0.1636 kg, respectively. For each of the ten models, the nominal 95% model-based prediction intervals cover all five test-condition means, with mean interval widths of 0.570 to 0.861 kg. Paired group comparisons and seeded simulations of future humidity extend the evaluation beyond aggregate error. The experiment uses two observed prefixes as shared room context, and the model comparison is retrospective and confined to this study. The contribution is an executable integration and condition-level evaluation of firmness prediction that explicitly separates measurements, simulated future conditions, interval confidence and acceptability probability.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "8cd63e7297c97eeb",
+      "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+      "url": "https://arxiv.org/abs/2612.29747",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "author": "Subrahmanyam Arunachalam, Karthik Ragunath Ananda Kumar",
+      "summary_raw": "arXiv:2612.29747v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models. Recent work shows that some of these improvements are concentrated in low-rank weight updates, which raises a natural question: can we extract these updates and transfer them to another model without retraining it? We study this question using Qwen2.5-1.5B models. First, we show that a rank-1 weight update has two parts: an output direction $u$ and an input-dependent scale $v^\\top x$ (Proposition 1). Next, we compare this scale in the source and target models. Its magnitude in the target is, on average, 45.6% of its magnitude in the source, and its sign differs in 12.0% of the projection-problem comparisons. However, replacing the target scales with source-derived scales performs no better than shuffling the source scales across problems. Thus, this simple scale mismatch does not explain the transfer behavior. Finally, we use the output directions obtained from Singular Value Decomposition (SVD) as residual-stream steering vectors, an approach we call Delta Steering. On a disjoint 400-problem MATH500 evaluation partition, Delta Steering improves accuracy by 2.25 percentage points, but the difference is not statistically significant (exact McNemar $p=0.298$). Our results provide a framework for studying low-rank RLVR transfer, while showing that reliable cross-model improvement remains an open problem.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "43e01d6323e365f6",
+      "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+      "url": "https://arxiv.org/abs/2612.29759",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "author": "Qinsi Wang, Wei Wen, Hancheng Ye, Jinghan Ke, Yifei Wang, Raghuraman Krishnamoorthi, Hai Helen Li, Yiran Chen, Qi Qian",
+      "summary_raw": "arXiv:2612.29759v1 Announce Type: new Abstract: Conventional test-time scaling generates complete reasoning paths, limits answer selection from final token outputs and relies on heuristic consensus to stop. We introduce Probability-Guided Reasoning(PGR), a paradigm that steers test-time compute using two intermediate probabilities read on demand: Answer Probability, estimating each candidate's likelihood of correctness, and Path Probability, predicting whether continuing the current path will succeed. Using both signals, PGR enables elastic inference across single-path control (including pre-reasoning candidate pruning, early stopping on high Answer Probability, and path failing on low Path Probability) and multi-path fusion weighted by Path Probability---adapting to arbitrary budgets and recovering correct answers never produced by any finished path without PGR. When raw probabilities are overconfident, a lightweight gated LoRA reader trained with cross-entropy calibrates both signals without modifying the frozen backbone, while stronger native calibration in larger LLMs lets even untrained PGR perform reliably. Across eight models from 1.7B to 816B parameters, PGR consistently outperforms voting baselines. On Banking77, it reaches about 95% accuracy with Glimmer-30B, roughly 16 percentage points above single-run CoT. It lifts Muse Spark Open (816B) by over 10 points on multi-turn \\tau^3-Banking and 9 points on long-context AA-LCR, or reaches same accuracy with 3x token efficiency on average. On GSM8K (Qwen3) and TextVQA (Qwen3-VL), it matches majority voting using <10% of its tokens.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "4c2f4ad911db84cd",
+      "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
+      "url": "https://arxiv.org/abs/2612.29776",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "author": "Mariyam Mohamed Ayoob",
+      "summary_raw": "arXiv:2612.29776v1 Announce Type: new Abstract: To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution. A design question is whether the gate should see the agent's explanation. While explanations can provide context, a plausible rationale for a wrong action could pull the gate into making the same mistake, a correlated failure. We run a pre-registered experiment across 600 synthetic operations decisions (445 correct, 155 wrong) to test two LLM gate configurations under three conditions: action only, action plus the agent's unedited explanation, and action plus explanation with a distrust warning. For the confirmatory configuration (A), showing the explanation produced no observed increase in misses (0/155 in both conditions) and no statistically supported change in false blocks (3 vs. 4 of 445). For the lower-cost, exploratory configuration (B), misses increased from 4 to 14 of 155, all unnecessary clarifying questions, though the scenario-clustered 95% confidence interval crosses zero. Both configurations blocked all 28 wrong approvals under every condition. A post hoc check found that the observed increase in misses was concentrated entirely in cases containing an ambiguous record field. The distrust warning did not reliably reduce misses, and re-running identical inputs flipped up to 5.7% of verdicts. Takeaways: The effect of showing agent explanations to an LLM gate may depend on the gate configuration and the ambiguity of the data. Teams should test explanation visibility whenever models or policies change, fix ambiguous data schemas instead of relying only on prompt-level warnings, and measure retest stability before acting on small benchmark shifts.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "2b4859f6949ed723",
+      "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+      "url": "https://arxiv.org/abs/2612.29781",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "author": "T. J. Barton, DX Research Group",
+      "summary_raw": "arXiv:2612.29781v1 Announce Type: new Abstract: Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long-context sessions (74,175 planner steps, 123,786 tool calls) and 44 cross-platform transcripts (82.14 MB). Exact file-edit recall stays flat through 510k active prompt tokens (98.11% above 500k versus 98.34% at 100k to 200k, $r = +0.0081$). Long sessions stall from Frame Lock. Past 200k transcript characters, one untested reduction stop cuts subsequent tool calls by 32.4%, and auto-compaction copies dead coordinate choices and unproved impossibility claims into every restart. We present Amnesic Orchestration, an operating method implemented in LABRAT and ChatSnap that discards assistant prose at episode and model boundaries. Short waves (97,067 median output tokens across 1,916 math episodes) coordinate across Gemini 4 Carbon, GPT-6.2/6.3 Astra, Claude Fable 5.2 / Opus 5.5, Nous Research Hermes 4 / Hermes Agent, and Qwen4 using 1.8k-token zero-LLM Carry seeds (Context Shedding), 50/50 full/amnesia splits, disjoint structural lenses, multi-ring code falsifiers, and zero-import [] Lean 4.37.0 kernel checks. Across 85 rounds, this method proved 2,032 zero-import Lean 4 theorems (<58s bare-kernel replay), including a 12-multiplication division-free monic cubic resultant over any commutative ring (cutting elliptic-curve ZK witness tables $3.73\\times$ from 817 to 219 columns), $< 2^{0.3400n}$ all-density modular subset-sum, and $3.18\\times 10^6\\times$ elliptic doubling-orbit compression.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "cf2a59f0528498ff",
+      "title": "Cut Generation with Large Language Models and Formal Verification",
+      "url": "https://arxiv.org/abs/2612.29783",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "author": "Yuan Sun, Andreas T. Ernst, Xiaodong Li, Angus Kenny, Simon Bowly",
+      "summary_raw": "arXiv:2612.29783v1 Announce Type: new Abstract: Cutting planes are an important component of modern mixed integer programming solvers. However, developing a new cut family traditionally requires substantial effort from optimisation experts to prove its validity and design an effective separation algorithm. In this paper, we develop a Neuro-Symbolic Cut Generation (NSCG) framework to automate this process. We use a large language model (LLM) to propose cut families and their separation algorithms, while Lean 4 checks their mathematical properties required. For each generated family, the LLM needs to prove that every cut is valid for the integer-feasible solutions of all problem instances. For each separator, it needs to prove that every returned cut belongs to the family and is violated by a fractional solution supplied at run time. An invalid cut cannot pass formal verification and thus cannot reach the solver. We apply NSCG to the capacitated vehicle routing problem (CVRP) and the maximum edge-disjoint paths problem. The experimental results show that NSCG can generate certified cut families with little manual effort, and that adding these cuts helps Gurobi solve both problems more efficiently than the default solver. Furthermore, after refinement with solver feedback, NSCG generates a cut family that is competitive with well-established separators for the CVRP.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "a37e43bbebb5d6dd",
+      "title": "Shipped Cutoffs, Honest Writers: Auditing Released Text-Watermark Detectors on Student Essays and Code",
+      "url": "https://arxiv.org/abs/2612.29805",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "author": "Ye Ye, Weicheng Wang",
+      "summary_raw": "arXiv:2612.29805v1 Announce Type: new Abstract: Schools may use a detector to flag writing as AI-generated. Text watermarks promise that honest writing is almost never flagged. We audit seven shipped decision rules from four public sources on text written before AI chatbots: U.S. school essays by English learners and their classmates, and accepted programming-contest submissions. We also generate watermarked text for the same tasks. Rules that count repeated token pairs flag honest text well above their own reference rates; the Transformers rule flags about one program in fifty and one essay in a hundred, against a nominal one in seven hundred. Except under SynthID, the excess rises with repetition. We find no excess for English learners relative to classmates. We find three release defects: an ineffective de-duplication switch that was later fixed but remains off by default, a seeding function that maps many 4-grams to one seed, and a cutoff that ignores length. At the nominal level, corrected tests remove most of the excess at little cost on clean essays. With our small generators, no rule catches more than half of clean watermarked programs.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
+    {
+      "id": "0be03280ecc2ce11",
+      "title": "DuoGate: Action and Context Control for Reliable Language Agents",
+      "url": "https://arxiv.org/abs/2612.29806",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "author": "Han Guo, Mingshi Chen, Pengtao Xie",
+      "summary_raw": "arXiv:2612.29806v1 Announce Type: new Abstract: LLM agents can report success without executing the actions a task requires. When runtime checks correct such failures, their explanations provide learning signals beyond the final task outcome. Using this feedback effectively requires deciding when an interaction warrants learning and which lessons to retain. We introduce DuoGate, a framework that connects action control with selective context adaptation through execution feedback. Its action branch checks selected proposals against available evidence, directs recovery toward detected gaps, and preserves correction feedback for learning. Its context branch uses outcomes and execution signals to select learning updates. For these updates, a reflection and curation workflow derives candidate guidance from the interaction and correction reasons. Separate admission checks screen this guidance before it enters a playbook for later prompts, so an intervention need not become a retained lesson. We evaluate DuoGate on AppWorld, $\\tau^2$-Bench, and Terminal-Bench 2, finding higher mean completion than the adaptive context baseline across all three benchmarks. With MiniMax M2.7, DuoGate raises AppWorld task completion from the baseline's 60.7% to 69.2% and scenario completion from 41.7% to 54.2%. These results demonstrate the complementary benefits of action control and context adaptation, highlighting correction feedback as an effective signal for learning from execution.",
+      "hero_image": null,
+      "source_id": "arxiv_cs_ai",
+      "source_name": "ArXiv cs.AI",
+      "category": "research"
+    },
     {
       "id": "e10d861db6575879",
       "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
@@ -209,6 +497,18 @@
       "source_id": "venturebeat_ai",
       "source_name": "VentureBeat AI",
       "category": "news"
+    },
+    {
+      "id": "db7f8f5d6e6471bf",
+      "title": "Nine predictions for 2027 from a generative AI realist",
+      "url": "https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a",
+      "published_at": "2026-12-20T23:22:10+00:00",
+      "author": "Gary Marcus",
+      "summary_raw": "And a review of last year&#8217;s predictions",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!PX9E!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F81c78f40-a856-446d-a470-833666ce1f5e_1448x1359.png",
+      "source_id": "marcus_on_ai",
+      "source_name": "Marcus on AI",
+      "category": "commentary"
     },
     {
       "id": "30410ebd24de5e08",
@@ -307,6 +607,18 @@
       "category": "cz"
     },
     {
+      "id": "2e3ceb94e809a280",
+      "title": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
+      "url": "https://thezvi.substack.com/p/lack-of-observed-active-damage-from",
+      "published_at": "2026-12-20T13:49:43+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "AKA my final answer to Joshua Saxe and ideally an entire class of arguments",
+      "hero_image": "https://substack-post-media.s3.amazonaws.com/public/images/833cda3e-a5f0-4d1b-8ad7-17ba5e53b179_1672x941.png",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
+      "category": "commentary"
+    },
+    {
       "id": "4ac87f9d124066d0",
       "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
       "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
@@ -341,18 +653,6 @@
       "source_id": "wired_ai",
       "source_name": "Wired AI",
       "category": "news"
-    },
-    {
-      "id": "389bb2eda8727c81",
-      "title": "Nemá v Googlu žádnou funkci, a přesto ho řídí. Spoluzakladatel Sergey Brin se vrátil a obrací obra naruby",
-      "url": "https://cc.cz/nema-v-googlu-zadnou-funkci-a-presto-ho-ridi-spoluzakladatel-sergey-brin-se-vratil-a-obraci-obra-narubysergey-brin-nema-v-googlu-funkci-a-presto-ho-ridi/",
-      "published_at": "2026-12-20T06:04:48+00:00",
-      "author": "Ondřej Holzman",
-      "summary_raw": "Brinovi lidé tvrdí, že prosekal byrokracii a vrátil Gemini na špičku. Kritici mluví o toxickém prostředí, akcie jsou dole o třetinu. Článek Nemá v Googlu žádnou funkci, a přesto ho řídí. Spoluzakladatel Sergey Brin se vrátil a obrací obra naruby se nejdříve objevil na CzechCrunch .",
-      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/brin-815x509.jpg",
-      "source_id": "czechcrunch",
-      "source_name": "CzechCrunch",
-      "category": "cz"
     },
     {
       "id": "40e6ef4379ce8ffe",
@@ -413,6 +713,18 @@
       "source_id": "techcrunch_ai",
       "source_name": "TechCrunch AI",
       "category": "news"
+    },
+    {
+      "id": "ddd7657c31eea700",
+      "title": "Trying to Avoid RSI and Misalignment",
+      "url": "https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment",
+      "published_at": "2026-12-19T15:49:08+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "OpenAI Head of Alignment Kai Chen has now come out with a new official statement that they are not pursuing &#8216;full recursive self-improvement.&#8217;",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!ovQP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F22faf688-b1d9-43f0-ab1f-d30f28b895ae_884x671.png",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
+      "category": "commentary"
     },
     {
       "id": "162b5e8bb041a9b3",
@@ -487,18 +799,6 @@
       "category": "news"
     },
     {
-      "id": "7512ad08d6adfc5e",
-      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-      "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-      "published_at": "2026-12-19T11:00:00+00:00",
-      "author": "Jonathan Bratten",
-      "summary_raw": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
-      "hero_image": "https://media.wired.com/photos/6b185250bd095ab69d2dd6bb/master/pass/What-Dune-Teaches-Us-About-AI-Warfare-Culture.jpg",
-      "source_id": "wired_ai",
-      "source_name": "Wired AI",
-      "category": "news"
-    },
-    {
       "id": "1760c467bed910fe",
       "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
       "url": "https://latent.space/p/ainews-gpt-live-1-2/",
@@ -508,6 +808,18 @@
       "hero_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/37ee8c70-0a4c-4e85-bf1e-cb5c5e6cfe23/image.png?t=1797660282",
       "source_id": "latent_space",
       "source_name": "Latent Space",
+      "category": "commentary"
+    },
+    {
+      "id": "c9a59eef15a8d023",
+      "title": "State Attorneys General Sue to Halt AI R&D",
+      "url": "https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt",
+      "published_at": "2026-12-18T22:36:35+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "The attorneys general have a point.",
+      "hero_image": "https://substack-post-media.s3.amazonaws.com/public/images/64170e17-80f0-48e8-8ffb-18f23ed281db_1672x941.png",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
       "category": "commentary"
     },
     {
@@ -775,6 +1087,18 @@
       "category": "commentary"
     },
     {
+      "id": "3b8d71bec86e0437",
+      "title": "AI #199: Lighting a Fire",
+      "url": "https://thezvi.substack.com/p/ai-199-lighting-a-fire",
+      "published_at": "2026-12-17T13:57:00+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "The pace of AI developments continues to accelerate.",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!Kn-T!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21a841e4-ec05-4227-af41-f57fe22a99b4_1199x665.jpeg",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
+      "category": "commentary"
+    },
+    {
       "id": "0217374684007c22",
       "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
       "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
@@ -869,6 +1193,18 @@
       "source_id": "huggingface_blog",
       "source_name": "Hugging Face Blog",
       "category": "labs"
+    },
+    {
+      "id": "6a01818daec859fb",
+      "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
+      "url": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment",
+      "published_at": "2026-12-16T12:07:11+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "Dario Amodei and his co-founders are having a moment in the spotlight.",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!k9pA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a9f50b4-c10a-4ad9-a338-0038208afd2c_480x638.jpeg",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
+      "category": "commentary"
     },
     {
       "id": "93c351312f380518",
@@ -1015,6 +1351,18 @@
       "category": "newsletter"
     },
     {
+      "id": "3d5e8d87204ddf24",
+      "title": "Almost Everybody Likes Astra 6.3",
+      "url": "https://thezvi.substack.com/p/almost-everybody-likes-astra-63",
+      "published_at": "2026-12-15T13:54:39+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "To the extent that OpenAI was ever gone, OpenAI is back.",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!MPA7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F70ff447b-f509-4498-a009-ebcf3a19aeb8_1672x941.png",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
+      "category": "commentary"
+    },
+    {
       "id": "f6604f8950b8fe50",
       "title": "Can you trust Hugging Face downloads as a metric of success?",
       "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
@@ -1133,6 +1481,18 @@
       "source_id": "openai_blog",
       "source_name": "OpenAI Blog",
       "category": "labs"
+    },
+    {
+      "id": "f421b86740340e29",
+      "title": "Astra 6.3: The System Card",
+      "url": "https://thezvi.substack.com/p/astra-63-the-system-card",
+      "published_at": "2026-12-14T17:39:31+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "OpenAI has dropped yet another upgrade, so it&#8217;s time to read another system card.",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!Vlin!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fedd474da-2152-416e-b6b5-08c5b58ea004_1672x941.png",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
+      "category": "commentary"
     },
     {
       "id": "a73caf7a7004f3b5",
