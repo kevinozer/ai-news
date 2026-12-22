@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T05:01:57.905235+00:00",
+  "generated_at": "2026-12-22T11:36:25.023328+00:00",
   "date": "2026-12-22",
-  "article_count_unique": 138,
-  "article_count_raw": 138,
+  "article_count_unique": 136,
+  "article_count_raw": 136,
   "source_stats": [
     {
       "source_id": "techcrunch_ai",
@@ -13,20 +13,20 @@
     {
       "source_id": "verge_ai",
       "status": "ok",
-      "count": 7,
-      "raw_count": 7
+      "count": 8,
+      "raw_count": 8
     },
     {
       "source_id": "arstechnica",
       "status": "ok",
-      "count": 13,
-      "raw_count": 13
+      "count": 14,
+      "raw_count": 14
     },
     {
       "source_id": "mit_tech_review",
       "status": "ok",
-      "count": 3,
-      "raw_count": 3
+      "count": 5,
+      "raw_count": 5
     },
     {
       "source_id": "wired_ai",
@@ -43,8 +43,8 @@
     {
       "source_id": "openai_blog",
       "status": "ok",
-      "count": 20,
-      "raw_count": 20
+      "count": 18,
+      "raw_count": 18
     },
     {
       "source_id": "anthropic_news",
@@ -55,14 +55,14 @@
     {
       "source_id": "deepmind_blog",
       "status": "ok",
-      "count": 5,
-      "raw_count": 5
+      "count": 4,
+      "raw_count": 4
     },
     {
       "source_id": "microsoft_ai",
-      "status": "error",
-      "error": "RuntimeError: Feed parse error: <unknown>:8:18: undefined entity",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "raw_count": 0
     },
     {
       "source_id": "huggingface_blog",
@@ -109,8 +109,8 @@
     {
       "source_id": "latent_space",
       "status": "ok",
-      "count": 14,
-      "raw_count": 14
+      "count": 13,
+      "raw_count": 13
     },
     {
       "source_id": "marcus_on_ai",
@@ -164,16 +164,100 @@
       "source_id": "lupa_cz",
       "status": "ok",
       "count": 1,
-      "raw_count": 12
+      "raw_count": 14
     },
     {
       "source_id": "czechcrunch",
       "status": "ok",
-      "count": 6,
+      "count": 4,
       "raw_count": 10
     }
   ],
   "articles": [
+    {
+      "id": "bc128d4ffe951dbc",
+      "title": "Češi postavili virtuální buňku. AI předpoví, co se stane, když změníte její geny. Stačí jí běžný počítač",
+      "url": "https://www.lupa.cz/aktuality/cesi-postavili-virtualni-bunku-ai-predpovi-co-se-stane-kdyz-zmenite-jeji-geny-staci-ji-bezny-pocitac/",
+      "published_at": "2026-12-22T11:13:39+00:00",
+      "author": "redakce@lupa.cz (Lupa.cz: Iva Brejlová)",
+      "summary_raw": "Český startup Theorema zveřejnil model umělé inteligence, který dokáže předpovídat, jak se změní aktivita tisíců genů v lidské buňce poté, co vědci některý z nich uměle zesílí nebo utlumí. Model Theorema-Cell-1 přitom běží i na běžném notebooku bez výkonné grafické karty. Firma, za níž stojí Filip Dou&#353;ek a Hynek Walner, ho nyní zpřístupnila pro nekomerční využití včetně zdrojového kódu, trénovacích skriptů a natrénovaných vah.",
+      "hero_image": "https://i.iinfo.cz/images/399/theorema.jpg",
+      "source_id": "lupa_cz",
+      "source_name": "Lupa.cz",
+      "category": "cz"
+    },
+    {
+      "id": "0eb6f9ac930ea865",
+      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+      "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+      "published_at": "2026-12-22T11:00:00+00:00",
+      "author": "Angela Watercutter",
+      "summary_raw": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+      "hero_image": "https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "8875def3c60b1061",
+      "title": "Meta Muses can now talk to each other",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "published_at": "2026-12-22T10:41:22+00:00",
+      "author": "Jess Weatherbed",
+      "summary_raw": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page [&#8230;]",
+      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source_id": "verge_ai",
+      "source_name": "The Verge AI",
+      "category": "news"
+    },
+    {
+      "id": "28a4a04f18869071",
+      "title": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "published_at": "2026-12-22T10:00:00+00:00",
+      "author": "Daniel Grushkin",
+      "summary_raw": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;",
+      "hero_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "b37cf37e8f7f5c5b",
+      "title": "MIT Technology Review’s most popular stories of 2026",
+      "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+      "published_at": "2026-12-22T10:00:00+00:00",
+      "author": "The Editors",
+      "summary_raw": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus.&#160;&#160;&#160; Before we dive into whatever 2027 may hold,&#8230;",
+      "hero_image": null,
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "cb971f636652d43b",
+      "title": "Měli vyvíjet čipy, ale zplodili „dceru“ a vystrojili si svatbu. OpenAI musela své agenty vypnout",
+      "url": "https://cc.cz/misto-cipu-psali-basne-vystrojili-svatbu-a-zplodili-dceru-openai-musela-sve-agenty-vypnout/",
+      "published_at": "2026-12-22T05:36:45+00:00",
+      "author": "Luboš Kreč",
+      "summary_raw": "Desítky agentů si za tři dny poslaly 15 tisíc zpráv a vytrénovaly si vlastní model. Hlavně ale získaly přístup na internet, který mít neměly. Článek Měli vyvíjet čipy, ale zplodili „dceru“ a vystrojili si svatbu. OpenAI musela své agenty vypnout se nejdříve objevil na CzechCrunch .",
+      "hero_image": "https://cc.cz/wp-content/uploads/2026/08/openai-mvp-815x509.jpg",
+      "source_id": "czechcrunch",
+      "source_name": "CzechCrunch",
+      "category": "cz"
+    },
+    {
+      "id": "f3d8256494aa27c5",
+      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+      "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+      "published_at": "2026-12-22T03:49:39+00:00",
+      "author": "Stephen Clark",
+      "summary_raw": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
     {
       "id": "452006f11b78aa81",
       "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
@@ -703,18 +787,6 @@
       "category": "news"
     },
     {
-      "id": "cde94c469e56e926",
-      "title": "AI zvyšuje tlak na výměnu šifrování. Stát vydal praktickou příručku",
-      "url": "https://www.lupa.cz/aktuality/ai-zvysuje-tlak-na-vymenu-sifrovani-stat-vydal-praktickou-prirucku/",
-      "published_at": "2026-12-21T14:01:12+00:00",
-      "author": "redakce@lupa.cz (Lupa.cz: Jan Sedlák)",
-      "summary_raw": "Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB) vydal praktická doporučení pro modernizaci kryptografie, respektive dokument pro přechod na postkvantovou kryptografii (PQC). Jde o přehled pro tuzemské organizace s doporučeními, jak se připravit na budoucí změny.",
-      "hero_image": "https://i.iinfo.cz/images/570/nukib.jpg",
-      "source_id": "lupa_cz",
-      "source_name": "Lupa.cz",
-      "category": "cz"
-    },
-    {
       "id": "6a75aa4dccffdc96",
       "title": "Instinct is the first AI agent given access to Amazon listings",
       "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
@@ -787,18 +859,6 @@
       "category": "news"
     },
     {
-      "id": "cf318600c153cca3",
-      "title": "Anthropic pohoří jako aerolinky. Známý kritik umělé inteligence rozcupoval i Altmana a burzovní horečku",
-      "url": "https://cc.cz/anthropic-pohori-jako-aerolinky-znamy-kritik-umele-inteligence-rozcupoval-i-altmana-a-burzovni-horecku/",
-      "published_at": "2026-12-21T11:47:38+00:00",
-      "author": "Michaela Prešinská",
-      "summary_raw": "Akcie Anthropicu letí vzhůru. Americký expert Gary Marcus přesto tvrdí, že se AI společnosti spálí tak, jako se dřív spálily ty letecké. Článek Anthropic pohoří jako aerolinky. Známý kritik umělé inteligence rozcupoval i Altmana a burzovní horečku se nejdříve objevil na CzechCrunch .",
-      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/dario-sam-815x509.jpg",
-      "source_id": "czechcrunch",
-      "source_name": "CzechCrunch",
-      "category": "cz"
-    },
-    {
       "id": "94c3827571fdadeb",
       "title": "Why People Hate Data Centers This Time Around",
       "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
@@ -835,18 +895,6 @@
       "category": "news"
     },
     {
-      "id": "b75525848b374960",
-      "title": "Propustil tisíce lidí a manažery přejmenoval na kouče. Zakladatel Twitteru ukazuje, jak s AI mění firmu",
-      "url": "https://cc.cz/propustil-tisice-lidi-a-manazery-prejmenoval-na-kouce-zakladatel-twitteru-ukazuje-jak-s-ai-meni-firmu/",
-      "published_at": "2026-12-21T10:17:28+00:00",
-      "author": "Ondřej Holzman",
-      "summary_raw": "Šéf Blocku Jack Dorsey popisuje, jak firmu po masivním propouštění řídí. Do přestavby mu teď vstoupila i pokuta za téměř miliardu dolarů. Článek Propustil tisíce lidí a manažery přejmenoval na kouče. Zakladatel Twitteru ukazuje, jak s AI mění firmu se nejdříve objevil na CzechCrunch .",
-      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/jack-1-815x509.jpg",
-      "source_id": "czechcrunch",
-      "source_name": "CzechCrunch",
-      "category": "cz"
-    },
-    {
       "id": "b9784e25f2c959fd",
       "title": "The six worst technologies of 2026",
       "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
@@ -881,18 +929,6 @@
       "source_id": "openai_blog",
       "source_name": "OpenAI Blog",
       "category": "labs"
-    },
-    {
-      "id": "cef808bdfaeda3d1",
-      "title": "Práce v Indii ji přivedla k veganství a vaření. Po tisících prodaných kuchařek spouští díky AI i aplikaci",
-      "url": "https://cc.cz/prace-v-indii-ji-privedla-k-veganstvi-a-vareni-po-tisicich-prodanych-kucharek-spousti-diky-ai-i-aplikaci/",
-      "published_at": "2026-12-21T05:34:30+00:00",
-      "author": "Markéta Veselá",
-      "summary_raw": "Nikoleta Kováčová alias Surová dcérka má přes 120 tisíc sledujících a prodala přes 30 tisíc kuchařek. Nyní s manželem rozjíždí aplikaci Tofu. Článek Práce v Indii ji přivedla k veganství a vaření. Po tisících prodaných kuchařek spouští díky AI i aplikaci se nejdříve objevil na CzechCrunch .",
-      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/tofu_11-815x509.jpg",
-      "source_id": "czechcrunch",
-      "source_name": "CzechCrunch",
-      "category": "cz"
     },
     {
       "id": "e10d861db6575879",
@@ -1060,18 +1096,6 @@
       "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "source_id": "verge_ai",
       "source_name": "The Verge AI",
-      "category": "news"
-    },
-    {
-      "id": "1b943f507d6704e2",
-      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-      "published_at": "2026-12-20T10:30:00+00:00",
-      "author": "Reece Rogers",
-      "summary_raw": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
-      "hero_image": "https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/master/pass/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg",
-      "source_id": "wired_ai",
-      "source_name": "Wired AI",
       "category": "news"
     },
     {
@@ -1541,54 +1565,6 @@
       "source_id": "interconnects",
       "source_name": "Interconnects (Nathan Lambert)",
       "category": "commentary"
-    },
-    {
-      "id": "5c528828933bf212",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "published_at": "2026-12-15T09:55:26+00:00",
-      "author": "",
-      "summary_raw": "",
-      "hero_image": null,
-      "source_id": "deepmind_blog",
-      "source_name": "Google DeepMind Blog",
-      "category": "labs"
-    },
-    {
-      "id": "c14b090ace72dd36",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "published_at": "2026-12-15T08:00:00+00:00",
-      "author": "",
-      "summary_raw": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "hero_image": null,
-      "source_id": "openai_blog",
-      "source_name": "OpenAI Blog",
-      "category": "labs"
-    },
-    {
-      "id": "11929d0160aa0d4b",
-      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
-      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
-      "published_at": "2026-12-15T07:03:53+00:00",
-      "author": "swyx .ai",
-      "summary_raw": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
-      "hero_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/c3fe4b01-2abc-4ca7-91b0-68f126ff6050/meet-skydive-filmstrip-desktop-light.png?t=1797316391",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "category": "commentary"
-    },
-    {
-      "id": "0561014f0310afdb",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "published_at": "2026-12-15T06:00:00+00:00",
-      "author": "",
-      "summary_raw": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "hero_image": null,
-      "source_id": "openai_blog",
-      "source_name": "OpenAI Blog",
-      "category": "labs"
     },
     {
       "id": "ab36c3319ca56ef6",
