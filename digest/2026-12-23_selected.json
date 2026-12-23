@@ -3,213 +3,213 @@
   "articles": [
     {
       "rank": 1,
-      "title_cs": "Lupa: V Praze nově běží čínské AI modely na české infrastruktuře bez odlivu dat",
-      "title_orig": "Čínské AI modely nyní běží v Praze. Data neopustí ČR a platí se za tokeny bez nákupu drahého hardwaru",
-      "category": "business",
-      "summary_cs": [
-        "Česká společnost ČMIS začala na vlastních pražských serverech provozovat pokročilé otevřené čínské jazykové modely.",
-        "Zákazníci platí čistě za spotřebované tokeny bez nutnosti investovat do drahých grafických karet Nvidia.",
-        "Veškerá data zůstávají v České republice a neproudí na čínské ani americké cloudy."
-      ],
-      "why_matters": "Přináší českým firmám bezpečný a cenově dostupný provoz pokročilých modelů přímo na lokální infrastruktuře.",
-      "url": "https://www.lupa.cz/aktuality/cinske-ai-modely-nyni-bezi-v-praze-data-neopusti-cr-a-plati-se-za-tokeny-bez-nakupu-draheho-hardwaru/",
-      "source": "Lupa.cz"
-    },
-    {
-      "rank": 2,
-      "title_cs": "České Radiokomunikace spouštějí v datovém centru u Hodonína masivní AI infrastrukturu",
-      "title_orig": "U Hodonína teď běží grafické karty Nvidia za stovky milionů. Jeden server váží 160 kilo, vyrábí se v Polsku",
-      "category": "business",
-      "summary_cs": [
-        "České Radiokomunikace nainstalovaly do svátkového centra na Jižní Moravě AI servery s čipy Nvidia za stovky milionů korun.",
-        "Jde o součást širšího plánu investovat až miliardu korun do posílení tuzemské výpočetní kapacity pro umělou inteligenci.",
-        "Výpočetní výkon je nabízen českým i evropským firmám jako cloudová služba."
-      ],
-      "why_matters": "Zásadně rozšiřuje tuzemské výpočetní kapacity pro trénování a provoz komplexních AI aplikací.",
-      "url": "https://www.lupa.cz/aktuality/u-hodonina-ted-bezi-graficke-karty-nvidia-za-stovky-milionu-jeden-server-vazi-160-kilo-vyrabi-se-v-polsku/",
-      "source": "Lupa.cz"
-    },
-    {
-      "rank": 3,
-      "title_cs": "Matematici vyzývají OpenAI a Anthropic k předložení důkazů o vyřešení vědeckých problémů",
+      "title_cs": "Matematici vyzývají OpenAI a Anthropic k doložení důkazů jejich AI objevů",
       "title_orig": "Mathematicians challenge OpenAI to show its receipts",
       "category": "news",
       "summary_cs": [
-        "Vědecká komunita kritizuje velké AI laboratoře za to, že odmítají plně zveřejnit postupy vyřešení složitých matematických problémů.",
-        "OpenAI i Anthropic tvrdí, že jejich nejnovější modely dosáhly průlomových matematických objevů, chybí však peer-review.",
-        "Odborníci požadují dodržování základního vědeckého pravidla dokazování výsledků místo pouhých marketingových oznámení."
+        "Přední matematici kritizují AI laboratoře OpenAI a Anthropic za to, že zveřejňují tvrzení o vyřešení vědeckých problémů bez kompletních důkazů.",
+        "Tradiční vědecká komunita vyžaduje plné ověření výpočtů, což AI firmy v mnoha případech odmítají z komerčních důvodů poskytnout.",
+        "Tento spor vyvolává debatu o transparentnosti výzkumu a o tom, zda lze autonomním AI systémům důvěřovat bez lidské kontroly."
       ],
-      "why_matters": "Ukazuje na rostoucí napětí mezi marketingovými tvrzeními AI firem a nároky vědecké komunity.",
+      "why_matters": "Poukazuje na rostoucí napětí mezi uzavřeným vývojem komerční AI a tradiční transparentní vědou.",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
       "source": "The Verge AI"
     },
     {
-      "rank": 4,
-      "title_cs": "Český startup Theorema vyvinul AI model lidské buňky běžící na obyčejném notebooku",
-      "title_orig": "Češi postavili virtuální buňku. AI předpoví, co se stane, když změníte její geny. Stačí jí běžný počítač",
-      "category": "tools",
-      "summary_cs": [
-        "Tým okolo Filipa Douška vydal model Theorema-Cell-1, který předpovídá reakce tisíců genů v buňce při genetických modifikacích.",
-        "Model vyniká svou extrémní efektivitou a ke svému provozu nevyžaduje drahé grafické akcelerátory.",
-        "Nástroj zrychlí výzkum léčiv i biologické experimenty přímo na osobních počítačích vědců."
-      ],
-      "why_matters": "Příklad špičkového českého AI výzkumu s globálním dopadem na biomedicínu.",
-      "url": "https://www.lupa.cz/aktuality/cesi-postavili-virtualni-bunku-ai-predpovi-co-se-stane-kdyz-zmenite-jeji-geny-staci-ji-bezny-pocitac/",
-      "source": "Lupa.cz"
-    },
-    {
-      "rank": 5,
-      "title_cs": "Google přiznává, že přehledy v AI Search výrazně snižují návštěvnost webů",
+      "rank": 2,
+      "title_cs": "Google připouští, že AI přehledy výrazně snižují návštěvnost webů",
       "title_orig": "Google admits AI search is making ‘far fewer people’ visit websites",
       "category": "business",
       "summary_cs": [
-        "V smazaném blogovém příspěvku zástupci Google Cloud potvrdili, že AI přehledy vedou k menšímu počtu prokliků na zdrojové stránek.",
-        "Firma následně prohlásila, že šlo o redakční pochybení a text neodráží oficiální stanovisko týmu Search.",
-        "Vydavatelé obsahu čelí výraznému úbytku organické návštěvnosti ze strany vyhledávačů."
+        "V smazaném blogovém příspěvku Google Cloud zástupci firmy přiznali, že odpovídání pomocí AI ve vyhledávání vede k nižšímu počtu kliknutí na zdrojové stránky.",
+        "Zveřejnění vyvolalo vlnu nevole mezi vydavateli, kteří se obávají ztráty příjmů z reklamy a návštěvnosti.",
+        "Google se následně pokusil situaci uklidnit prohlášením, že šlo o redakční pochybení a text neodpovídá oficiální strategii."
       ],
-      "why_matters": "Klíčová zpráva pro všechny majitele webů a online markety ohledně dopadů AI na organickou návštěvnost.",
+      "why_matters": "Potvrzuje změnu chování uživatelů vyhledávačů a přímé ohrožení současného obchodního modelu webových vydavatelů.",
       "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
       "source": "The Verge AI"
     },
     {
-      "rank": 6,
-      "title_cs": "Boris Cherny: Kód v Anthropic je z 100 procent psán modelem Claude",
-      "title_orig": "Quoting Boris Cherny",
+      "rank": 3,
+      "title_cs": "Čínské AI modely běží přímo v Praze s garancí ochrany dat",
+      "title_orig": null,
+      "category": "tools",
+      "summary_cs": [
+        "Společnost ČMIS začala na vlastních serverech v ČR provozovat otevřené jazykové modely původem z Číny.",
+        "Zákazníci platí pouze za spotřebované tokeny bez nutnosti investovat do vlastního drahého hardwaru.",
+        "Díky lokálnímu hostování data neopouštějí Českou republiku, což řeší časté bezpečnostní a legislativní překážky."
+      ],
+      "why_matters": "Nabízí českým firmám dostupný způsob využití pokročilých modelů při splnění přísných pravidel ochrany dat.",
+      "url": "https://www.lupa.cz/aktuality/cinske-ai-modely-nyni-bezi-v-praze-data-neopusti-cr-a-plati-se-za-tokeny-bez-nakupu-draheho-hardwaru/",
+      "source": "Lupa.cz"
+    },
+    {
+      "rank": 4,
+      "title_cs": "Česká e-commerce v roce 2026 přenechává nákupní rozhodování AI",
+      "title_orig": null,
+      "category": "business",
+      "summary_cs": [
+        "Tuzemský online trh prošel proměnou, během které zákazníci stále častěji pověřují výběrem zboží AI asistenty.",
+        "Přestože evropská regulace zpomaluje asijská tržiště, domácí e-shopy z této změny nákupního chování automaticky netěží.",
+        "Obchody se musí rychle přizpůsobit nákupním agentům, kteří srovnávají nabídky bez ohledu na tradiční marketing."
+      ],
+      "why_matters": "Ukazuje přímý dopad autonomních nákupních agentů na český maloobchod a digitální marketing.",
+      "url": "https://www.lupa.cz/clanky/rok-2026-v-ceske-e-commerce-umela-inteligence-prebira-rozhodovani-a-konec-ery-nakupu-za-par-korun/",
+      "source": "Lupa.cz"
+    },
+    {
+      "rank": 5,
+      "title_cs": "OpenAI spouští program Voyager a zpřístupňuje model GPT-Ada",
+      "title_orig": "Introducing OpenAI Voyager",
       "category": "labs",
       "summary_cs": [
-        "Vedoucí vývoje Claude Code odhalil, že ještě začátkem roku 2025 psala AI v Anthropic jen jednotky procent kódu.",
-        "Během patnácti měsíců se podíl kódu vytvořeného přímo AI zvedl na více než 80 procent a nyní se blíží ke 100 procentům.",
-        "Samotný inženýr už nepsal řádek kódu ručně déle než rok, což transformuje roli vývojářů."
+        "OpenAI spouští nový program Voyager určený pro vybrané firmy a výzkumné organizace.",
+        "Iniciativa dává partnerům přednostní přístup k dosud nevydanému výkonnému modelu GPT-Ada.",
+        "Cílem je otestovat nové schopnosti AI při řešení komplexních vědeckých a inženýrských úkolů v praxi."
       ],
-      "why_matters": "Demonstruje radikální proměnu vývoje softwaru v samotném srdci vedoucí AI laboratoře.",
-      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-      "source": "Simon Willison's Weblog"
+      "why_matters": "Značí posun OpenAI k uzavřenému podnikovému testování nejvýkonnějších modelů před veřejným vydáním.",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI Blog"
+    },
+    {
+      "rank": 6,
+      "title_cs": "Nový model GPT-6.3 Astra zrychluje finanční analýzy pro podniky",
+      "title_orig": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "category": "labs",
+      "summary_cs": [
+        "OpenAI integrovala model GPT-6.3 Astra do specializované verze ChatGPT pro finanční sektor.",
+        "Model přináší pokročilé finanční uvažování, vyhledávání a nástroje pro prověřování firemních dat.",
+        "Partnerští vývojáři hlásí až 40% úsporu kroků při zpracování složitých finančních analýz."
+      ],
+      "why_matters": "Ukazuje vertikální specializaci AI modelů pro finanční sektor a automatizaci odborné analytiky.",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI Blog"
     },
     {
       "rank": 7,
-      "title_cs": "Cognition spouští autonomního AI vývojáře Devin pro telefony iPhone a iPad",
-      "title_orig": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "category": "tools",
+      "title_cs": "Google nenasadil agentní aplikaci Antigravity v Evropě kvůli regulaci",
+      "title_orig": null,
+      "category": "news",
       "summary_cs": [
-        "Populární autonomní AI agent Devin získává mobilní aplikaci pro iOS a iPadOS.",
-        "Programátoři mohou nyní zadávat komplexní programátorské úlohy, revidovat kód a schvalovat PR i mimo počítač.",
-        "Aplikace zjednodušuje správu vývojových projektů v reálném čase přímo z terénu."
+        "Nová mobilní aplikace Antigravity od Googlu pro řízení AI agentů vyšla pro Android i iOS, ale vynechala evropské trhy.",
+        "Jde už o druhý případ v jednom týdnu, kdy Google odložil vydání svých novinek v EU.",
+        "Čeští uživatelé se na svých telefonech musejí zatím spolehnout pouze na webové rozhraní."
       ],
-      "why_matters": "Posouvá autonomní softwarový vývoj do mobilního prostředí pro každodenní řízení projektů.",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "source": "TechCrunch AI"
+      "why_matters": "Ilustruje, jak evropský regulační rámec zpomaluje přístup českých uživatelů k nejnovějším mobilním AI nástrojům.",
+      "url": "https://cc.cz/google-za-tyden-uz-podruhe-vynechal-evropu-aplikaci-ktera-ridi-ai-agenty-z-mobilu-si-cesi-nestahnou/",
+      "source": "CzechCrunch"
     },
     {
       "rank": 8,
-      "title_cs": "Google nasazuje real-time AI bezpečnostního agenta pro dohled nad autonomními systémy",
-      "title_orig": "Bringing real-time security oversight to AI agents",
-      "category": "labs",
+      "title_cs": "Americké úřady rozkrývají $100M trh s firemními daty pro trénink AI",
+      "title_orig": "[AINews] The $100M market for your company's data",
+      "category": "business",
       "summary_cs": [
-        "Google DeepMind představil výsledky testování dedikovaného bezpečnostního agenta monitorujícího ostatní AI modely.",
-        "Systém kontroluje chování agentů v reálném čase a blokuje nepovolené či rizikové akce ještě před jejich provedením.",
-        "Cílem je zajistit bezpečný provoz agentních systémů v podnikovém a kritickém prostředí."
+        "Data z reálného vývoje a firemních kódů se stávají extrémně cenným zbožím pro vývojáře AI modelů.",
+        "Zakladatelé startupů dostávají tisíce dolarů za pouhé zpřístupnění svých databází a zdrojových kódů.",
+        "Investoři a velcí hráči jsou ochotni kupovat celé firmy primárně kvůli tréninkovým datům pro kódovací agenty."
       ],
-      "why_matters": "Řeší kritický požadavek firem na bezpečnost při nasazování autonomních AI agentů do praxe.",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "Google DeepMind Blog"
+      "why_matters": "Okrývá obrovskou hodnotu proprietárních dat v éře vývoje autonomních agentů.",
+      "url": "https://latent.space/p/ainews-openhands-micro1/",
+      "source": "Latent Space"
     },
     {
       "rank": 9,
-      "title_cs": "Služba Grammarly zaplatí miliony za neoprávněný AI expert review obsah",
-      "title_orig": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "category": "business",
+      "title_cs": "Český biologický model Theorema dokáže předpovídat chování genů",
+      "title_orig": null,
+      "category": "wildcard",
       "summary_cs": [
-        "Mateřská společnost Superhuman souhlasila s vyrovnáním ve výši přes 3 miliony dolarů v hromadné žalobě novinářů a autorů.",
-        "Funkce Expert Review neoprávněně využívala jména známých žurnalistů k generování AI hodnocení a recenzí.",
-        "Případ nastavuje důležitý právní precedens v oblasti využívání osobností pro trénování a propagaci AI."
+        "Tuzemský startup Theorema představil AI model Theorema-Cell-1 simulující reakce lidské buňky.",
+        "Nástroj dokáže předpovědět změnu aktivity tisíců genů při cíleném zásahu do DNA.",
+        "Významným prvkem je možnost provozovat tento model lokálně na běžném osobním počítači."
       ],
-      "why_matters": "Varovný signál pro AI produkty zneužívající autoritu a jména odborníků bez souhlasu.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "source": "The Verge AI"
+      "why_matters": "Ukazuje schopnost českých vědců vytvářet efektivní specializované AI modely pro medicínu.",
+      "url": "https://www.lupa.cz/aktuality/cesi-postavili-virtualni-bunku-ai-predpovi-co-se-stane-kdyz-zmenite-jeji-geny-staci-ji-bezny-pocitac/",
+      "source": "Lupa.cz"
     },
     {
       "rank": 10,
-      "title_cs": "Violet Phone představuje chytrý telefon s operačním systémem upravitelným pomocí AI",
+      "title_cs": "Pětistovkový telefon Violet sází na operační systém tvořený pomocí AI",
       "title_orig": "This $99 phone has a vibe-codable OS",
-      "category": "wildcard",
+      "category": "tools",
       "summary_cs": [
-        "Zařízení Violet Phone v ceně 99 dolarů přichází s otevřeným systémem navrženým pro generování aplikací hlasem.",
-        "Uživatelé mohou upravovat rozhraní i funkce telefonu za chodu pomocí výzev v přirozeném jazyce.",
-        "Jde o další krok v konceptu vibe codingu přeneseného přímo do spotřební elektroniky."
+        "Společnost Immortal Protocols představila telefon Violet v ceně 99 dolarů s otevřeným systémem.",
+        "Zařízení je navrženo tak, aby si uživatelé mohli veškerý software snadno upravovat a generovat pomocí AI.",
+        "Jde o zajímavý experiment v oblasti osobní elektroniky přizpůsobitelné přímo přirozeným jazykem."
       ],
-      "why_matters": "Ukazuje nový směr osobní elektroniky, kde si uživatel generuje software na míru.",
+      "why_matters": "Demonstruje posun AI kódování z vývojářských nástrojů přímo do uživatelského rozhraní hardware.",
       "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
       "source": "The Verge AI"
     },
     {
       "rank": 11,
-      "title_cs": "Český projekt GPUwerk dosahuje stomilionových tržeb pronájmem AI hardwaru",
-      "title_orig": "Čech prodal kryptoměny a nakoupil AI počítače Nvidia. S Alzou to nevyšlo, sám jich má brzy protočit za sto milionů",
-      "category": "news",
+      "title_cs": "AI kódovací asistent Devin dostává plnohodnotnou aplikaci pro mobilní zařízení",
+      "title_orig": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "category": "tools",
       "summary_cs": [
-        "Podnikatel Samuel Seidel vybudoval službu GPUwerk zaměřenou na pronájem výpočetního AI výkonu.",
-        "Projekt po třech měsících od startu generuje vysoké tržby a plánuje obrat přes 100 milionů korun.",
-        "Rostoucí poptávka po GPU výkonu v ČR potvrzuje rychlý rozvoj lokálního AI ekosystému."
+        "Společnost Cognition vydala mobilní rozhraní svého autonomního softwarového inženýra Devin.",
+        "Vývojáři mohou ze svých telefonů delegovat úkoly, kontrolovat změny v kódu i schvalovat sloučení kódových větví.",
+        "Rozšíření na mobilní platformy zjednodušuje dohled nad autonomními vývojářskými procesy."
       ],
-      "why_matters": "Dokládá obrovský tržní hlad po dostupném AI výpočetním výkonu mezi českými vývojáři.",
-      "url": "https://www.lupa.cz/aktuality/cech-prodal-kryptomeny-a-nakoupil-ai-pocitace-nvidia-s-alzou-to-nevyslo-sam-jich-ma-brzy-protocit-za-sto-milionu/",
-      "source": "Lupa.cz"
+      "why_matters": "Potvrzuje trend, kdy se z vývojářů stávají manažeři dohližející na autonomní AI agenty odkudkoliv.",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source": "TechCrunch AI"
     },
     {
       "rank": 12,
-      "title_cs": "Latent Space uvádí, že trh s firemními datovými sadami pro AI dosahuje 100 milionů dolarů",
-      "title_orig": "[AINews] The $100M market for your company's data",
-      "category": "news",
+      "title_cs": "Průzkum ukazuje posun Anthropic k plné automatizaci vývoje softwaru",
+      "title_orig": "Quoting Boris Cherny",
+      "category": "open-source",
       "summary_cs": [
-        "Analýza popisuje vznikající trh zaměřený na odkup existujících firemních kódových základen a provozních dat.",
-        "Modely umělé inteligence vyžadují kvalitní reálná data z praxe pro pokročilý trénink agentů.",
-        "Majitelé softwarových projektů dostávají vysoké nabídky na odkup práva k využití jejich dat."
+        "Boris Cherny potvrdil, že zatímco začátkem roku 2025 psal Claude jen jednotky procent kódu v Anthropicu, dnes je to téměř 100 %.",
+        "Vývojářské týmy zcela změnily způsob práce a soustředí se výhradně na zadávání a kontrolu úkolů.",
+        "Tradiční víceleté softwarové plánování nahradil flexibilní vývoj řízený autonomními agenty."
       ],
-      "why_matters": "Otevírá nové možnosti monetizace pro firmy vlastnící unikátní datové sady a kódy.",
-      "url": "https://latent.space/p/ainews-openhands-micro1/",
-      "source": "Latent Space"
+      "why_matters": "Nabízí reálný pohled do budoucnosti vývoje softwaru uvnitř přední AI laboratoře.",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "source": "Simon Willison's Weblog"
     },
     {
       "rank": 13,
-      "title_cs": "Meta umožňuje AI agentům Muse vzájemně komunikovat a plánovat úkoly",
+      "title_cs": "Sítě AI agentů Meta Muse spolu začínají autonomně komunikovat",
       "title_orig": "Meta Muses can now talk to each other",
-      "category": "labs",
+      "category": "news",
       "summary_cs": [
-        "Meta spouští sítě Muse Network, které dovolují osobním AI agentům samostatně vyjednávat a spolupracovat.",
-        "Agenti uživatelů mohou na pozadí domlouvat schůzky, sdílet kalendáře nebo koordinovat společné projekty.",
-        "Vize směřuje k sociální síti složené z autonomně komunikujících AI zástupců."
+        "Meta představila rozhraní Muse Network umožňující osobním AI agentům vzájemně propojit své funkce.",
+        "Asistenti jednotlivých uživatelů mohou na pozadí domlouvat schůzky, sdílet informace a plnit společné úkoly.",
+        "Společnost tím buduje novou vrstvu sociální sítě zaměřenou na autonomní interakci botů."
       ],
-      "why_matters": "Představuje posun od samostatných asistentů k propojenému ekosystému spolupracujících agentů.",
+      "why_matters": "Ukazuje přechod od osobních asistentů k propojené síti autonomních agentů v populárních aplikacích.",
       "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
       "source": "The Verge AI"
     },
     {
       "rank": 14,
-      "title_cs": "Přívěsek Friend AI přidává prohlížení webu a přechází na drahé předplatné",
-      "title_orig": "Friend’s AI pendant now does errands - for a whopping $999 a month",
+      "title_cs": "Tvorba bez AI se stává pro hollywoodské režiséry konkurenční výhodou",
+      "title_orig": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
       "category": "wildcard",
       "summary_cs": [
-        "Nositelné nositelné AI zařízení Friend rozšiřuje své funkce o autonomní vyřizování nákupů a prohlížení webu.",
-        "Startup mění svou obchodní strategii a zavádí prémiový měsíční poplatek ve výši 999 dolarů.",
-        "Předplatné vyvolává vlnu diskusí o udržitelnosti biznis modelů u vysoce autonomních osobních asistentů."
+        "Úspěchy velkých filmových projektů ukazují, že diváci v kinech preferují autorskou tvorbu bez využití generativní AI.",
+        "Přední režiséři čím dál častěji zdůrazňují tradiční řemeslné postupy jako hlavní prodejní argument.",
+        "Filmový průmysl řeší rozpor mezi efektivitou generativních nástrojů a očekáváním platících diváků."
       ],
-      "why_matters": "Ilustruje vysoké provozní náklady agentních služeb vyžadujících neustálý běh na pozadí.",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "source": "TechCrunch AI"
+      "why_matters": "Představuje důležitý pohled na kulturní odpor spotřebitelů vůči nadměrnému používání generované AI.",
+      "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+      "source": "Wired AI"
     },
     {
       "rank": 15,
-      "title_cs": "Šéf Atlassian ostře odmítá myšlenku plně automatizovaných vývojářských týmu",
-      "title_orig": "Dark Factories Are Total Bullshit - Atlassian CEO Mike Cannon-Brookes",
-      "category": "news",
+      "title_cs": "Společnost Grammarly uhradí odškodné za neoprávněné použití jmen expertů v AI",
+      "title_orig": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "category": "business",
       "summary_cs": [
-        "Mike Cannon-Brookes v rozhovoru kritizoval představu softwarových firem fungujících zcela bez lidských vývojářů.",
-        "Ačkoliv AI dramaticky zrychluje psaní kódu, lidé zůstávají nezbytní pro architekturu, strategii a lidský úsudek.",
-        "Spolupráce mezi vývojáři a agenty je podle něj jedinou udržitelnou cestou vývoje softwaru."
+        "Provozovatel Grammarly zaplatí přes 3 miliony dolarů v rámci urovnání hromadné žaloby.",
+        "Firma čelila obvinění, že u své funkce AI expertů neoprávněně používala jména reálných novinářů a odborníků.",
+        "Případ nastavuje právní precedent pro propagaci AI produktů zaštítěných jmény osobností."
       ],
-      "why_matters": "Vyvažuje přehnaná očekávání ohledně kompletního nahrazení programátorů umělou inteligencí.",
-      "url": "https://latent.space/p/atlassian/",
-      "source": "Latent Space"
+      "why_matters": "Upozorňuje na právní rizika neoprávněného využívání identity a odbornosti při marketingu AI funkcí.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "source": "The Verge AI"
     }
   ]
 }
