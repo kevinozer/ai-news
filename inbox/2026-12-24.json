@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T05:02:44.318560+00:00",
+  "generated_at": "2026-12-24T11:29:14.290534+00:00",
   "date": "2026-12-24",
-  "article_count_unique": 132,
-  "article_count_raw": 132,
+  "article_count_unique": 133,
+  "article_count_raw": 133,
   "source_stats": [
     {
       "source_id": "techcrunch_ai",
@@ -25,14 +25,14 @@
     {
       "source_id": "mit_tech_review",
       "status": "ok",
-      "count": 8,
-      "raw_count": 8
+      "count": 7,
+      "raw_count": 7
     },
     {
       "source_id": "wired_ai",
       "status": "ok",
-      "count": 4,
-      "raw_count": 4
+      "count": 5,
+      "raw_count": 5
     },
     {
       "source_id": "venturebeat_ai",
@@ -60,9 +60,9 @@
     },
     {
       "source_id": "microsoft_ai",
-      "status": "ok",
-      "count": 0,
-      "raw_count": 0
+      "status": "error",
+      "error": "RuntimeError: Feed parse error: <unknown>:8:18: undefined entity",
+      "count": 0
     },
     {
       "source_id": "huggingface_blog",
@@ -164,16 +164,112 @@
       "source_id": "lupa_cz",
       "status": "ok",
       "count": 5,
-      "raw_count": 13
+      "raw_count": 10
     },
     {
       "source_id": "czechcrunch",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "raw_count": 10
     }
   ],
   "articles": [
+    {
+      "id": "31f765dcca748ad2",
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+      "published_at": "2026-12-24T11:00:00+00:00",
+      "author": "Ej Dickson",
+      "summary_raw": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+      "hero_image": "https://media.wired.com/photos/6b1c097eed50f32035b2bcaa/master/pass/12082026_The-Year-We-Stopped-Caring-About-Psyops.jpg",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "fe0fd5239fd1cef5",
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+      "published_at": "2026-12-24T11:00:00+00:00",
+      "author": "Lauren Goode",
+      "summary_raw": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+      "hero_image": "https://media.wired.com/photos/6b230a3c26d1998d714c75e2/master/pass/Religious%20AI%20final.jpg",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "55757a143be1f196",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "published_at": "2026-12-24T10:50:37+00:00",
+      "author": "Dominic Preston",
+      "summary_raw": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to [&#8230;]",
+      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source_id": "verge_ai",
+      "source_name": "The Verge AI",
+      "category": "news"
+    },
+    {
+      "id": "71cac3c6d54977b6",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "published_at": "2026-12-24T10:00:00+00:00",
+      "author": "Lee Vinsel",
+      "summary_raw": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the&#8230;",
+      "hero_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "5b4affaf4b67ae2e",
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "published_at": "2026-12-24T08:09:05+00:00",
+      "author": "swyx .ai",
+      "summary_raw": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+      "hero_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/9e317bdc-9fa2-43cc-a4fd-6d23bef44506/agent-oversight.png?t=1798098468",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "category": "commentary"
+    },
+    {
+      "id": "c14cce165980d797",
+      "title": "Evropské AI hvězdě chybí peníze, dokonce se jí zřítilo datacentrum za stovky miliard. Tlačí ji dluhy",
+      "url": "https://cc.cz/evropska-ai-hvezda-nema-penize-na-datacentrum-pro-anthropic-potrebuje-stovky-miliard-navic-se-ji-zritila-stavba/",
+      "published_at": "2026-12-24T07:00:07+00:00",
+      "author": "Luboš Kreč",
+      "summary_raw": "Britský Nscale přerušil stavbu, na níž stojí kontrakt za bilion korun. Podobným firmám, takzvaným neocloudům, padají akcie a tíží je dluhy. Článek Evropské AI hvězdě chybí peníze, dokonce se jí zřítilo datacentrum za stovky miliard. Tlačí ji dluhy se nejdříve objevil na CzechCrunch .",
+      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/nscale-815x509.jpg",
+      "source_id": "czechcrunch",
+      "source_name": "CzechCrunch",
+      "category": "cz"
+    },
+    {
+      "id": "2abbecf6fb066170",
+      "title": "Vyzkoušejte si řízení tramvaje a šaliny. Vyšly simulátory z Prahy a Brna, výrazně pomohla AI",
+      "url": "https://www.lupa.cz/aktuality/vyzkousejte-si-rizeni-tramvaje-a-saliny-vysly-simulatory-z-prahy-a-brna-vyrazne-pomohla-ai/",
+      "published_at": "2026-12-24T07:00:00+00:00",
+      "author": "redakce@lupa.cz (Lupa.cz: Jan Sedlák)",
+      "summary_raw": "Pokud si chcete vyzkou&#353;et řízení tramvaje v českých městech, máte virtuální možnost. Vy&#353;ly dva simulátory, které tento zážitek zprostředkovávají z Prahy a Brna.",
+      "hero_image": "https://i.iinfo.cz/images/592/simulator-prazske-tramvaje.jpg",
+      "source_id": "lupa_cz",
+      "source_name": "Lupa.cz",
+      "category": "cz"
+    },
+    {
+      "id": "39eec0b218a805c4",
+      "title": "Ajťák z Brna se přestěhoval do romské osady a začal tam pomáhat. Díky AI může odejít z IT a dělat to naplno",
+      "url": "https://cc.cz/ajtak-z-brna-se-prestehoval-do-romske-osady-a-zacal-tam-pomahat-diky-ai-muze-odejit-z-it-a-delat-to-naplno/",
+      "published_at": "2026-12-24T06:03:09+00:00",
+      "author": "Peter Brejčák",
+      "summary_raw": "Martin Halík část svého platu využíval na pomoc druhým, díky automatizaci ale získává granty a už se může dobrovolnictví věnovat naplno. Článek Ajťák z Brna se přestěhoval do romské osady a začal tam pomáhat. Díky AI může odejít z IT a dělat to naplno se nejdříve objevil na CzechCrunch .",
+      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/halik-x-815x509.jpg",
+      "source_id": "czechcrunch",
+      "source_name": "CzechCrunch",
+      "category": "cz"
+    },
     {
       "id": "e5b27a95f45604ec",
       "title": "Datasette Edit (Datasette Advent Day 23)",
@@ -859,18 +955,6 @@
       "category": "news"
     },
     {
-      "id": "65c9bda3ffcc9d50",
-      "title": "Google za týden už podruhé vynechal Evropu. Aplikaci, která řídí AI agenty z mobilu, si Češi nestáhnou",
-      "url": "https://cc.cz/google-za-tyden-uz-podruhe-vynechal-evropu-aplikaci-ktera-ridi-ai-agenty-z-mobilu-si-cesi-nestahnou/",
-      "published_at": "2026-12-22T19:00:31+00:00",
-      "author": "Ondřej Holzman",
-      "summary_raw": "Aplikace Antigravity je venku pro Android i iOS, Evropa ale musí čekat. Čeští uživatelé se na telefonu zatím musejí spokojit s webovým prohlížečem. Článek Google za týden už podruhé vynechal Evropu. Aplikaci, která řídí AI agenty z mobilu, si Češi nestáhnou se nejdříve objevil na CzechCrunch .",
-      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/antigravity-final-815x509.jpg",
-      "source_id": "czechcrunch",
-      "source_name": "CzechCrunch",
-      "category": "cz"
-    },
-    {
       "id": "e21b21b7c25ee7fc",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -1025,66 +1109,6 @@
       "source_id": "lupa_cz",
       "source_name": "Lupa.cz",
       "category": "cz"
-    },
-    {
-      "id": "bc128d4ffe951dbc",
-      "title": "Češi postavili virtuální buňku. AI předpoví, co se stane, když změníte její geny. Stačí jí běžný počítač",
-      "url": "https://www.lupa.cz/aktuality/cesi-postavili-virtualni-bunku-ai-predpovi-co-se-stane-kdyz-zmenite-jeji-geny-staci-ji-bezny-pocitac/",
-      "published_at": "2026-12-22T11:13:39+00:00",
-      "author": "redakce@lupa.cz (Lupa.cz: Iva Brejlová)",
-      "summary_raw": "Český startup Theorema zveřejnil model umělé inteligence, který dokáže předpovídat, jak se změní aktivita tisíců genů v lidské buňce poté, co vědci některý z nich uměle zesílí nebo utlumí. Model Theorema-Cell-1 přitom běží i na běžném notebooku bez výkonné grafické karty. Firma, za níž stojí Filip Dou&#353;ek a Hynek Walner, ho nyní zpřístupnila pro nekomerční využití včetně zdrojového kódu, trénovacích skriptů a natrénovaných vah.",
-      "hero_image": "https://i.iinfo.cz/images/399/theorema.jpg",
-      "source_id": "lupa_cz",
-      "source_name": "Lupa.cz",
-      "category": "cz"
-    },
-    {
-      "id": "0eb6f9ac930ea865",
-      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-      "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-      "published_at": "2026-12-22T11:00:00+00:00",
-      "author": "Angela Watercutter",
-      "summary_raw": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
-      "hero_image": "https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg",
-      "source_id": "wired_ai",
-      "source_name": "Wired AI",
-      "category": "news"
-    },
-    {
-      "id": "8875def3c60b1061",
-      "title": "Meta Muses can now talk to each other",
-      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "published_at": "2026-12-22T10:41:22+00:00",
-      "author": "Jess Weatherbed",
-      "summary_raw": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page [&#8230;]",
-      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source_id": "verge_ai",
-      "source_name": "The Verge AI",
-      "category": "news"
-    },
-    {
-      "id": "28a4a04f18869071",
-      "title": "AI in science: 5 existential questions, answered",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "published_at": "2026-12-22T10:00:00+00:00",
-      "author": "Daniel Grushkin",
-      "summary_raw": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;",
-      "hero_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
-      "source_id": "mit_tech_review",
-      "source_name": "MIT Technology Review",
-      "category": "news"
-    },
-    {
-      "id": "b37cf37e8f7f5c5b",
-      "title": "MIT Technology Review’s most popular stories of 2026",
-      "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
-      "published_at": "2026-12-22T10:00:00+00:00",
-      "author": "The Editors",
-      "summary_raw": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus.&#160;&#160;&#160; Before we dive into whatever 2027 may hold,&#8230;",
-      "hero_image": null,
-      "source_id": "mit_tech_review",
-      "source_name": "MIT Technology Review",
-      "category": "news"
     },
     {
       "id": "452006f11b78aa81",
@@ -1502,18 +1526,6 @@
       "author": "Latent.Space",
       "summary_raw": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
       "hero_image": "https://i.ytimg.com/vi/SX1e13JPYvA/maxresdefault.jpg",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "category": "commentary"
-    },
-    {
-      "id": "0217374684007c22",
-      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
-      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
-      "published_at": "2026-12-17T08:45:17+00:00",
-      "author": "swyx .ai",
-      "summary_raw": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
-      "hero_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/efad1f7f-48cf-4f46-a41e-e2d87b5d9a62/image.png?t=1797495153",
       "source_id": "latent_space",
       "source_name": "Latent Space",
       "category": "commentary"
