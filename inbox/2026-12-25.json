@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T05:02:09.897275+00:00",
+  "generated_at": "2026-12-25T11:32:29.249200+00:00",
   "date": "2026-12-25",
-  "article_count_unique": 126,
-  "article_count_raw": 126,
+  "article_count_unique": 118,
+  "article_count_raw": 118,
   "source_stats": [
     {
       "source_id": "techcrunch_ai",
@@ -13,14 +13,14 @@
     {
       "source_id": "verge_ai",
       "status": "ok",
-      "count": 10,
-      "raw_count": 10
+      "count": 9,
+      "raw_count": 9
     },
     {
       "source_id": "arstechnica",
       "status": "ok",
-      "count": 17,
-      "raw_count": 17
+      "count": 18,
+      "raw_count": 18
     },
     {
       "source_id": "mit_tech_review",
@@ -31,8 +31,8 @@
     {
       "source_id": "wired_ai",
       "status": "ok",
-      "count": 4,
-      "raw_count": 4
+      "count": 2,
+      "raw_count": 2
     },
     {
       "source_id": "venturebeat_ai",
@@ -43,8 +43,8 @@
     {
       "source_id": "openai_blog",
       "status": "ok",
-      "count": 13,
-      "raw_count": 13
+      "count": 10,
+      "raw_count": 10
     },
     {
       "source_id": "anthropic_news",
@@ -60,9 +60,9 @@
     },
     {
       "source_id": "microsoft_ai",
-      "status": "ok",
-      "count": 0,
-      "raw_count": 0
+      "status": "error",
+      "error": "RuntimeError: Feed parse error: <unknown>:8:18: undefined entity",
+      "count": 0
     },
     {
       "source_id": "huggingface_blog",
@@ -103,8 +103,8 @@
     {
       "source_id": "simonw",
       "status": "ok",
-      "count": 3,
-      "raw_count": 3
+      "count": 2,
+      "raw_count": 2
     },
     {
       "source_id": "latent_space",
@@ -163,8 +163,8 @@
     {
       "source_id": "lupa_cz",
       "status": "ok",
-      "count": 4,
-      "raw_count": 6
+      "count": 2,
+      "raw_count": 4
     },
     {
       "source_id": "czechcrunch",
@@ -174,6 +174,54 @@
     }
   ],
   "articles": [
+    {
+      "id": "e5ee7ee05131ff66",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "published_at": "2026-12-25T11:00:28+00:00",
+      "author": "Aakash Gautam, The Converstation",
+      "summary_raw": "This holiday season, give the gift of repairability.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "ae53b3f929c4017a",
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "published_at": "2026-12-25T10:00:00+00:00",
+      "author": "Carrie Arnold",
+      "summary_raw": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,&#8230;",
+      "hero_image": null,
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "cfef3377c3c7c083",
+      "title": "Pojďme porazit Anthropic. Evropa bude mít vlastní suverénní AI, říká po prodeji Aisle Ondřej Vlček",
+      "url": "https://cc.cz/pojdme-porazit-anthropic-evropa-bude-mit-vlastni-suverenni-ai-rika-po-prodeji-aisle-ondrej-vlcek/",
+      "published_at": "2026-12-25T06:10:42+00:00",
+      "author": "Luboš Kreč",
+      "summary_raw": "Bývalý šéf Avastu na konferenci Money Maker popsal, jak prodával startup Aisle i jak AI modely přes noc udělaly z bezpečnosti kódu hlavní téma oboru. Článek Pojďme porazit Anthropic. Evropa bude mít vlastní suverénní AI, říká po prodeji Aisle Ondřej Vlček se nejdříve objevil na CzechCrunch .",
+      "hero_image": "https://cc.cz/wp-content/uploads/2026/11/moneymaker_1418-1-815x544.jpg",
+      "source_id": "czechcrunch",
+      "source_name": "CzechCrunch",
+      "category": "cz"
+    },
+    {
+      "id": "80960e0d4cacc626",
+      "title": "Rusko zavádí limity na internet, zakladatel dělá pořádek v Googlu, EU má nové AI modely a prý ji vedou poloidioti",
+      "url": "https://www.lupa.cz/clanky/rusko-zavadi-limity-na-internet-zakladatel-dela-poradek-v-googlu-eu-ma-nove-ai-modely-a-pry-ji-vedou-poloidioti/",
+      "published_at": "2026-12-25T05:30:00+00:00",
+      "author": "redakce@lupa.cz (Lupa.cz: Jan Sedlák)",
+      "summary_raw": "Nové AI modely od Anthropicu, Googlu a Mistralu. Proton spouští překladač. Google omezí anonymní vyhledávání. Zprávy z technologií, každý pátek na Lupě.",
+      "hero_image": "https://i.iinfo.cz/images/325/rusko-a-internet.jpg",
+      "source_id": "lupa_cz",
+      "source_name": "Lupa.cz",
+      "category": "cz"
+    },
     {
       "id": "83d17655764d6eb6",
       "title": "(Why) Are AI Models Dishonest?",
@@ -955,18 +1003,6 @@
       "category": "news"
     },
     {
-      "id": "0628bcdb28bdc962",
-      "title": "V Anglii pohořel, teď má 10 tisíc žáků a znovu se chystá za hranice. Byl to fail za pár desítek milionů, říká",
-      "url": "https://cc.cz/v-anglii-pohorel-ted-ma-10-tisic-zaku-a-znovu-se-chysta-za-hranice-byl-to-fail-za-par-desitek-milionu-rika/",
-      "published_at": "2026-12-23T11:47:20+00:00",
-      "author": "Martin Samek",
-      "summary_raw": "Škola Populo doučuje tisíce dětí individuálně a po anglickém neúspěchu mění strategii v zahraničí. Lektory AI nenahradí, říká zakladatel. Článek V Anglii pohořel, teď má 10 tisíc žáků a znovu se chystá za hranice. Byl to fail za pár desítek milionů, říká se nejdříve objevil na CzechCrunch .",
-      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/jakub-rakusan2-815x509.jpeg",
-      "source_id": "czechcrunch",
-      "source_name": "CzechCrunch",
-      "category": "cz"
-    },
-    {
       "id": "db1ec6b88631f1ed",
       "title": "Business-ready data is the missing link between AI investment and ROI",
       "url": "https://venturebeat.com/data/business-ready-data-is-the-missing-link-between-ai-investment-and-roi",
@@ -979,78 +1015,6 @@
       "category": "news"
     },
     {
-      "id": "387790e3fb6609b4",
-      "title": "This $99 phone has a vibe-codable OS",
-      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "published_at": "2026-12-23T10:39:56+00:00",
-      "author": "Jess Weatherbed",
-      "summary_raw": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS [&#8230;]",
-      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source_id": "verge_ai",
-      "source_name": "The Verge AI",
-      "category": "news"
-    },
-    {
-      "id": "dc3db5b1f6775f01",
-      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "published_at": "2026-12-23T10:30:00+00:00",
-      "author": "Amiee Flynn-Curran",
-      "summary_raw": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
-      "hero_image": "https://media.wired.com/photos/6b25c9d3442f1ff617e83b35/master/pass/Science_A%20Former%20Student%20Tricked%20Me%20for%20a%20New%20York%20Times%20Story.%20But%20He%20Missed%20the%20Point_v2.jpg",
-      "source_id": "wired_ai",
-      "source_name": "Wired AI",
-      "category": "news"
-    },
-    {
-      "id": "6675ca8e9df35ddb",
-      "title": "Quoting Boris Cherny",
-      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-      "published_at": "2026-12-23T10:29:47+00:00",
-      "author": "",
-      "summary_raw": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next. &mdash; Boris Cherny , We are entering the software singularity Tags: coding-agents , anthropic , claude , generative-ai , boris-cherny , ai , llms , ai-assisted-programming",
-      "hero_image": null,
-      "source_id": "simonw",
-      "source_name": "Simon Willison's Weblog",
-      "category": "commentary"
-    },
-    {
-      "id": "18d580e8d517307f",
-      "title": "This astrophysicist’s techniques could reveal the very first stars",
-      "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
-      "published_at": "2026-12-23T10:00:00+00:00",
-      "author": "Jonathan O'Callaghan",
-      "summary_raw": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.”&#160; But it was here—as a postdoctoral&#8230;",
-      "hero_image": null,
-      "source_id": "mit_tech_review",
-      "source_name": "MIT Technology Review",
-      "category": "news"
-    },
-    {
-      "id": "9d8068811564669c",
-      "title": "Čínské AI modely nyní běží v Praze. Data neopustí ČR a platí se za tokeny bez nákupu drahého hardwaru",
-      "url": "https://www.lupa.cz/aktuality/cinske-ai-modely-nyni-bezi-v-praze-data-neopusti-cr-a-plati-se-za-tokeny-bez-nakupu-draheho-hardwaru/",
-      "published_at": "2026-12-23T09:42:47+00:00",
-      "author": "redakce@lupa.cz (Lupa.cz: Jan Sedlák)",
-      "summary_raw": "V Česku existuje dal&#353;í možnost, jak si pronajmout infrastrukturu, respektive na ní postavené služby pro umělou inteligenci. Společnost ČMIS, která už nějakou dobu nabízí pronájem serverů s grafickými kartami Nvidia, nyní na vlastních serverech provozuje otevřené jazykové modely. Platí se za tokeny a data se zpracovávají pouze v datovém centru v Praze a neodchází do zahraničí.",
-      "hero_image": "https://i.iinfo.cz/images/240/cmis-a-cinske-ai-modely.jpg",
-      "source_id": "lupa_cz",
-      "source_name": "Lupa.cz",
-      "category": "cz"
-    },
-    {
-      "id": "d113b4400c326947",
-      "title": "Čech prodal kryptoměny a nakoupil AI počítače Nvidia. S Alzou to nevyšlo, sám jich má brzy protočit za sto milionů",
-      "url": "https://www.lupa.cz/aktuality/cech-prodal-kryptomeny-a-nakoupil-ai-pocitace-nvidia-s-alzou-to-nevyslo-sam-jich-ma-brzy-protocit-za-sto-milionu/",
-      "published_at": "2026-12-23T09:14:11+00:00",
-      "author": "redakce@lupa.cz (Lupa.cz: Jan Sedlák)",
-      "summary_raw": "Samuel Seidel je vývojář a podnikatel, který už vyzkou&#353;el více projektů. Provozoval například e-shop s materiály pro 3D tisk. Ten podle jeho slov v nejlep&#353;ích měsících udělal tržby kolem 700 tisíc korun. Jeho nová služba GPUwerk, která je na trhu asi tři měsíce, to zvládla za večer. Pokud to půjde dobře, pří&#353;tí rok by se chtěl dostat na čtyři miliony eur, zhruba sto milionů korun. &#8220;Teď je třeba postupovat rychle a urvat část trhu,&#8221; řekl Seidel pro Lupu.",
-      "hero_image": "https://i.iinfo.cz/images/44/samuel-seidel.jpg",
-      "source_id": "lupa_cz",
-      "source_name": "Lupa.cz",
-      "category": "cz"
-    },
-    {
       "id": "f134d9065c5f4463",
       "title": "[AINews] The $100M market for your company's data",
       "url": "https://latent.space/p/ainews-openhands-micro1/",
@@ -1061,30 +1025,6 @@
       "source_id": "latent_space",
       "source_name": "Latent Space",
       "category": "commentary"
-    },
-    {
-      "id": "31baa1693eb94fa1",
-      "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-      "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
-      "published_at": "2026-12-23T07:00:00+00:00",
-      "author": "Isabella Ward",
-      "summary_raw": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
-      "hero_image": "https://media.wired.com/photos/6b23b982e846ac18fa572aab/master/pass/GettyImages-2306478260.jpg",
-      "source_id": "wired_ai",
-      "source_name": "Wired AI",
-      "category": "news"
-    },
-    {
-      "id": "f1b41398d1be9077",
-      "title": "Rok 2026 v české e-commerce: Umělá inteligence přebírá rozhodování a konec éry nákupů za pár korun",
-      "url": "https://www.lupa.cz/clanky/rok-2026-v-ceske-e-commerce-umela-inteligence-prebira-rozhodovani-a-konec-ery-nakupu-za-par-korun/",
-      "published_at": "2026-12-23T05:30:00+00:00",
-      "author": "redakce@lupa.cz (Lupa.cz: Iva Brejlová)",
-      "summary_raw": "Česká e-commerce má za sebou rok, ve kterém zákazníci začali přenechávat výběr svých nákupů na někom jiném: na umělé inteligenci. Zatím evropská pravidla komplikují život asijským tržištím, a přesto domácí e-shopy zjišťují, že to pro ně růst znamenat nemusí.",
-      "hero_image": "https://i.iinfo.cz/images/485/e-commerce-v-roce-2026.jpg",
-      "source_id": "lupa_cz",
-      "source_name": "Lupa.cz",
-      "category": "cz"
     },
     {
       "id": "2a999bcab3aa8bbf",
@@ -1409,42 +1349,6 @@
       "source_id": "latent_space",
       "source_name": "Latent Space",
       "category": "commentary"
-    },
-    {
-      "id": "e756a2e663594206",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "published_at": "2026-12-18T11:30:00+00:00",
-      "author": "",
-      "summary_raw": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "hero_image": null,
-      "source_id": "openai_blog",
-      "source_name": "OpenAI Blog",
-      "category": "labs"
-    },
-    {
-      "id": "3f197935ef1f6830",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "author": "",
-      "summary_raw": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "hero_image": null,
-      "source_id": "openai_blog",
-      "source_name": "OpenAI Blog",
-      "category": "labs"
-    },
-    {
-      "id": "7d435ab92ac07b2b",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "author": "",
-      "summary_raw": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "hero_image": null,
-      "source_id": "openai_blog",
-      "source_name": "OpenAI Blog",
-      "category": "labs"
     },
     {
       "id": "ab36c3319ca56ef6",
