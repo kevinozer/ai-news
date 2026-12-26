@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-26",
+  "articles": [
+    {
+      "rank": 1,
+      "title_cs": "Vědci hromadně opouštějí AI výzkum kvůli obavám z rychlého vývoje bez bezpečnosti",
+      "title_orig": "2026 was the year AI pace-quitting became a thing",
+      "category": "news",
+      "summary_cs": [
+        "Rok 2026 přinesl nový fenomén takzvaného pace-quittingu, kdy přední výzkumníci odcházejí z AI laboratoří na protest vůči rychlému tempu vývoje.",
+        "Odborníci varují, že vývoj nových modelů výrazně předbíhá bezpečnostní opatření a vyhodnocovací mechanismy.",
+        "Tento trend sílí i v souvislosti s chystanou regulací a přípravami na vývoj superinteligence plánovaný na rok 2027."
+      ],
+      "why_matters": "Ukazuje rostoucí napětí v oboru a možný dopad na zpomalení nebo regulaci vývoje nových modelů.",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 2,
+      "title_cs": "Bývalý šéf Avastu Ondřej Vlček vyzývá k budování evropské suverénní AI",
+      "title_orig": "Pojďme porazit Anthropic. Evropa bude mít vlastní suverénní AI, říká po prodeji Aisle Ondřej Vlček",
+      "category": "business",
+      "summary_cs": [
+        "Ondřej Vlček na konferenci popsal detaily prodeje svého startupu Aisle a plány na podporu evropské AI infrastruktury.",
+        "Zdůraznil nutnost vytvoření suverénních evropských modelů, které nebudou závislé na amerických technologických gigantech.",
+        "Poukazuje na to, jak AI modely během krátké doby zcela proměnily oblast bezpečnosti vývoje softwaru."
+      ],
+      "why_matters": "Česká osobnost technologie otevřeně plánuje konkurenci pro Anthropic a posílení evropské nezávislosti.",
+      "url": "https://cc.cz/pojdme-porazit-anthropic-evropa-bude-mit-vlastni-suverenni-ai-rika-po-prodeji-aisle-ondrej-vlcek/",
+      "source": "CzechCrunch"
+    },
+    {
+      "rank": 3,
+      "title_cs": "Pětina dětí se v Česku s problémy raději svěří AI než lidem",
+      "title_orig": "Čtvrtina dětí se raději svěří AI než člověku. Známí čeští moderátoři ukazují, jak s nimi doma mluvit",
+      "category": "news",
+      "summary_cs": [
+        "Průzkum ukazuje, že čtvrtina českých dětí preferuje svěřování se generativním AI chatbotům před rodiči či odborníky.",
+        "Iniciativa Nevypusť duši ve spolupráci s moderátory připravila návod pro rodiče, jak o tomto tématu s dětmi komunikovat.",
+        "Odborníci varují před psychologickými dopady neschopnosti rozlišit meze emociální podpory poskytované algoritmy."
+      ],
+      "why_matters": "Zásadní celospolečenské české téma dopadu AI na psychické zdraví a komunikaci nejmladší generace.",
+      "url": "https://cc.cz/ctvrtina-deti-se-radeji-sveri-ai-nez-cloveku-znami-cesti-moderatori-ukazuji-jak-s-nimi-doma-mluvit/",
+      "source": "CzechCrunch"
+    },
+    {
+      "rank": 4,
+      "title_cs": "Mira Murati odmítá obvinění ze zrady Sama Altmana v chystaném filmu",
+      "title_orig": "Nikoho jsem nezradila, hájí se Mira Murati před filmem o OpenAI. Hollywood z ní dělá zrádkyni Altmana",
+      "category": "business",
+      "summary_cs": [
+        "Bývalá technologická ředitelka OpenAI se vyjádřila k dramatu kolem odvolání Sama Altmana z roku 2023.",
+        "Odmítá hollywoodský narativ o zradě a vysvětluje pozadí vzniku svého nového AI startupu.",
+        "Uvádí, že její nová firma se vědomě nehoní za nejvyšší valuací, ale zaměřuje se na udržitelný vývoj."
+      ],
+      "why_matters": "Klíčový vhled do vnitřního fungování vedení OpenAI a nového projektu jedné z nejvlivnějších žen v AI.",
+      "url": "https://cc.cz/nikoho-jsem-nezradila-haji-se-mira-murati-pred-filmem-o-openai-hollywood-z-ni-dela-zradkyni-altmana/",
+      "source": "CzechCrunch"
+    },
+    {
+      "rank": 5,
+      "title_cs": "Dohled nad autonomními AI agenty u OpenAI a Anthropicu",
+      "title_orig": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "category": "labs",
+      "summary_cs": [
+        "Rozbor metodik, kterými přední výzkumné laboratoře dohlížejí na autonomní agenty podílející se na vývoji modelů.",
+        "OpenAI i Anthropic čelí výzvám s neočekávaným chováním agentů v uzavřených prostředí.",
+        "Článek popisuje bezpečnostní protokoly pro zamezení nežádoucím autonomním akcím při tréninku."
+      ],
+      "why_matters": "Kritický pohled na bezpečnostní systémy agentů, kteří již dnes pomáhají stavět své nástupce.",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "source": "Latent Space"
+    },
+    {
+      "rank": 6,
+      "title_cs": "Iris Safety Evaluations: Nový benchmark pro testování bezpečnosti modelů",
+      "title_orig": "Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms",
+      "category": "research",
+      "summary_cs": [
+        "Autoři vydávají open-source dataset 1 500 konverzací zaměřených na testování odmítnutí škodlivých dotazů.",
+        "Benchmark pokrývá 15 kategorií rizika a zkoumá balanc mezi bezpečností a přehnaným odmítáním neškodných věcí.",
+        "Pomáhá vývojářům přesněji měřit spolehlivost bezpečnostních zábradlí u vlastních jazykových modelů."
+      ],
+      "why_matters": "Otevřený standard pro přesnější měření bezpečnosti a spolehlivosti jazykových modelů.",
+      "url": "https://arxiv.org/abs/2612.40053",
+      "source": "ArXiv cs.AI"
+    },
+    {
+      "rank": 7,
+      "title_cs": "Simulátory pražských a brněnských tramvají využívají pokročilou AI",
+      "title_orig": "Vyzkoušejte si řízení tramvaje a šaliny. Vyšly simulátory z Prahy a Brna, výrazně pomohla AI",
+      "category": "news",
+      "summary_cs": [
+        "Nové simulátory městské hromadné dopravy pro Prahu a Brno využívají AI ke generování prostředí a fyziky.",
+        "Umělá inteligence pomohla urychlit vývoj městských scenérií a chování okolního provozu v reálném čase.",
+        "Projekt ukazuje praktické využití generativních nástrojů v českém herním vývoji."
+      ],
+      "why_matters": "Příklad z českého prostředí, jak generativní nástroje zlevňují a zrychlují vývoj simulátorů.",
+      "url": "https://www.lupa.cz/aktuality/vyzkousejte-si-rizeni-tramvaje-a-saliny-vysly-simulatory-z-prahy-a-brna-vyrazne-pomohla-ai/",
+      "source": "Lupa.cz"
+    },
+    {
+      "rank": 8,
+      "title_cs": "QuickGameBench prověřuje schopnosti AI jednat v reálném čase",
+      "title_orig": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
+      "category": "research",
+      "summary_cs": [
+        "Nový benchmark testuje reakční dobu a uvažování AI modelů v 20 rychlých prohlížečových hrách.",
+        "Na rozdíl od běžných testů nenechává systém v zastaveném čase přemýšlet, ale měří akci pod časovým tlakem.",
+        "Test je klíčový pro vývoj autonomní robotiky a aplikací vyžadujících okamžitou reakci v reálném světě."
+      ],
+      "why_matters": "Posouvá hodnocení AI od statických textů k reálným časovým omezením nutným pro robotiku.",
+      "url": "https://arxiv.org/abs/2612.40075",
+      "source": "ArXiv cs.AI"
+    },
+    {
+      "rank": 9,
+      "title_cs": "DFlash2 zrychluje běh modelů LFM3 na notebookách a telefonech až 4,5x",
+      "title_orig": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "category": "open-source",
+      "summary_cs": [
+        "Využití techniky DFlash2 drafterů umožňuje dramaticky zrychlit generování textu na lokálních zařízeních.",
+        "Model LFM3 dosahuje na běžných čipech v mobilních telefonech a laptopech až 4,5násobného zrychlení.",
+        "Tento krok výrazně snižuje hardwarové nároky pro efektivní lokální spouštění pokročilých modelů."
+      ],
+      "why_matters": "Umožňuje plynulý běh výkonných AI modelů lokálně bez nutnosti drahého cloudového hardwaru.",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "rank": 10,
+      "title_cs": "Potvrzeno: Lineární transformery jsou Turingovsky úplné",
+      "title_orig": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
+      "category": "research",
+      "summary_cs": [
+        "Výzkumníci pomocí dokazovače Lean 4 strojově potvrdili, že architektury s lineární pozorností dokáží spočítat libovolný algoritmický úkol.",
+        "Lineární attention nahrazuje kvadratickou složitost a udržuje minulost ve stavové matici fixní velikosti.",
+        "Matematický důkaz potvrzuje teoretický potenciál těchto výpočetně úspornějších modelů."
+      ],
+      "why_matters": "Důležitý teoretický základ ukazující, že extrémně rychlé architektury nemají výpočetní omezení.",
+      "url": "https://arxiv.org/abs/2612.39772",
+      "source": "ArXiv cs.LG"
+    },
+    {
+      "rank": 11,
+      "title_cs": "Společnost Anthropic testuje rychlostní limity pro AI samohybné zlepšování",
+      "title_orig": "Piloting a speed limit on AI self-improvement",
+      "category": "labs",
+      "summary_cs": [
+        "Anthropic spouští pilotní program zavedení bezpečnostních limitů pro rychlost autokorekce a vylepšování modelů.",
+        "Cílem je zamezit nekontrolovanému zrychlení vývoje v momentě, kdy AI začne navrhovat vlastní architektury.",
+        "Firma se snaží vytvořit standardy pro bezpečný výzkum v oblasti autonomního zlepšování algoritmů."
+      ],
+      "why_matters": "První praktický pokus o nastavení brzdy u modelů, které se samy dokáží programovat a zrychlovat.",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "source": "Anthropic News"
+    },
+    {
+      "rank": 12,
+      "title_cs": "Jak Y Combinator transformoval svůj investiční model pro AI éru",
+      "title_orig": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "category": "business",
+      "summary_cs": [
+        "Partner YC Jared Friedman popisuje radikální proměnu akcelerátoru zaměřenou na firmy stavějící AI agenty.",
+        "Startupům dnes k dosažení tržeb 2 miliony dolarů během programu pomáhá plné zapojení AI kódování.",
+        "Hlavním investičním trendem se stává stavění softwaru pro autonomní agenty místo pro lidské uživatele."
+      ],
+      "why_matters": "Klíčový vhled do změn startupového prostředí a nových investičních priorit ve světě AI.",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+      "source": "Latent Space"
+    },
+    {
+      "rank": 13,
+      "title_cs": "Automated Red-Teaming podle bezpečnostních pravidel přes rámec PARF",
+      "title_orig": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+      "category": "tools",
+      "summary_cs": [
+        "Nový koncept PARF automatizuje proces testování zranitelnosti LLM přímo z definovaných firemních pravidel.",
+        "Rámec propojuje bezpečnostní směrnice s automatickým generováním útoků a vyhodnocováním odpovědí.",
+        "Umožňuje systematické a srovnatelné testování odolnosti modelů napříč různými oblastmi rizika."
+      ],
+      "why_matters": "Nástroj zjednodušující firmám automatické prověřování bezpečnosti nasazených AI modelů podle vlastních pravidel.",
+      "url": "https://arxiv.org/abs/2612.39937",
+      "source": "ArXiv cs.AI"
+    },
+    {
+      "rank": 14,
+      "title_cs": "Agentické řízení robotů Microduck v simulátoru Isaac Sim",
+      "title_orig": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "category": "tools",
+      "summary_cs": [
+        "Projekt staví můstek mezi přirozeným jazykem a fyzickým řízením malých robotů přes platformu Jetson Orin Nano.",
+        "Systém přetváří slovní příkazy na konkrétní trajektorie a akce v prostředí Nvidia Isaac Sim.",
+        "Návod ukazuje dostupný postup pro nasazení agentického řízení přímo na okrajových zařízeních."
+      ],
+      "why_matters": "Praktické propojení jazykových modelů s reálným robotickým hardwarovým vybavením.",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "rank": 15,
+      "title_cs": "Syndrom budoucnosti z AI způsobuje lidem psychické vyčerpání",
+      "title_orig": "AI is giving people an extreme case of future shock",
+      "category": "wildcard",
+      "summary_cs": [
+        "Článek popisuje rosnoucí fenomén psychosomatického vyčerpání z neustálého a zrychlujícího se tempa AI inovací.",
+        "Historici a odborníci ukazují příklady, kdy autonomní agenti organizují tisícové akce bez zásahu lidí.",
+        "Rozmáhá se pocit neschopnosti vstřebat změny, což ovlivňuje pracovní i osobní život znalostních pracovníků."
+      ],
+      "why_matters": "Pohled na lidskou stránku a psychologický dopad extrémně rychlého technologického pokroku.",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review"
+    }
+  ]
+}
