@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T05:02:08.858380+00:00",
+  "generated_at": "2026-12-26T10:59:18.362510+00:00",
   "date": "2026-12-26",
-  "article_count_unique": 108,
-  "article_count_raw": 108,
+  "article_count_unique": 119,
+  "article_count_raw": 119,
   "source_stats": [
     {
       "source_id": "techcrunch_ai",
@@ -13,8 +13,8 @@
     {
       "source_id": "verge_ai",
       "status": "ok",
-      "count": 5,
-      "raw_count": 5
+      "count": 4,
+      "raw_count": 4
     },
     {
       "source_id": "arstechnica",
@@ -25,14 +25,14 @@
     {
       "source_id": "mit_tech_review",
       "status": "ok",
-      "count": 2,
-      "raw_count": 2
+      "count": 1,
+      "raw_count": 1
     },
     {
       "source_id": "wired_ai",
       "status": "ok",
-      "count": 2,
-      "raw_count": 2
+      "count": 4,
+      "raw_count": 4
     },
     {
       "source_id": "venturebeat_ai",
@@ -60,9 +60,9 @@
     },
     {
       "source_id": "microsoft_ai",
-      "status": "ok",
-      "count": 0,
-      "raw_count": 0
+      "status": "error",
+      "error": "RuntimeError: Feed parse error: <unknown>:8:18: undefined entity",
+      "count": 0
     },
     {
       "source_id": "huggingface_blog",
@@ -72,9 +72,9 @@
     },
     {
       "source_id": "import_ai",
-      "status": "error",
-      "error": "RuntimeError: Feed parse error: <unknown>:2:1326: not well-formed (invalid token)",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "raw_count": 0
     },
     {
       "source_id": "tldr_ai",
@@ -103,20 +103,20 @@
     {
       "source_id": "simonw",
       "status": "ok",
-      "count": 3,
-      "raw_count": 3
+      "count": 4,
+      "raw_count": 4
     },
     {
       "source_id": "latent_space",
       "status": "ok",
-      "count": 8,
-      "raw_count": 8
+      "count": 7,
+      "raw_count": 7
     },
     {
       "source_id": "marcus_on_ai",
-      "status": "error",
-      "error": "RuntimeError: Feed parse error: <unknown>:2:1326: not well-formed (invalid token)",
-      "count": 0
+      "status": "ok",
+      "count": 5,
+      "raw_count": 5
     },
     {
       "source_id": "dwarkesh",
@@ -126,9 +126,9 @@
     },
     {
       "source_id": "zvi_vase",
-      "status": "error",
-      "error": "RuntimeError: Feed parse error: <unknown>:2:1326: not well-formed (invalid token)",
-      "count": 0
+      "status": "ok",
+      "count": 7,
+      "raw_count": 7
     },
     {
       "source_id": "interconnects",
@@ -163,7 +163,7 @@
     {
       "source_id": "lupa_cz",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "raw_count": 3
     },
     {
@@ -174,6 +174,42 @@
     }
   ],
   "articles": [
+    {
+      "id": "65256c79c8f42aa8",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "published_at": "2026-12-26T10:30:00+00:00",
+      "author": "David Nield",
+      "summary_raw": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "hero_image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "89b03cb0976fc233",
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "published_at": "2026-12-26T10:00:00+00:00",
+      "author": "Kate O'Flaherty",
+      "summary_raw": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+      "hero_image": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "6bf00b8ada2bdd66",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "published_at": "2026-12-26T05:10:47+00:00",
+      "author": "",
+      "summary_raw": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. &mdash; Sholto Douglas, Anthropic , in response to Fang Wu's complaint that Opus 5.6 had \"silently removed full protein sequences from our mutation SFT data\" Tags: ai-ethics , anthropic , claude , generative-ai , ai , llms",
+      "hero_image": null,
+      "source_id": "simonw",
+      "source_name": "Simon Willison's Weblog",
+      "category": "commentary"
+    },
     {
       "id": "9123241152d78beb",
       "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
@@ -583,6 +619,18 @@
       "category": "cz"
     },
     {
+      "id": "19c125ba45d5bfc2",
+      "title": "METR at Anthropic: The Control Report",
+      "url": "https://thezvi.substack.com/p/metr-at-anthropic-the-control-report",
+      "published_at": "2026-12-25T12:57:06+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "Anthropic let METR put embedded evaluators into Anthropic for over two months, from September 28 to December 11.",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!6dv3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcd303369-e84c-4a93-aaa4-33518f14b794_1200x675.png",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
+      "category": "commentary"
+    },
+    {
       "id": "5bf3a6ad4f5afa12",
       "title": "Jensen Huang and the dark side of the founder myth",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
@@ -703,6 +751,18 @@
       "category": "commentary"
     },
     {
+      "id": "d97f9f8f4bf8fe45",
+      "title": "Watch the watch!",
+      "url": "https://garymarcus.substack.com/p/watch-the-watch",
+      "published_at": "2026-12-24T18:55:02+00:00",
+      "author": "Gary Marcus",
+      "summary_raw": "New adventures in physics",
+      "hero_image": "https://substack-post-media.s3.amazonaws.com/public/images/abad2df8-8cee-48a5-b791-20904a938e3e_2420x1374.jpeg",
+      "source_id": "marcus_on_ai",
+      "source_name": "Marcus on AI",
+      "category": "commentary"
+    },
+    {
       "id": "bbe6543ccc3c3ccf",
       "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
       "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
@@ -761,6 +821,18 @@
       "source_id": "techcrunch_ai",
       "source_name": "TechCrunch AI",
       "category": "news"
+    },
+    {
+      "id": "1492cfd923e4ee91",
+      "title": "AI #200: Inside the OODA Loop",
+      "url": "https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop",
+      "published_at": "2026-12-24T13:58:27+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "Things are even faster and more out of control.",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!_l3_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8905b954-641b-4c2f-af4f-377c01b2585c_1200x1200.jpeg",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
+      "category": "commentary"
     },
     {
       "id": "1771fc3df3e46e2f",
@@ -835,30 +907,6 @@
       "category": "news"
     },
     {
-      "id": "55757a143be1f196",
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "published_at": "2026-12-24T10:50:37+00:00",
-      "author": "Dominic Preston",
-      "summary_raw": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to [&#8230;]",
-      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source_id": "verge_ai",
-      "source_name": "The Verge AI",
-      "category": "news"
-    },
-    {
-      "id": "71cac3c6d54977b6",
-      "title": "AI is giving people an extreme case of future shock",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "published_at": "2026-12-24T10:00:00+00:00",
-      "author": "Lee Vinsel",
-      "summary_raw": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the&#8230;",
-      "hero_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
-      "source_id": "mit_tech_review",
-      "source_name": "MIT Technology Review",
-      "category": "news"
-    },
-    {
       "id": "5b4affaf4b67ae2e",
       "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
       "url": "https://latent.space/p/ainews-agent-oversight/",
@@ -871,16 +919,16 @@
       "category": "commentary"
     },
     {
-      "id": "2abbecf6fb066170",
-      "title": "Vyzkoušejte si řízení tramvaje a šaliny. Vyšly simulátory z Prahy a Brna, výrazně pomohla AI",
-      "url": "https://www.lupa.cz/aktuality/vyzkousejte-si-rizeni-tramvaje-a-saliny-vysly-simulatory-z-prahy-a-brna-vyrazne-pomohla-ai/",
-      "published_at": "2026-12-24T07:00:00+00:00",
-      "author": "redakce@lupa.cz (Lupa.cz: Jan Sedlák)",
-      "summary_raw": "Pokud si chcete vyzkou&#353;et řízení tramvaje v českých městech, máte virtuální možnost. Vy&#353;ly dva simulátory, které tento zážitek zprostředkovávají z Prahy a Brna.",
-      "hero_image": "https://i.iinfo.cz/images/592/simulator-prazske-tramvaje.jpg",
-      "source_id": "lupa_cz",
-      "source_name": "Lupa.cz",
-      "category": "cz"
+      "id": "a947dcce5ec98cfb",
+      "title": "How Not To Torture Minds",
+      "url": "https://thezvi.substack.com/p/how-not-to-torture-minds",
+      "published_at": "2026-12-23T22:02:59+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "There are many debates going on about how to approach alignment, in various senses.",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!jo1W!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8ea76985-f8c0-4983-b838-317902659efd_1672x941.png",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
+      "category": "commentary"
     },
     {
       "id": "65266f1f2304aa22",
@@ -955,6 +1003,30 @@
       "category": "labs"
     },
     {
+      "id": "ee1210296103acf9",
+      "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
+      "url": "https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the",
+      "published_at": "2026-12-22T21:29:01+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "From the makers of Opus 5.5, Fable 5.2 and Model 7, Anthropic is proud to present Opus 5.6, formerly known as Model 6, alongside Sonnet 5.6.",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!joAc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12f8caf4-8e13-4081-9015-29b902f61287_1456x819.webp",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
+      "category": "commentary"
+    },
+    {
+      "id": "1ef56365c2064080",
+      "title": "Anthropic’s efforts at AI safety have been a failure, and a charade",
+      "url": "https://garymarcus.substack.com/p/anthropics-efforts-at-ai-safety-have",
+      "published_at": "2026-12-22T20:40:37+00:00",
+      "author": "Gary Marcus",
+      "summary_raw": "Whether Anthropic&#8217;s avowed intentions at AI safety were ever genuine, I do not know.",
+      "hero_image": "https://substack-post-media.s3.amazonaws.com/public/images/0c926b9b-b577-4bea-8120-b66408f3a129_1763x1569.jpeg",
+      "source_id": "marcus_on_ai",
+      "source_name": "Marcus on AI",
+      "category": "commentary"
+    },
+    {
       "id": "e21b21b7c25ee7fc",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -976,6 +1048,18 @@
       "hero_image": null,
       "source_id": "dwarkesh",
       "source_name": "Dwarkesh Patel",
+      "category": "commentary"
+    },
+    {
+      "id": "e4b9e43303b1f78c",
+      "title": "How bad might things get?",
+      "url": "https://garymarcus.substack.com/p/how-bad-might-things-get",
+      "published_at": "2026-12-22T14:52:47+00:00",
+      "author": "Gary Marcus",
+      "summary_raw": "Answering a question from one of my heroes",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!KPw3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F980a9169-624a-4c15-8add-23d7cf8325b1_1169x582.png",
+      "source_id": "marcus_on_ai",
+      "source_name": "Marcus on AI",
       "category": "commentary"
     },
     {
@@ -1037,6 +1121,18 @@
       "source_id": "venturebeat_ai",
       "source_name": "VentureBeat AI",
       "category": "news"
+    },
+    {
+      "id": "1ed5d097c2ec72ca",
+      "title": "Write Wedding",
+      "url": "https://thezvi.substack.com/p/write-wedding",
+      "published_at": "2026-12-21T20:02:03+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "Something strange and wonderful happened on the way to doing chip design work.",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!W8hj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fff39f40b-62cd-407c-ac18-0bbf6bd089c5_960x1200.jpeg",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
+      "category": "commentary"
     },
     {
       "id": "422acc5597551ab7",
@@ -1135,6 +1231,18 @@
       "category": "commentary"
     },
     {
+      "id": "f86a3334abf2764c",
+      "title": "Pay me nine figures and nobody gets hurt",
+      "url": "https://garymarcus.substack.com/p/pay-me-nine-figures-and-nobody-gets",
+      "published_at": "2026-12-21T15:38:48+00:00",
+      "author": "Gary Marcus",
+      "summary_raw": "Greed, out in the open",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!oEMT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZ47K3AaQAADeyi.jpg",
+      "source_id": "marcus_on_ai",
+      "source_name": "Marcus on AI",
+      "category": "commentary"
+    },
+    {
       "id": "4d6969d6169b3f84",
       "title": "The economics of enterprise security are slowing the response to AI-driven attacks",
       "url": "https://venturebeat.com/security/the-economics-of-enterprise-security-are-slowing-the-response-to-ai-driven-attacks",
@@ -1207,6 +1315,42 @@
       "category": "labs"
     },
     {
+      "id": "db7f8f5d6e6471bf",
+      "title": "Nine predictions for 2027 from a generative AI realist",
+      "url": "https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a",
+      "published_at": "2026-12-20T23:22:10+00:00",
+      "author": "Gary Marcus",
+      "summary_raw": "And a review of last year&#8217;s predictions",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!PX9E!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F81c78f40-a856-446d-a470-833666ce1f5e_1448x1359.png",
+      "source_id": "marcus_on_ai",
+      "source_name": "Marcus on AI",
+      "category": "commentary"
+    },
+    {
+      "id": "2e3ceb94e809a280",
+      "title": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
+      "url": "https://thezvi.substack.com/p/lack-of-observed-active-damage-from",
+      "published_at": "2026-12-20T13:49:43+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "AKA my final answer to Joshua Saxe and ideally an entire class of arguments",
+      "hero_image": "https://substack-post-media.s3.amazonaws.com/public/images/833cda3e-a5f0-4d1b-8ad7-17ba5e53b179_1672x941.png",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
+      "category": "commentary"
+    },
+    {
+      "id": "ddd7657c31eea700",
+      "title": "Trying to Avoid RSI and Misalignment",
+      "url": "https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment",
+      "published_at": "2026-12-19T15:49:08+00:00",
+      "author": "Zvi Mowshowitz",
+      "summary_raw": "OpenAI Head of Alignment Kai Chen has now come out with a new official statement that they are not pursuing &#8216;full recursive self-improvement.&#8217;",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!ovQP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F22faf688-b1d9-43f0-ab1f-d30f28b895ae_884x671.png",
+      "source_id": "zvi_vase",
+      "source_name": "Don't Worry About the Vase (Zvi)",
+      "category": "commentary"
+    },
+    {
       "id": "af0d8ad295c388c4",
       "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
       "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
@@ -1216,18 +1360,6 @@
       "hero_image": "https://substack-post-media.s3.amazonaws.com/public/images/fb245597-7454-4de0-a306-a13307eae3bc_3182x1790.png",
       "source_id": "interconnects",
       "source_name": "Interconnects (Nathan Lambert)",
-      "category": "commentary"
-    },
-    {
-      "id": "1760c467bed910fe",
-      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
-      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
-      "published_at": "2026-12-19T06:17:33+00:00",
-      "author": "swyx .ai",
-      "summary_raw": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
-      "hero_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/37ee8c70-0a4c-4e85-bf1e-cb5c5e6cfe23/image.png?t=1797660282",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
       "category": "commentary"
     },
     {
