@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T05:02:06.310610+00:00",
+  "generated_at": "2026-12-27T11:10:34.402119+00:00",
   "date": "2026-12-27",
-  "article_count_unique": 65,
-  "article_count_raw": 65,
+  "article_count_unique": 63,
+  "article_count_raw": 63,
   "source_stats": [
     {
       "source_id": "techcrunch_ai",
@@ -19,20 +19,20 @@
     {
       "source_id": "arstechnica",
       "status": "ok",
-      "count": 1,
-      "raw_count": 1
+      "count": 0,
+      "raw_count": 0
     },
     {
       "source_id": "mit_tech_review",
       "status": "ok",
-      "count": 1,
-      "raw_count": 1
+      "count": 0,
+      "raw_count": 0
     },
     {
       "source_id": "wired_ai",
       "status": "ok",
-      "count": 2,
-      "raw_count": 2
+      "count": 4,
+      "raw_count": 4
     },
     {
       "source_id": "venturebeat_ai",
@@ -103,8 +103,8 @@
     {
       "source_id": "simonw",
       "status": "ok",
-      "count": 4,
-      "raw_count": 4
+      "count": 3,
+      "raw_count": 3
     },
     {
       "source_id": "latent_space",
@@ -163,8 +163,8 @@
     {
       "source_id": "lupa_cz",
       "status": "ok",
-      "count": 1,
-      "raw_count": 3
+      "count": 0,
+      "raw_count": 1
     },
     {
       "source_id": "czechcrunch",
@@ -174,6 +174,42 @@
     }
   ],
   "articles": [
+    {
+      "id": "5d7f64c8ca83fe38",
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "published_at": "2026-12-27T11:00:00+00:00",
+      "author": "Paresh Dave",
+      "summary_raw": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+      "hero_image": "https://media.wired.com/photos/6b230a3cc79e9882e33746d1/master/pass/Home%20Factory%20final.jpg",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "42c5200b147c40a2",
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "published_at": "2026-12-27T10:30:00+00:00",
+      "author": "Reece Rogers",
+      "summary_raw": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+      "hero_image": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "d458b0e41032568e",
+      "title": "AI hvězdě, která předběhla i ChatGPT, se svěřovaly miliony lidí. Jejich intimní chaty skončily v dražbě",
+      "url": "https://cc.cz/ai-hvezde-ktera-predbehla-i-chatgpt-se-sverovaly-miliony-lidi-jejich-intimni-chaty-skoncily-v-drazbe/",
+      "published_at": "2026-12-27T06:10:36+00:00",
+      "author": "Michaela Prešinská",
+      "summary_raw": "Startup bývalých výzkumníků Googlu se pyšnil miliardovou hodnotou. Přesto skončil v insolvenci a účty jeho uživatelů i s chaty se prodaly v dražbě. Článek AI hvězdě, která předběhla i ChatGPT, se svěřovaly miliony lidí. Jejich intimní chaty skončily v dražbě se nejdříve objevil na CzechCrunch .",
+      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/character-ai-final-815x509.jpg",
+      "source_id": "czechcrunch",
+      "source_name": "CzechCrunch",
+      "category": "cz"
+    },
     {
       "id": "ea0fd6c5bf4cc5ba",
       "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
@@ -283,18 +319,6 @@
       "category": "commentary"
     },
     {
-      "id": "098d77f782436ac7",
-      "title": "Čtvrtina dětí se raději svěří AI než člověku. Známí čeští moderátoři ukazují, jak s nimi doma mluvit",
-      "url": "https://cc.cz/ctvrtina-deti-se-radeji-sveri-ai-nez-cloveku-znami-cesti-moderatori-ukazuji-jak-s-nimi-doma-mluvit/",
-      "published_at": "2026-12-25T13:34:40+00:00",
-      "author": "Marta Plecitá",
-      "summary_raw": "Organizace Nevypusť duši spojuje známé moderátory s odborníky. A nabízí praktický návod, jak s dětmi mluvit o tom, co je trápí. Článek Čtvrtina dětí se raději svěří AI než člověku. Známí čeští moderátoři ukazují, jak s nimi doma mluvit se nejdříve objevil na CzechCrunch .",
-      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/psenicova-x3-815x509.jpg",
-      "source_id": "czechcrunch",
-      "source_name": "CzechCrunch",
-      "category": "cz"
-    },
-    {
       "id": "5bf3a6ad4f5afa12",
       "title": "Jensen Huang and the dark side of the founder myth",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
@@ -317,54 +341,6 @@
       "source_id": "simonw",
       "source_name": "Simon Willison's Weblog",
       "category": "commentary"
-    },
-    {
-      "id": "e5ee7ee05131ff66",
-      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-      "published_at": "2026-12-25T11:00:28+00:00",
-      "author": "Aakash Gautam, The Converstation",
-      "summary_raw": "This holiday season, give the gift of repairability.",
-      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
-      "source_id": "arstechnica",
-      "source_name": "Ars Technica",
-      "category": "news"
-    },
-    {
-      "id": "ae53b3f929c4017a",
-      "title": "Tiny trackers are unlocking the lives of insects",
-      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-      "published_at": "2026-12-25T10:00:00+00:00",
-      "author": "Carrie Arnold",
-      "summary_raw": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,&#8230;",
-      "hero_image": null,
-      "source_id": "mit_tech_review",
-      "source_name": "MIT Technology Review",
-      "category": "news"
-    },
-    {
-      "id": "2a8e7a33aea805e4",
-      "title": "datasette-sparklines 0.1",
-      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
-      "published_at": "2026-12-25T08:57:27+00:00",
-      "author": "",
-      "summary_raw": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
-      "hero_image": "https://static.simonwillison.net/static/2026/datasette-sparklines.webp",
-      "source_id": "simonw",
-      "source_name": "Simon Willison's Weblog",
-      "category": "commentary"
-    },
-    {
-      "id": "80960e0d4cacc626",
-      "title": "Rusko zavádí limity na internet, zakladatel dělá pořádek v Googlu, EU má nové AI modely a prý ji vedou poloidioti",
-      "url": "https://www.lupa.cz/clanky/rusko-zavadi-limity-na-internet-zakladatel-dela-poradek-v-googlu-eu-ma-nove-ai-modely-a-pry-ji-vedou-poloidioti/",
-      "published_at": "2026-12-25T05:30:00+00:00",
-      "author": "redakce@lupa.cz (Lupa.cz: Jan Sedlák)",
-      "summary_raw": "Nové AI modely od Anthropicu, Googlu a Mistralu. Proton spouští překladač. Google omezí anonymní vyhledávání. Zprávy z technologií, každý pátek na Lupě.",
-      "hero_image": "https://i.iinfo.cz/images/325/rusko-a-internet.jpg",
-      "source_id": "lupa_cz",
-      "source_name": "Lupa.cz",
-      "category": "cz"
     },
     {
       "id": "839be6c4dba264ec",
