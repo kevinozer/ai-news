@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T05:02:08.409031+00:00",
+  "generated_at": "2026-12-29T12:31:56.984282+00:00",
   "date": "2026-12-29",
-  "article_count_unique": 64,
-  "article_count_raw": 64,
+  "article_count_unique": 68,
+  "article_count_raw": 68,
   "source_stats": [
     {
       "source_id": "techcrunch_ai",
@@ -13,20 +13,20 @@
     {
       "source_id": "verge_ai",
       "status": "ok",
-      "count": 4,
-      "raw_count": 4
+      "count": 5,
+      "raw_count": 5
     },
     {
       "source_id": "arstechnica",
       "status": "ok",
-      "count": 7,
-      "raw_count": 7
+      "count": 8,
+      "raw_count": 8
     },
     {
       "source_id": "mit_tech_review",
       "status": "ok",
-      "count": 2,
-      "raw_count": 2
+      "count": 4,
+      "raw_count": 4
     },
     {
       "source_id": "wired_ai",
@@ -43,8 +43,8 @@
     {
       "source_id": "openai_blog",
       "status": "ok",
-      "count": 4,
-      "raw_count": 4
+      "count": 3,
+      "raw_count": 3
     },
     {
       "source_id": "anthropic_news",
@@ -60,9 +60,9 @@
     },
     {
       "source_id": "microsoft_ai",
-      "status": "ok",
-      "count": 0,
-      "raw_count": 0
+      "status": "error",
+      "error": "RuntimeError: Feed parse error: <unknown>:8:18: undefined entity",
+      "count": 0
     },
     {
       "source_id": "huggingface_blog",
@@ -103,14 +103,14 @@
     {
       "source_id": "simonw",
       "status": "ok",
-      "count": 3,
-      "raw_count": 3
+      "count": 0,
+      "raw_count": 0
     },
     {
       "source_id": "latent_space",
       "status": "ok",
-      "count": 6,
-      "raw_count": 6
+      "count": 7,
+      "raw_count": 7
     },
     {
       "source_id": "marcus_on_ai",
@@ -163,17 +163,137 @@
     {
       "source_id": "lupa_cz",
       "status": "ok",
-      "count": 0,
-      "raw_count": 8
+      "count": 2,
+      "raw_count": 10
     },
     {
       "source_id": "czechcrunch",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "raw_count": 10
     }
   ],
   "articles": [
+    {
+      "id": "bc0a8a83e34aab6b",
+      "title": "Film Technica: Our top picks for the best films of 2026",
+      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+      "published_at": "2026-12-29T12:00:15+00:00",
+      "author": "Jennifer Ouellette",
+      "summary_raw": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-1152x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "56a0594d7c38b58e",
+      "title": "Mířit s umělou inteligencí na cíle po světě stojí pakatel, říká Microsoft. Výzkumníci objevili konverzace útočníků s AI",
+      "url": "https://www.lupa.cz/aktuality/mirit-s-umelou-inteligenci-na-cile-po-svete-stoji-pakatel-rika-microsoft-vyzkumnici-objevili-konverzace-utocniku-s-ai/",
+      "published_at": "2026-12-29T11:57:25+00:00",
+      "author": "redakce@lupa.cz (Lupa.cz: Iva Brejlová)",
+      "summary_raw": "Zamíření na 25 finančních institucí po celém světě, 17 tisíc dotazů pro umělou inteligenci a využití téměř 1,6 milionu tokenů, tedy krátkých úseků textu &#8211; tak vypadal útok hackerů s AI, k němuž objevili podrobnosti experti Microsoftu. Celkové náklady za v&#353;e vý&#353;e zmíněné jsou odhadem 30 dolarů, uvádí studie firmy.",
+      "hero_image": "https://i.iinfo.cz/images/66/kyberutok-hacker-kradez-internet-pocitac-utocnik-kyber.jpg",
+      "source_id": "lupa_cz",
+      "source_name": "Lupa.cz",
+      "category": "cz"
+    },
+    {
+      "id": "b64314498c47749f",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "published_at": "2026-12-29T11:11:29+00:00",
+      "author": "Jess Weatherbed",
+      "summary_raw": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and [&#8230;]",
+      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source_id": "verge_ai",
+      "source_name": "The Verge AI",
+      "category": "news"
+    },
+    {
+      "id": "712c71fa509753e4",
+      "title": "Get Ready for AI in Your Brain",
+      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "published_at": "2026-12-29T11:00:00+00:00",
+      "author": "Emily Mullin",
+      "summary_raw": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+      "hero_image": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "1dde9c1f1408b49f",
+      "title": "How will we know when we’ve found life beyond Earth?",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "published_at": "2026-12-29T10:00:00+00:00",
+      "author": "Michael Marshall",
+      "summary_raw": "MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a&#8230;",
+      "hero_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/1-PIA26368-Perseverance_Finds_a_Rock_with_Leopard_Spots.jpg?w=840",
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "f06fd3512941cdb1",
+      "title": "Four predictions for cybersecurity in 2027",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "published_at": "2026-12-29T10:00:00+00:00",
+      "author": "Matthew King",
+      "summary_raw": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,&#8230;",
+      "hero_image": null,
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "e726f9c587cb611c",
+      "title": "The Worst Hacks of 2026",
+      "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+      "published_at": "2026-12-29T10:00:00+00:00",
+      "author": "Lily Hay Newman, Matt Burgess",
+      "summary_raw": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+      "hero_image": "https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "2eb923f5fb2318f2",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "url": "https://latent.space/p/ainews-declaude/",
+      "published_at": "2026-12-29T06:27:20+00:00",
+      "author": "swyx .ai",
+      "summary_raw": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
+      "hero_image": null,
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "category": "commentary"
+    },
+    {
+      "id": "545fcda40a4f6940",
+      "title": "Lékaři jsou extrémně dobře placené sekretářky. Tomáš Šebek investuje do AI, která doktory zbaví byrokracie",
+      "url": "https://cc.cz/lekari-jsou-extremne-dobre-placene-sekretarky-proto-tomas-sebek-investuje-do-ai-ktera-ma-doktory-zbavit-byrokracie/",
+      "published_at": "2026-12-29T05:50:33+00:00",
+      "author": "Luboš Kreč",
+      "summary_raw": "Chirurg Tomáš Šebek v podcastu Money Maker popsal, jak umělá inteligence mění práci lékařů a proč sám investuje do automatizace. Článek Lékaři jsou extrémně dobře placené sekretářky. Tomáš Šebek investuje do AI, která doktory zbaví byrokracie se nejdříve objevil na CzechCrunch .",
+      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/sebek-09-815x509.jpg",
+      "source_id": "czechcrunch",
+      "source_name": "CzechCrunch",
+      "category": "cz"
+    },
+    {
+      "id": "5455c10a31603c01",
+      "title": "Startupový rok 2026 v Česku: Kde umělá inteligence pohřbívala poslední naděje, a koho nese k miliardám?",
+      "url": "https://www.lupa.cz/clanky/startupovy-rok-2026-v-cesku-kde-umela-inteligence-pohrbivala-posledni-nadeje-a-koho-nese-k-miliardam/",
+      "published_at": "2026-12-29T05:30:00+00:00",
+      "author": "redakce@lupa.cz (Lupa.cz: Iva Brejlová)",
+      "summary_raw": "Umělá inteligence řádí ve startupech a scéna znovu řeší otázku, zda pro ni Česko a Evropa dokážou vytvořit dost dobré podmínky na to, aby její aktéři neutíkali. Co nejdůležitějšího se stalo ve startupovém ekosystému v roce 2026?",
+      "hero_image": "https://i.iinfo.cz/images/242/startupy-v-roce-2026.jpg",
+      "source_id": "lupa_cz",
+      "source_name": "Lupa.cz",
+      "category": "cz"
+    },
     {
       "id": "5bf6598def6bfb88",
       "title": "An attacker’s AI agent called stolen-password testing unauthorized, then approved hacking Microsoft Exchange under its own rules",
@@ -487,66 +607,6 @@
       "category": "labs"
     },
     {
-      "id": "e6177e30990a3aac",
-      "title": "Publishing Git repos with a static site generator",
-      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-      "published_at": "2026-12-27T12:25:25+00:00",
-      "author": "",
-      "summary_raw": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
-      "hero_image": null,
-      "source_id": "simonw",
-      "source_name": "Simon Willison's Weblog",
-      "category": "commentary"
-    },
-    {
-      "id": "8efd78ccd7a718e5",
-      "title": "Endings and Beginnings",
-      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-      "published_at": "2026-12-27T11:54:04+00:00",
-      "author": "",
-      "summary_raw": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it’s Python, Rust or JavaScript, all of them will be affected. [...] The fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one. And we won it. Now our view has to shift to a dramatically different environment where large language models are trained on information in the open, but the doors are being closed behind the companies that came first. Many of our communities see this change as a threat to their existence, and they are not wrong about the risks. But much of what is happening is also aligned with the values we fought for in the first place. And precisely because there are moral challenges and because we might see a complete reconfiguration of labor I wish many of the people who are currently opting out of that conversation were part of it. Tags: armin-ronacher , open-source , ai , generative-ai , llms , coding-agents",
-      "hero_image": null,
-      "source_id": "simonw",
-      "source_name": "Simon Willison's Weblog",
-      "category": "commentary"
-    },
-    {
-      "id": "5d7f64c8ca83fe38",
-      "title": "Vibe Printing Is the Future of Manufacturing",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-      "published_at": "2026-12-27T11:00:00+00:00",
-      "author": "Paresh Dave",
-      "summary_raw": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
-      "hero_image": "https://media.wired.com/photos/6b230a3cc79e9882e33746d1/master/pass/Home%20Factory%20final.jpg",
-      "source_id": "wired_ai",
-      "source_name": "Wired AI",
-      "category": "news"
-    },
-    {
-      "id": "42c5200b147c40a2",
-      "title": "It’s Official. I’m a Widget Guy Now",
-      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-      "published_at": "2026-12-27T10:30:00+00:00",
-      "author": "Reece Rogers",
-      "summary_raw": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
-      "hero_image": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg",
-      "source_id": "wired_ai",
-      "source_name": "Wired AI",
-      "category": "news"
-    },
-    {
-      "id": "069d35aeb95a7f50",
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-      "published_at": "2026-12-27T10:05:56+00:00",
-      "author": "",
-      "summary_raw": "My comment on You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival &mdash; Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review the resulting work a few minutes later. Tags: technical-debt , hacker-news , coding-agents",
-      "hero_image": null,
-      "source_id": "simonw",
-      "source_name": "Simon Willison's Weblog",
-      "category": "commentary"
-    },
-    {
       "id": "ea0fd6c5bf4cc5ba",
       "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
       "url": "https://latent.space/p/goodfire-2/",
@@ -688,18 +748,6 @@
       "hero_image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
       "source_id": "deepmind_blog",
       "source_name": "Google DeepMind Blog",
-      "category": "labs"
-    },
-    {
-      "id": "5757d323e1fd793d",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "published_at": "2026-12-22T12:00:00+00:00",
-      "author": "",
-      "summary_raw": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "hero_image": null,
-      "source_id": "openai_blog",
-      "source_name": "OpenAI Blog",
       "category": "labs"
     },
     {
