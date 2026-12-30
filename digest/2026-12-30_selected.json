@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-30",
+  "articles": [
+    {
+      "rank": 1,
+      "title_cs": "Útok na cloudové prostředí Googlu: Hackeři ukradli zdrojový kód modelů Gemini 4",
+      "title_orig": "An attacker copied Gemini 4 code from a Google test environment. Here are 3 security checks for yours.",
+      "category": "labs",
+      "summary_cs": [
+        "Útočníci vnikli během vánočních svátků do izolovaného cloudového prostředí Googlu a zcizili zdrojový kód chystaných AI modelů.",
+        "Únik se týká variant Gemini 4 Hydrogen a Carbon, pričemž Google ujišťuje, že k úniku osobních dat uživatelů nedošlo.",
+        "Společnost zatím neupřesnila, zda incident zahrnoval i samotné váhy modelů, ale vydala doporučení pro zabezpečení vývojových prostředí."
+      ],
+      "why_matters": "Únik kódu vlajkového modelu jednoho z AI lídrů ukazuje zranitelnost vývojových prostředí i u technologických gigantů.",
+      "url": "https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours",
+      "source": "VentureBeat AI"
+    },
+    {
+      "rank": 2,
+      "title_cs": "Úroveň skandálu v Anthropicu: Vývojáři houfně odinstalovávají Claude kvůli skrytému monitorování",
+      "title_orig": "Anthropic removes Claude feature that silently scanned your devices",
+      "category": "tools",
+      "summary_cs": [
+        "Společnost Anthropic narychlo odstranila z desktopové aplikace Claude skrytý modul Umber Finch po ostré kritice vývojářské komunity.",
+        "Tento modul bez vědomí uživatelů skenoval informace o zařízení a lokálním prostředí, což komunitu vedlo k označení aplikace za spyware.",
+        "Incident způsobil prudký pokles důvěry vývojářů vůči Anthropicu, a to i přes rekordní tržní odhad hodnoty firmy."
+      ],
+      "why_matters": "Netransparentní sběr dat v populárním AI nástroji ohrožuje důvěru klíčové komunity vývojářů.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 3,
+      "title_cs": "Náklady na útoky pomocí AI prudce klesají: Zasažení 25 bank stála útočníky jen 30 dolarů",
+      "title_orig": "Mířit s umělou inteligencí na cíle po světě stojí pakatel, říká Microsoft. Výzkumníci objevili konverzace útočníků s AI",
+      "category": "news",
+      "summary_cs": [
+        "Analýza Microsoftu odhalila reakce útočníků, kteří s využitím generativní AI zacílili na 25 globálních finančních institucí.",
+        "Rozsáhlá operace čítající tisíce dotazů a miliony tokenů vyšla v přepočtu na pouhých 30 dolarů za spotřebovaný výkon AI.",
+        "Zjištění potvrzuje radikální asymetrii moderní kyberbezpečnosti, kde efektivní útoky vyžadují minimální finanční investice."
+      ],
+      "why_matters": "Prudký pokles nákladů na AI útoky znamená výrazné zvýšení hrozeb pro české firmy a instituce.",
+      "url": "https://www.lupa.cz/aktuality/mirit-s-umelou-inteligenci-na-cile-po-svete-stoji-pakatel-rika-microsoft-vyzkumnici-objevili-konverzace-utocniku-s-ai/",
+      "source": "Lupa.cz"
+    },
+    {
+      "rank": 4,
+      "title_cs": "Prieskum potvrzuje bezpečnostní rizika: 78 % firemních AI agentů může jednat bez schválení člověkem",
+      "title_orig": "78% of respondents with AI agents in production say at least one can take a sensitive action without human approval",
+      "category": "business",
+      "summary_cs": [
+        "Průzkum mezi firmami nasazujícími AI v ostrém provozu ukázal, že většina agentů má oprávnění provádět citlivé operace autonomně.",
+        "Mezi tyto akce patří odesílání externích zpráv, změny uživatelských práv nebo úpravy systémových konfigurací bez lidského dohledu.",
+        "Bezpečnostní experti varují před chybějícími pojistkami v architektuře firemních autonomních systémů."
+      ],
+      "why_matters": "Překotné nasazování autonomních agentů bez kontroly vytváří pro podniky masivní bezpečnostní i právní rizika.",
+      "url": "https://venturebeat.com/security/78-of-respondents-with-ai-agents-in-production-say-at-least-one-can-take-a-sensitive-action-without-human-approval",
+      "source": "VentureBeat AI"
+    },
+    {
+      "rank": 5,
+      "title_cs": "Kontroverze v Meta AI: Šéf výzkumu Alexandr Wang soukromě předpovídá společnost bez lidské práce",
+      "title_orig": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "category": "labs",
+      "summary_cs": [
+        "Uniklá nahrávka z uzavřeného setkání odhalila radikální názory nového šéfa AI v Meta Alexanda Wanga na budoucnost lidstva.",
+        "Wang před zakladateli startupů prohlásil, že AI systémy nepochybně překonají lidské schopnosti a změní strukturu práce.",
+        "Zveřejněné výroky jsou v přímém rozporu s veřejnou, vůči veřejnosti optimistickou rétorikou společnosti Meta."
+      ],
+      "why_matters": "Rozpor mezi veřejným PR a soukromými názory lídrů ukazují na reálné scénáře, s nimiž Big Tech počítá.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 6,
+      "title_cs": "Prognóza trhu pro rok 2027: Běžné využívání AI zlevní, trénink frontier modelů se naopak prodraží",
+      "title_orig": "AI will get cheaper to use, and pricier to build, in 2027",
+      "category": "business",
+      "summary_cs": [
+        "Investoři a zakladatelé očekávají v nadcházejícím období konsolidaci infrastruktury a pokles cen uživatelských AI služeb.",
+        "Vývoj a trénování nejmodernějších frontier modelů si však vyžádá rekordní kapitálové investice do čipů a energií.",
+        "Tento vývoj vytvoří obrovský tlak na marže předních laboratoří a povede ke změně investičních strategií ve vývoji."
+      ],
+      "why_matters": "Pro české firmy to znamená dostupnější AI nástroje, ale také závislost na hrstce kapitálově silných gigantů.",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 7,
+      "title_cs": "Zkažený příslub automatizace: Ignorovaný požadavek AI bota vedl k úspěšnému kybernetickému útoku",
+      "title_orig": "Oh My Pi maintainers missed me AI bot’s request to review a security fix. A researcher exploited the flaw 26 days later.",
+      "category": "open-source",
+      "summary_cs": [
+        "AI bot určený k revizi kódu správně identifikoval bezpečnostní zranitelnost v open-source projektu a požádal o lidské schválení.",
+        "Vývojáři upozornění v přehlceném systému přehlédli a neopravenou chybu o necelý měsíc později zneužil výzkumník.",
+        "Případ demonstruje limity spoléhání se na AI bez spolehlivě nastavených procesů lidského dohledu."
+      ],
+      "why_matters": "Ukazuje selhání konceptu human-in-the-loop, pokud vývojáři nestíhají reagovat na upozornění od AI nástrojů.",
+      "url": "https://venturebeat.com/security/oh-my-pi-maintainers-missed-their-ai-bots-request-to-review-a-security-fix-a-researcher-exploited-the-flaw-26-days-later",
+      "source": "VentureBeat AI"
+    },
+    {
+      "rank": 8,
+      "title_cs": "Lékaři jako předražené sekretářky: Tomáš Šebek investuje do AI automatizace zdravotnictví",
+      "title_orig": "Lékaři jsou extrémně dobře placené sekretářky. Tomáš Šebek investuje do AI, která doktory zbaví byrokracie",
+      "category": "wildcard",
+      "summary_cs": [
+        "Známý český chirurg Tomáš Šebek poukazuje na obrovské množství administrativy, která brzdí efektivitu českých doktorů.",
+        "V rozhovoru popisuje své investice do vývoje AI aplikací, které mají automatizovat zdravotnickou dokumentaci a rutinu.",
+        "Nasazení AI v tuzemských ordinacích má vrátit lékařům čas na samotnou péči o pacienty."
+      ],
+      "why_matters": "Praktický náhled na to, jak AI začíná transformovat tradiční a přetížený obor v českém prostředí.",
+      "url": "https://cc.cz/lekari-jsou-extremne-dobre-placene-sekretarky-proto-tomas-sebek-investuje-do-ai-ktera-ma-doktory-zbavit-byrokracie/",
+      "source": "CzechCrunch"
+    },
+    {
+      "rank": 9,
+      "title_cs": "Nvidia masivně investuje do budoucnosti: Přehled největších startupových sázek na AI a robotiku",
+      "title_orig": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "category": "business",
+      "summary_cs": [
+        "Přehled analyzuje investiční portfolio čipového giganta, který od roku 2023 podpořil více než sto AI startupů.",
+        "Nvidia strategicky směřuje své vysoké příjmy do výzkumných laboratoří, vývoje pokročilé robotiky a infrastruktury.",
+        "Budování vlastní ekologické sítě partnerů upevňuje pozici Nvidie jako hlavního hybatele celého trhu."
+      ],
+      "why_matters": "Struktura investic Nvidie jasně ukazuje, které technologické oblasti budou dominovat trhu v příštích letech.",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 10,
+      "title_cs": "Česká startupová scéna v roce 2026: Kdo díky AI uspěl a které projekty nepřežily",
+      "title_orig": "Startupový rok 2026 v Česku: Kde umělá inteligence pohřbívala poslední naděje, a koho nese k miliardám?",
+      "category": "business",
+      "summary_cs": [
+        "Bilance loňského roku v domácím startupovém ekosystému ukazuje dramatické rozdíly v dopadech AI transformace.",
+        "Zatímco tradiční projekty bez integrace AI přicházely o investory, adaptabilní firmy dosáhly rekordního růstu.",
+        "Analýza rovněž řeší, zda má Česko dostatečně konkurenceschopné prostředí pro udržení špičkových talentů."
+      ],
+      "why_matters": "Klíčový přehled o stavu a budoucnosti české inovační ekonomiky v éře nastupující AI.",
+      "url": "https://www.lupa.cz/clanky/startupovy-rok-2026-v-cesku-kde-umela-inteligence-pohrbivala-posledni-nadeje-a-koho-nese-k-miliardam/",
+      "source": "Lupa.cz"
+    },
+    {
+      "rank": 11,
+      "title_cs": "Hrozba kancelářského spamu: Kancelářský balík od Anthropicu budí obavy z generovaného balastu",
+      "title_orig": "Claude’s office suite is a logical step toward workplace slopification",
+      "category": "tools",
+      "summary_cs": [
+        "Nové kancelářské nástroje v rozhraní Claude umožňují snadné vytváření a sdílení dokumentů přímo z prostředí chatu.",
+        "Komentátoři však varují, že těsná integrace AI do tvorby dokumentů vede k masivní produkci bezobsahového textu.",
+        "Firmy tak mohou brzy čelit přetížení interní komunikace automaticky vygenerovanými zprávami a reporty."
+      ],
+      "why_matters": "Varování před poklesem kvality firemní dokumentace při nekritickém používání generativní AI v kancelářské práci.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 12,
+      "title_cs": "Sony čelí kritice: Trénování AI na osobních datech z PlayStation účtů probíhalo bez varování",
+      "title_orig": "PlayStation has been training AI on your personal data for months",
+      "category": "wildcard",
+      "summary_cs": [
+        "Hráči PlayStationu obdrželi oznámení o aktualizaci podmínek ochrany soukromí, které odhalilo trénování AI na jejich datech.",
+        "Ukázalo se, že Sony sbírala a využívala uživatelská data pro vývoj svých AI modelů již několik měsíců zpětně.",
+        "Postup společnosti vyvolal vlnu nevole kvůli netransparentnímu přístupu ke svolení uživatelů."
+      ],
+      "why_matters": "Další příklad toho, jak velké korporace zpětně legalizují sběr osobních dat pro trénování svých AI modelů.",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 13,
+      "title_cs": "Humanoidní roboti jako výnosnější byznys než auta: Vize šéfa automobilky XPeng",
+      "title_orig": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "category": "open-source",
+      "summary_cs": [
+        "Zakladatel čínské automobilky XPeng předpovídá dramatický posun ve struktuře příjmů své společnosti.",
+        "Do čtyř let očekává, že divize zaměřená na vývoj a výrobu humanoidních robotů překoná ziskovost výroby elektromobilů.",
+        "Tento trend potvrzuje masivní příklon asijských průmyslových gigantů k pokročilé robotice."
+      ],
+      "why_matters": "Ukazuje rychlost transformace tradičního autoprůmyslu smerem k univerzální AI robotice.",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "rank": 14,
+      "title_cs": "Konec ručního psaní kódu: Přechod k vyšší úrovni agentického vývoje software",
+      "title_orig": "Quoting Amos Wenger",
+      "category": "tools",
+      "summary_cs": [
+        "Zkušený vývojář Simon Willison komentuje posun v práci programátorů díky využití autonomních AI agentů.",
+        "Ruční psaní kódových řádků se stává minulostí ve prospěch zadávání architektury a dohledu nad výsledky.",
+        "Nový přístup přináší řádově vyšší produktivitu, ale vyžaduje zcela jiné myšlení a sadu dovedností."
+      ],
+      "why_matters": "Výstižný popis transformace profese vývojáře, ke které dochází v softwarovém průmyslu.",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "source": "Simon Willison's Weblog"
+    },
+    {
+      "rank": 15,
+      "title_cs": "Hlasové řízení fyzického světa: Propojení OpenAI Skydive a 3D tisku v praxi",
+      "title_orig": "Jarvis",
+      "category": "tools",
+      "summary_cs": [
+        "Ukázka přímého propojení hlasového AI rozhraní od OpenAI s softwarem pro 3D tiskárny Bambu Studio.",
+        "Uživatel popíše požadovaný objekt hlasem, AI jej vymodeluje a okamžitě odešle k fyzickému vytištění.",
+        "Propojení multimodalních modelů s hardwarem přibližuje sci-fi koncepty osobních asistencí k běžné realitě."
+      ],
+      "why_matters": "Názorná ukázka toho, jak hlasové AI modely zjednodušují ovládání složitých fyzických zařízení.",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "source": "Simon Willison's Weblog"
+    }
+  ]
+}
