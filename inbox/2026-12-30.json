@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:02:13.548459+00:00",
+  "generated_at": "2026-12-30T11:53:20.613409+00:00",
   "date": "2026-12-30",
   "article_count_unique": 81,
   "article_count_raw": 81,
@@ -13,8 +13,8 @@
     {
       "source_id": "verge_ai",
       "status": "ok",
-      "count": 9,
-      "raw_count": 9
+      "count": 10,
+      "raw_count": 10
     },
     {
       "source_id": "arstechnica",
@@ -25,20 +25,20 @@
     {
       "source_id": "mit_tech_review",
       "status": "ok",
-      "count": 4,
-      "raw_count": 4
+      "count": 5,
+      "raw_count": 5
     },
     {
       "source_id": "wired_ai",
       "status": "ok",
-      "count": 4,
-      "raw_count": 4
+      "count": 3,
+      "raw_count": 3
     },
     {
       "source_id": "venturebeat_ai",
       "status": "ok",
-      "count": 6,
-      "raw_count": 6
+      "count": 5,
+      "raw_count": 5
     },
     {
       "source_id": "openai_blog",
@@ -60,9 +60,9 @@
     },
     {
       "source_id": "microsoft_ai",
-      "status": "error",
-      "error": "RuntimeError: Feed parse error: <unknown>:8:18: undefined entity",
-      "count": 0
+      "status": "ok",
+      "count": 0,
+      "raw_count": 0
     },
     {
       "source_id": "huggingface_blog",
@@ -174,6 +174,102 @@
     }
   ],
   "articles": [
+    {
+      "id": "d7b8e310163ecfb3",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "published_at": "2026-12-30T11:00:48+00:00",
+      "author": "Jess Weatherbed",
+      "summary_raw": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, [&#8230;]",
+      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source_id": "verge_ai",
+      "source_name": "The Verge AI",
+      "category": "news"
+    },
+    {
+      "id": "4c7db5660347a3fc",
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "published_at": "2026-12-30T11:00:00+00:00",
+      "author": "Matt Burgess",
+      "summary_raw": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+      "hero_image": "https://media.wired.com/photos/6b1c0a34053783f18a68be40/master/pass/Security_AIAgentsAreDestroyingPrivacyInWholeNewWays-ezgif.com-video-to-gif-converter.gif",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "22d08b8e294fb0e4",
+      "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "url": "https://latent.space/p/ainews-gemini-4-breach/",
+      "published_at": "2026-12-30T10:40:07+00:00",
+      "author": "swyx .ai",
+      "summary_raw": "December 29, 2026 — CFP closes tomorrow!",
+      "hero_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/71ea648f-2f75-487a-9bdc-b39b2b5d21d7/image.png?t=1798626028",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "category": "commentary"
+    },
+    {
+      "id": "53f65c1f0e5af556",
+      "title": "Job titles of the future: Neural implant trainer",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "author": "Christina Szalinski",
+      "summary_raw": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no&#8230;",
+      "hero_image": null,
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "10c9168c8ad968d4",
+      "title": "Here are the climate highs and lows of 2026",
+      "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "author": "Casey Crownhart, James Temple",
+      "summary_raw": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable power smashed records around the world, and support for climate action is growing in&#8230;",
+      "hero_image": null,
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "022e17cc51d79aa3",
+      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "author": "MIT Technology Review",
+      "summary_raw": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne Iozzio for a first look at&#8230;",
+      "hero_image": "https://wp.technologyreview.com/wp-content/uploads/2024/01/Mat-Honan-1.png",
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "85c565c5f5114e8c",
+      "title": "Heureka sází na český eHUB. Jak se dnes mění affiliate marketing s nástupem umělé inteligence?",
+      "url": "https://cc.cz/heureka-sazi-na-cesky-ehub-jak-se-dnes-meni-affiliate-marketing-s-nastupem-umele-inteligence/",
+      "published_at": "2026-12-30T09:02:16+00:00",
+      "author": "Markéta Veselá",
+      "summary_raw": "Heureka svěřuje svůj affiliate českému eHUBu. Očekává vyšší výkon, nové partnery i úspory nákladů. Jak tento kanál mění sílící vliv AI na výběr zboží? Článek Heureka sází na český eHUB. Jak se dnes mění affiliate marketing s nástupem umělé inteligence? se nejdříve objevil na CzechCrunch .",
+      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/ehub-2-815x509.png",
+      "source_id": "czechcrunch",
+      "source_name": "CzechCrunch",
+      "category": "cz"
+    },
+    {
+      "id": "5c8231e49cc92412",
+      "title": "Akcie Xeroxu kvůli strachu z AI vyskočily až o 150 %. Češi ale většinu svých prodali se ztrátou předtím",
+      "url": "https://cc.cz/akcie-xeroxu-kvuli-strachu-z-ai-vyskocily-az-o-150-cesi-ale-vetsinu-svych-prodali-se-ztratou-predtim/",
+      "published_at": "2026-12-30T05:29:44+00:00",
+      "author": "Ondřej Holzman",
+      "summary_raw": "František Bostl a jeho fond Starteepo by nebyli v zisku, ani kdyby v listopadu neprodali. Cena akcií na burze navíc už zase klesá. Článek Akcie Xeroxu kvůli strachu z AI vyskočily až o 150 %. Češi ale většinu svých prodali se ztrátou předtím se nejdříve objevil na CzechCrunch .",
+      "hero_image": "https://cc.cz/wp-content/uploads/2026/08/bostl-815x509.jpg",
+      "source_id": "czechcrunch",
+      "source_name": "CzechCrunch",
+      "category": "cz"
+    },
     {
       "id": "d4ed155e0c7c713e",
       "title": "Jarvis",
@@ -444,7 +540,7 @@
       "url": "https://www.lupa.cz/aktuality/mirit-s-umelou-inteligenci-na-cile-po-svete-stoji-pakatel-rika-microsoft-vyzkumnici-objevili-konverzace-utocniku-s-ai/",
       "published_at": "2026-12-29T11:57:25+00:00",
       "author": "redakce@lupa.cz (Lupa.cz: Iva Brejlová)",
-      "summary_raw": "Zamíření na 25 finančních institucí po celém světě, 17 tisíc dotazů pro umělou inteligenci a využití téměř 1,6 milionu tokenů, tedy krátkých úseků textu &#8211; tak vypadal útok hackerů s AI, k němuž objevili podrobnosti experti Microsoftu. Celkové náklady za v&#353;e vý&#353;e zmíněné jsou odhadem 30 dolarů, uvádí studie firmy.",
+      "summary_raw": "Zamíření na 25 finančních institucí po celém světě, 17 tisíc dotazů pro umělou inteligenci a využití téměř 1,6 miliardy tokenů, tedy krátkých úseků textu &#8211; tak vypadal útok hackerů s AI, k němuž objevili podrobnosti experti Microsoftu. Celkové náklady za v&#353;e vý&#353;e zmíněné jsou odhadem 30 dolarů, uvádí studie firmy.",
       "hero_image": "https://i.iinfo.cz/images/66/kyberutok-hacker-kradez-internet-pocitac-utocnik-kyber.jpg",
       "source_id": "lupa_cz",
       "source_name": "Lupa.cz",
@@ -521,18 +617,6 @@
       "source_id": "latent_space",
       "source_name": "Latent Space",
       "category": "commentary"
-    },
-    {
-      "id": "545fcda40a4f6940",
-      "title": "Lékaři jsou extrémně dobře placené sekretářky. Tomáš Šebek investuje do AI, která doktory zbaví byrokracie",
-      "url": "https://cc.cz/lekari-jsou-extremne-dobre-placene-sekretarky-proto-tomas-sebek-investuje-do-ai-ktera-ma-doktory-zbavit-byrokracie/",
-      "published_at": "2026-12-29T05:50:33+00:00",
-      "author": "Luboš Kreč",
-      "summary_raw": "Chirurg Tomáš Šebek v podcastu Money Maker popsal, jak umělá inteligence mění práci lékařů a proč sám investuje do automatizace. Článek Lékaři jsou extrémně dobře placené sekretářky. Tomáš Šebek investuje do AI, která doktory zbaví byrokracie se nejdříve objevil na CzechCrunch .",
-      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/sebek-09-815x509.jpg",
-      "source_id": "czechcrunch",
-      "source_name": "CzechCrunch",
-      "category": "cz"
     },
     {
       "id": "5455c10a31603c01",
@@ -643,18 +727,6 @@
       "category": "news"
     },
     {
-      "id": "95e1b50dacd529f1",
-      "title": "Hru o zanedbané poliklinice mu pomáhala dělat AI. I tak v Praze získala cenu a hrálo ji už přes sto tisíc lidí",
-      "url": "https://cc.cz/hru-o-zanedbane-poliklinice-mu-pomahala-delat-ai-i-tak-v-praze-ziskala-cenu-a-hralo-ji-uz-pres-sto-tisic-lidi/",
-      "published_at": "2026-12-28T15:23:27+00:00",
-      "author": "Michaela Prešinská",
-      "summary_raw": "Lékaři mu prý píšou, že to u nich chodí úplně stejně. Pavel Šiškin vytvořil hru, která je vtipnou kritikou ruského zákona i lidské hlouposti. Článek Hru o zanedbané poliklinice mu pomáhala dělat AI. I tak v Praze získala cenu a hrálo ji už přes sto tisíc lidí se nejdříve objevil na CzechCrunch .",
-      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/poliklinika-815x509.jpg",
-      "source_id": "czechcrunch",
-      "source_name": "CzechCrunch",
-      "category": "cz"
-    },
-    {
       "id": "535ee1fea73e84cb",
       "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
@@ -763,54 +835,6 @@
       "category": "news"
     },
     {
-      "id": "7461c86108ebe967",
-      "title": "Math Drama Is Officially the Sexiest Drama",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
-      "published_at": "2026-12-28T11:00:00+00:00",
-      "author": "Paresh Dave, Isabella Ward",
-      "summary_raw": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
-      "hero_image": "https://media.wired.com/photos/6b230a3af4cec4f5c1498e0e/master/pass/Spicy%20math%20final.jpg",
-      "source_id": "wired_ai",
-      "source_name": "Wired AI",
-      "category": "news"
-    },
-    {
-      "id": "132e0c541d9f0100",
-      "title": "This invisible light could make indoor air safer",
-      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
-      "published_at": "2026-12-28T10:00:00+00:00",
-      "author": "Niba",
-      "summary_raw": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called&#8230;",
-      "hero_image": null,
-      "source_id": "mit_tech_review",
-      "source_name": "MIT Technology Review",
-      "category": "news"
-    },
-    {
-      "id": "141c754314c11485",
-      "title": "What’s next in space for 2027",
-      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-      "published_at": "2026-12-28T10:00:00+00:00",
-      "author": "Jenna Ahart",
-      "summary_raw": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only&#8230;",
-      "hero_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/NHQ20260830_admin_0002origNGRT-launch.jpg?w=840",
-      "source_id": "mit_tech_review",
-      "source_name": "MIT Technology Review",
-      "category": "news"
-    },
-    {
-      "id": "6d24d8a2a65e2645",
-      "title": "The Most Dangerous People on the Internet in 2026",
-      "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
-      "published_at": "2026-12-28T10:00:00+00:00",
-      "author": "WIRED Staff",
-      "summary_raw": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
-      "hero_image": "https://media.wired.com/photos/6b2983a50d537a7a1bfab817/master/pass/Security_The%20Most%20Dangerous%20People%20on%20the%20Internet%20in%202026_v1.jpg",
-      "source_id": "wired_ai",
-      "source_name": "Wired AI",
-      "category": "news"
-    },
-    {
       "id": "c79b7e0ae63b8552",
       "title": "Dedicated cryptanalysis safeguards for Gemini",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
@@ -878,30 +902,6 @@
       "author": "Richard MacManus",
       "summary_raw": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
       "hero_image": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/c82ab807-9f3b-4fc2-b768-ea09a82c36b3/openai-interactions-feature2.png?t=1798026180",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "category": "commentary"
-    },
-    {
-      "id": "db1ec6b88631f1ed",
-      "title": "Business-ready data is the missing link between AI investment and ROI",
-      "url": "https://venturebeat.com/data/business-ready-data-is-the-missing-link-between-ai-investment-and-roi",
-      "published_at": "2026-12-23T11:26:53+00:00",
-      "author": "Prasad Shyam, Capgemini",
-      "summary_raw": "Presented by Capgemini Read more",
-      "hero_image": "https://images.ctfassets.net/jdtwqhzvc2n1/5UDhzXvCAcMIRuyGl687us/c31f81f94bdf76db10451a213f010600/AdobeStock_39172397.jpeg?w=1200&q=80",
-      "source_id": "venturebeat_ai",
-      "source_name": "VentureBeat AI",
-      "category": "news"
-    },
-    {
-      "id": "f134d9065c5f4463",
-      "title": "[AINews] The $100M market for your company's data",
-      "url": "https://latent.space/p/ainews-openhands-micro1/",
-      "published_at": "2026-12-23T07:44:11+00:00",
-      "author": "swyx .ai",
-      "summary_raw": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
-      "hero_image": null,
       "source_id": "latent_space",
       "source_name": "Latent Space",
       "category": "commentary"
