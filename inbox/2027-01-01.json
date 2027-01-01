@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T05:02:40.396077+00:00",
+  "generated_at": "2027-01-01T12:48:18.174993+00:00",
   "date": "2027-01-01",
-  "article_count_unique": 65,
-  "article_count_raw": 65,
+  "article_count_unique": 59,
+  "article_count_raw": 59,
   "source_stats": [
     {
       "source_id": "techcrunch_ai",
@@ -13,8 +13,8 @@
     {
       "source_id": "verge_ai",
       "status": "ok",
-      "count": 5,
-      "raw_count": 5
+      "count": 3,
+      "raw_count": 3
     },
     {
       "source_id": "arstechnica",
@@ -25,14 +25,14 @@
     {
       "source_id": "mit_tech_review",
       "status": "ok",
-      "count": 4,
-      "raw_count": 4
+      "count": 2,
+      "raw_count": 2
     },
     {
       "source_id": "wired_ai",
       "status": "ok",
-      "count": 3,
-      "raw_count": 3
+      "count": 2,
+      "raw_count": 2
     },
     {
       "source_id": "venturebeat_ai",
@@ -103,8 +103,8 @@
     {
       "source_id": "simonw",
       "status": "ok",
-      "count": 4,
-      "raw_count": 4
+      "count": 3,
+      "raw_count": 3
     },
     {
       "source_id": "latent_space",
@@ -174,6 +174,30 @@
     }
   ],
   "articles": [
+    {
+      "id": "6b68a5f972b64ccf",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "published_at": "2027-01-01T12:00:59+00:00",
+      "author": "Jeremy Hsu",
+      "summary_raw": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "ae68bc2014f1aca7",
+      "title": "Until breathing feels good",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "published_at": "2027-01-01T10:00:00+00:00",
+      "author": "Rich Larson",
+      "summary_raw": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit. Cu’s lost track&#8230;",
+      "hero_image": null,
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
     {
       "id": "62df835c2fdca9e4",
       "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
@@ -475,66 +499,6 @@
       "category": "news"
     },
     {
-      "id": "830b9bfbb383ea6a",
-      "title": "Quoting Helen Toner",
-      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
-      "published_at": "2026-12-30T12:44:22+00:00",
-      "author": "",
-      "summary_raw": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. &mdash; Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms",
-      "hero_image": null,
-      "source_id": "simonw",
-      "source_name": "Simon Willison's Weblog",
-      "category": "commentary"
-    },
-    {
-      "id": "e91cfc343fc88dcf",
-      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
-      "published_at": "2026-12-30T12:00:04+00:00",
-      "author": "Jon Brodkin",
-      "summary_raw": "One court after another rejects claim that sports event contracts aren't gambling.",
-      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/kalshi-ad-1152x648-1783536871.jpg",
-      "source_id": "arstechnica",
-      "source_name": "Ars Technica",
-      "category": "news"
-    },
-    {
-      "id": "99617e7374518456",
-      "title": "The year AI hacked it all",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "published_at": "2026-12-30T12:00:00+00:00",
-      "author": "Hayden Field",
-      "summary_raw": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week [&#8230;]",
-      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source_id": "verge_ai",
-      "source_name": "The Verge AI",
-      "category": "news"
-    },
-    {
-      "id": "d7b8e310163ecfb3",
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "published_at": "2026-12-30T11:00:48+00:00",
-      "author": "Jess Weatherbed",
-      "summary_raw": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, [&#8230;]",
-      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source_id": "verge_ai",
-      "source_name": "The Verge AI",
-      "category": "news"
-    },
-    {
-      "id": "4c7db5660347a3fc",
-      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-      "published_at": "2026-12-30T11:00:00+00:00",
-      "author": "Matt Burgess",
-      "summary_raw": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
-      "hero_image": "https://media.wired.com/photos/6b1c0a34053783f18a68be40/master/pass/Security_AIAgentsAreDestroyingPrivacyInWholeNewWays-ezgif.com-video-to-gif-converter.gif",
-      "source_id": "wired_ai",
-      "source_name": "Wired AI",
-      "category": "news"
-    },
-    {
       "id": "22d08b8e294fb0e4",
       "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
       "url": "https://latent.space/p/ainews-gemini-4-breach/",
@@ -545,42 +509,6 @@
       "source_id": "latent_space",
       "source_name": "Latent Space",
       "category": "commentary"
-    },
-    {
-      "id": "53f65c1f0e5af556",
-      "title": "Job titles of the future: Neural implant trainer",
-      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
-      "published_at": "2026-12-30T10:00:00+00:00",
-      "author": "Christina Szalinski",
-      "summary_raw": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no&#8230;",
-      "hero_image": null,
-      "source_id": "mit_tech_review",
-      "source_name": "MIT Technology Review",
-      "category": "news"
-    },
-    {
-      "id": "10c9168c8ad968d4",
-      "title": "Here are the climate highs and lows of 2026",
-      "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
-      "published_at": "2026-12-30T10:00:00+00:00",
-      "author": "Casey Crownhart, James Temple",
-      "summary_raw": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable power smashed records around the world, and support for climate action is growing in&#8230;",
-      "hero_image": null,
-      "source_id": "mit_tech_review",
-      "source_name": "MIT Technology Review",
-      "category": "news"
-    },
-    {
-      "id": "022e17cc51d79aa3",
-      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
-      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
-      "published_at": "2026-12-30T10:00:00+00:00",
-      "author": "MIT Technology Review",
-      "summary_raw": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne Iozzio for a first look at&#8230;",
-      "hero_image": "https://wp.technologyreview.com/wp-content/uploads/2024/01/Mat-Honan-1.png",
-      "source_id": "mit_tech_review",
-      "source_name": "MIT Technology Review",
-      "category": "news"
     },
     {
       "id": "18b15d946be0f405",
