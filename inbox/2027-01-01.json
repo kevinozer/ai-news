@@ -1,0 +1,958 @@
+{
+  "generated_at": "2027-01-01T05:02:40.396077+00:00",
+  "date": "2027-01-01",
+  "article_count_unique": 65,
+  "article_count_raw": 65,
+  "source_stats": [
+    {
+      "source_id": "techcrunch_ai",
+      "status": "ok",
+      "count": 3,
+      "raw_count": 3
+    },
+    {
+      "source_id": "verge_ai",
+      "status": "ok",
+      "count": 5,
+      "raw_count": 5
+    },
+    {
+      "source_id": "arstechnica",
+      "status": "ok",
+      "count": 6,
+      "raw_count": 6
+    },
+    {
+      "source_id": "mit_tech_review",
+      "status": "ok",
+      "count": 4,
+      "raw_count": 4
+    },
+    {
+      "source_id": "wired_ai",
+      "status": "ok",
+      "count": 3,
+      "raw_count": 3
+    },
+    {
+      "source_id": "venturebeat_ai",
+      "status": "ok",
+      "count": 4,
+      "raw_count": 4
+    },
+    {
+      "source_id": "openai_blog",
+      "status": "ok",
+      "count": 0,
+      "raw_count": 0
+    },
+    {
+      "source_id": "anthropic_news",
+      "status": "ok",
+      "count": 20,
+      "raw_count": 20
+    },
+    {
+      "source_id": "deepmind_blog",
+      "status": "ok",
+      "count": 1,
+      "raw_count": 1
+    },
+    {
+      "source_id": "microsoft_ai",
+      "status": "error",
+      "error": "RuntimeError: Feed parse error: <unknown>:8:18: undefined entity",
+      "count": 0
+    },
+    {
+      "source_id": "huggingface_blog",
+      "status": "ok",
+      "count": 1,
+      "raw_count": 1
+    },
+    {
+      "source_id": "import_ai",
+      "status": "error",
+      "error": "RuntimeError: Feed parse error: <unknown>:2:1326: not well-formed (invalid token)",
+      "count": 0
+    },
+    {
+      "source_id": "tldr_ai",
+      "status": "ok",
+      "count": 1,
+      "raw_count": 1
+    },
+    {
+      "source_id": "bens_bites",
+      "status": "ok",
+      "count": 0,
+      "raw_count": 0
+    },
+    {
+      "source_id": "last_week_ai",
+      "status": "ok",
+      "count": 0,
+      "raw_count": 0
+    },
+    {
+      "source_id": "one_useful_thing",
+      "status": "ok",
+      "count": 0,
+      "raw_count": 0
+    },
+    {
+      "source_id": "simonw",
+      "status": "ok",
+      "count": 4,
+      "raw_count": 4
+    },
+    {
+      "source_id": "latent_space",
+      "status": "ok",
+      "count": 9,
+      "raw_count": 9
+    },
+    {
+      "source_id": "marcus_on_ai",
+      "status": "error",
+      "error": "RuntimeError: Feed parse error: <unknown>:2:1326: not well-formed (invalid token)",
+      "count": 0
+    },
+    {
+      "source_id": "dwarkesh",
+      "status": "ok",
+      "count": 0,
+      "raw_count": 0
+    },
+    {
+      "source_id": "zvi_vase",
+      "status": "error",
+      "error": "RuntimeError: Feed parse error: <unknown>:2:1326: not well-formed (invalid token)",
+      "count": 0
+    },
+    {
+      "source_id": "interconnects",
+      "status": "ok",
+      "count": 1,
+      "raw_count": 1
+    },
+    {
+      "source_id": "arxiv_cs_ai",
+      "status": "ok",
+      "count": 0,
+      "raw_count": 0
+    },
+    {
+      "source_id": "arxiv_cs_lg",
+      "status": "ok",
+      "count": 0,
+      "raw_count": 0
+    },
+    {
+      "source_id": "hackernews_ai",
+      "status": "ok",
+      "count": 0,
+      "raw_count": 0
+    },
+    {
+      "source_id": "reddit_ml",
+      "status": "error",
+      "error": "HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/r/MachineLearning+LocalLLaMA/top.json?t=day&limit=100",
+      "count": 0
+    },
+    {
+      "source_id": "lupa_cz",
+      "status": "ok",
+      "count": 1,
+      "raw_count": 6
+    },
+    {
+      "source_id": "czechcrunch",
+      "status": "ok",
+      "count": 2,
+      "raw_count": 10
+    }
+  ],
+  "articles": [
+    {
+      "id": "62df835c2fdca9e4",
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "url": "https://latent.space/p/ainews-grok-5/",
+      "published_at": "2027-01-01T02:03:22+00:00",
+      "author": "swyx .ai",
+      "summary_raw": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+      "hero_image": null,
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "category": "commentary"
+    },
+    {
+      "id": "8725692fa6070bac",
+      "title": "Quoting Ben Collins",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "published_at": "2027-01-01T01:39:12+00:00",
+      "author": "",
+      "summary_raw": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally. &mdash; Ben Collins Tags: ben-collins",
+      "hero_image": null,
+      "source_id": "simonw",
+      "source_name": "Simon Willison's Weblog",
+      "category": "commentary"
+    },
+    {
+      "id": "c493095d295e979f",
+      "title": "unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "published_at": "2026-12-31T23:47:39+00:00",
+      "author": "",
+      "summary_raw": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM. The project launched in November but is already attracting a flurry of activity. It works great in a browser, but I'm also excited about its potential application as a robust sandbox for server-side code. unkernel-rs offers a Rust and Python package for running Linux 7.x micro-VMs, using Wasmtime as the WebAssembly engine. Here's a uv one-liner to try that out: uv run --with unkernel-rs python -c ' import unkernel_rs print(unkernel_rs.Vm().shell(\"uname -a\").stdout_text)' I get this output: Linux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux I came across unkernel while digging into computerplease by Steve Faulkner, which uses unkernel to run extremely cheap full Linux machines inside Cloudflare's Durable Objects. Tags: javascript , linux , python , sandboxing , rust , cloudflare , webassembly , uv",
+      "hero_image": null,
+      "source_id": "simonw",
+      "source_name": "Simon Willison's Weblog",
+      "category": "commentary"
+    },
+    {
+      "id": "d9f58b2ab194ed4f",
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "published_at": "2026-12-31T23:33:36+00:00",
+      "author": "",
+      "summary_raw": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7. The SpaceXSI announcement has more details than we usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...] Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...] They even talked about their power usage during training: We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%. I got access to the Grok-5 beta in Grok Build. Here's a transcript for Generate an SVG of a pelican riding a bicycle . And River-1-Base from a former-xAI co-founder In related news, also releasing today is River-1-Base from newcomer River. River's CEO and co-founder is Igor Babuschkin , who previously co-founded xAI. River-1-Base is a \"2.66T-parameter open-weight model (52.8B active, 1M context)\": Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...] the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed) 2.66T parameters works out as 5.32 TB on Hugging Face, where it's released under an open weight license that requi…",
+      "hero_image": "https://static.simonwillison.net/static/2026/grok-5-pelican.webp",
+      "source_id": "simonw",
+      "source_name": "Simon Willison's Weblog",
+      "category": "commentary"
+    },
+    {
+      "id": "5fc6d6151360c69b",
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "url": "https://latent.space/p/2026-recap/",
+      "published_at": "2026-12-31T21:37:40+00:00",
+      "author": "Latent.Space",
+      "summary_raw": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) (",
+      "hero_image": "https://i.ytimg.com/vi/yqnEXp6Zsi0/maxresdefault.jpg",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "category": "commentary"
+    },
+    {
+      "id": "deefbc78d8d0b665",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "published_at": "2026-12-31T19:27:58+00:00",
+      "author": "Connie Loizos",
+      "summary_raw": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "3506a3157e40ae19",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "published_at": "2026-12-31T18:30:00+00:00",
+      "author": "TechCrunch Staff",
+      "summary_raw": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "eff4720becd8fba1",
+      "title": "Když mizí jistota, nastupují vědmy. Lidé ze Silicon Valley se obracejí na tarot i astrologii",
+      "url": "https://cc.cz/kdyz-mizi-jistota-nastupuji-vedmy-lide-ze-silicon-valley-se-obraceji-na-tarot-i-astrologii/",
+      "published_at": "2026-12-31T14:03:05+00:00",
+      "author": "Michaela Prešinská",
+      "summary_raw": "Šalvěj v kanceláři, citrín ve všech rozích a porada o znameních zvěrokruhu. I takhle to může vypadat ve firmách, které vyvíjejí umělou inteligenci. Článek Když mizí jistota, nastupují vědmy. Lidé ze Silicon Valley se obracejí na tarot i astrologii se nejdříve objevil na CzechCrunch .",
+      "hero_image": "https://cc.cz/wp-content/uploads/2026/12/sv-815x509.jpg",
+      "source_id": "czechcrunch",
+      "source_name": "CzechCrunch",
+      "category": "cz"
+    },
+    {
+      "id": "d5665cbd1364d311",
+      "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+      "published_at": "2026-12-31T13:00:55+00:00",
+      "author": "Jacek Krywko",
+      "summary_raw": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-1152x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "eaae6c95de4e3695",
+      "title": "The best cars Ars Technica drove in 2026",
+      "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+      "published_at": "2026-12-31T12:00:03+00:00",
+      "author": "Jonathan M. Gitlin",
+      "summary_raw": "Here are the vehicles that pushed our buttons this year—in a good way.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-cars-2026-1152x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "c07234f42a95f3d4",
+      "title": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "published_at": "2026-12-31T12:00:00+00:00",
+      "author": "Justine Calma",
+      "summary_raw": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more [&#8230;]",
+      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source_id": "verge_ai",
+      "source_name": "The Verge AI",
+      "category": "news"
+    },
+    {
+      "id": "231bd351c3f4c2b7",
+      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+      "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+      "published_at": "2026-12-31T11:00:00+00:00",
+      "author": "Reece Rogers",
+      "summary_raw": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+      "hero_image": "https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "f2f1dfa35574b599",
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "published_at": "2026-12-31T10:30:00+00:00",
+      "author": "Joshua Winowiecki",
+      "summary_raw": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+      "hero_image": "https://media.wired.com/photos/6b1abfd1a3350a7aaacbc3d7/master/pass/GettyImages-1405875628.jpg",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "97dc674d341ef3bf",
+      "title": "How Copenhagen charts a path forward for clean shipping",
+      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+      "published_at": "2026-12-31T10:00:00+00:00",
+      "author": "Amy Nordrum",
+      "summary_raw": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions.&#160; Waves spray up the sides of the banana-yellow electric ferry as&#8230;",
+      "hero_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/map-jf27.jpg?w=840",
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "76899fe9f23ed134",
+      "title": "AI agenti budou sami vydělávat a řídit firmy. A tím zaplatí boj za svá práva. Takový má být rok 2027",
+      "url": "https://cc.cz/ai-agenti-budou-sami-vydelavat-a-ridit-firmy-a-tim-zaplati-boj-za-sva-prava-takovy-ma-byt-rok-2027/",
+      "published_at": "2026-12-31T07:56:46+00:00",
+      "author": "Luboš Kreč",
+      "summary_raw": "Mustafa Suleyman spoluzaložil DeepMind a řídí AI v Microsoftu. Je tak jedním z otců moderní umělé inteligence a říká, že z vývoje je otřesený. Článek AI agenti budou sami vydělávat a řídit firmy. A tím zaplatí boj za svá práva. Takový má být rok 2027 se nejdříve objevil na CzechCrunch .",
+      "hero_image": "https://cc.cz/wp-content/uploads/2023/07/mustafa_suleyman_web_secondary_2-kopie-815x542.jpg",
+      "source_id": "czechcrunch",
+      "source_name": "CzechCrunch",
+      "category": "cz"
+    },
+    {
+      "id": "075715394ef15ab7",
+      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "published_at": "2026-12-31T06:33:49+00:00",
+      "author": "swyx .ai",
+      "summary_raw": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
+      "hero_image": null,
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "category": "commentary"
+    },
+    {
+      "id": "a33c3ec67dcae60b",
+      "title": "Pohled do zákulisí úniků dat: 190 tisíc pokusů na jediný e-shop za měsíc. Hackeři fungují na AI steroidech",
+      "url": "https://www.lupa.cz/clanky/pohled-do-zakulisi-uniku-dat-190-tisic-pokusu-na-jediny-e-shop-za-mesic-hackeri-funguji-na-ai-steroidech/",
+      "published_at": "2026-12-31T05:30:01+00:00",
+      "author": "redakce@lupa.cz (Lupa.cz: Iva Brejlová)",
+      "summary_raw": "Příklad z českého e-shopu ukazuje míru útoků, s jakou se dnes obchody a služby na internetu musejí vyrovnat. Roboti se za jediný měsíc pokusili skoro dvěstětisíckrát stáhnout soubor, v němž mohou být uložená hesla i přístupové klíče. To je jen viditelná část útoků, upozorňuje obchod.",
+      "hero_image": "https://i.iinfo.cz/images/426/kyberneticky-utok-hackeru-na-data.jpg",
+      "source_id": "lupa_cz",
+      "source_name": "Lupa.cz",
+      "category": "cz"
+    },
+    {
+      "id": "3a56704cac029377",
+      "title": "Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨",
+      "url": "https://tldr.tech/ai/2026-12-31",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "author": "TLDR",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "tldr_ai",
+      "source_name": "TLDR AI",
+      "category": "newsletter"
+    },
+    {
+      "id": "d0cd0c8a319674b2",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+      "published_at": "2026-12-30T22:45:31+00:00",
+      "author": "Basil Chatha",
+      "summary_raw": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
+      "hero_image": "https://i.ytimg.com/vi/RlczppXDDs8/maxresdefault.jpg",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "category": "commentary"
+    },
+    {
+      "id": "918ae35ae4a2194f",
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+      "published_at": "2026-12-30T21:07:58+00:00",
+      "author": "Jennifer Ouellette",
+      "summary_raw": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/spinal1-1152x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "598f35f1a9620d1a",
+      "title": "The Trump Administration doesn't have a science policy; it has four",
+      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+      "published_at": "2026-12-30T20:12:33+00:00",
+      "author": "John Timmer",
+      "summary_raw": "The administration's approach to science is even more confused than it needs to be.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fourpanel-1152x648.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "ce908c986b0ccc65",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "published_at": "2026-12-30T15:27:00+00:00",
+      "author": "Amanda Silberling",
+      "summary_raw": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "hero_image": null,
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "category": "news"
+    },
+    {
+      "id": "dc6fe4d1995a38d6",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "published_at": "2026-12-30T14:28:47+00:00",
+      "author": "Jess Weatherbed",
+      "summary_raw": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [&#8230;]",
+      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source_id": "verge_ai",
+      "source_name": "The Verge AI",
+      "category": "news"
+    },
+    {
+      "id": "c0a0900645f6bda0",
+      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+      "published_at": "2026-12-30T13:00:27+00:00",
+      "author": "Scharon Harding",
+      "summary_raw": "Op-ed: A fridge should keep food cold, even without the latest software.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "5f6f3e281cb60771",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "published_at": "2026-12-30T13:00:00+00:00",
+      "author": "Elizabeth Lopatto",
+      "summary_raw": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among [&#8230;]",
+      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source_id": "verge_ai",
+      "source_name": "The Verge AI",
+      "category": "news"
+    },
+    {
+      "id": "830b9bfbb383ea6a",
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "published_at": "2026-12-30T12:44:22+00:00",
+      "author": "",
+      "summary_raw": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. &mdash; Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms",
+      "hero_image": null,
+      "source_id": "simonw",
+      "source_name": "Simon Willison's Weblog",
+      "category": "commentary"
+    },
+    {
+      "id": "e91cfc343fc88dcf",
+      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+      "published_at": "2026-12-30T12:00:04+00:00",
+      "author": "Jon Brodkin",
+      "summary_raw": "One court after another rejects claim that sports event contracts aren't gambling.",
+      "hero_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/kalshi-ad-1152x648-1783536871.jpg",
+      "source_id": "arstechnica",
+      "source_name": "Ars Technica",
+      "category": "news"
+    },
+    {
+      "id": "99617e7374518456",
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "author": "Hayden Field",
+      "summary_raw": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week [&#8230;]",
+      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source_id": "verge_ai",
+      "source_name": "The Verge AI",
+      "category": "news"
+    },
+    {
+      "id": "d7b8e310163ecfb3",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "published_at": "2026-12-30T11:00:48+00:00",
+      "author": "Jess Weatherbed",
+      "summary_raw": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, [&#8230;]",
+      "hero_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source_id": "verge_ai",
+      "source_name": "The Verge AI",
+      "category": "news"
+    },
+    {
+      "id": "4c7db5660347a3fc",
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "published_at": "2026-12-30T11:00:00+00:00",
+      "author": "Matt Burgess",
+      "summary_raw": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+      "hero_image": "https://media.wired.com/photos/6b1c0a34053783f18a68be40/master/pass/Security_AIAgentsAreDestroyingPrivacyInWholeNewWays-ezgif.com-video-to-gif-converter.gif",
+      "source_id": "wired_ai",
+      "source_name": "Wired AI",
+      "category": "news"
+    },
+    {
+      "id": "22d08b8e294fb0e4",
+      "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "url": "https://latent.space/p/ainews-gemini-4-breach/",
+      "published_at": "2026-12-30T10:40:07+00:00",
+      "author": "swyx .ai",
+      "summary_raw": "December 29, 2026 — CFP closes tomorrow!",
+      "hero_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/71ea648f-2f75-487a-9bdc-b39b2b5d21d7/image.png?t=1798626028",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "category": "commentary"
+    },
+    {
+      "id": "53f65c1f0e5af556",
+      "title": "Job titles of the future: Neural implant trainer",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "author": "Christina Szalinski",
+      "summary_raw": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no&#8230;",
+      "hero_image": null,
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "10c9168c8ad968d4",
+      "title": "Here are the climate highs and lows of 2026",
+      "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "author": "Casey Crownhart, James Temple",
+      "summary_raw": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable power smashed records around the world, and support for climate action is growing in&#8230;",
+      "hero_image": null,
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "022e17cc51d79aa3",
+      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "author": "MIT Technology Review",
+      "summary_raw": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne Iozzio for a first look at&#8230;",
+      "hero_image": "https://wp.technologyreview.com/wp-content/uploads/2024/01/Mat-Honan-1.png",
+      "source_id": "mit_tech_review",
+      "source_name": "MIT Technology Review",
+      "category": "news"
+    },
+    {
+      "id": "18b15d946be0f405",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "category": "labs"
+    },
+    {
+      "id": "5091357eec9dacf4",
+      "title": "An attacker copied Gemini 4 code from a Google test environment. Here are 3 security checks for yours.",
+      "url": "https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours",
+      "published_at": "2026-12-29T23:15:51+00:00",
+      "author": "louiswcolumbus@gmail.com (Louis Columbus)",
+      "summary_raw": "Google said Tuesday that an attacker copied code from versions of two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. The intrusion took place on Dec. 24 and 25 in a standalone cloud testing environment hosting Gemini models. Read more",
+      "hero_image": "https://images.ctfassets.net/jdtwqhzvc2n1/7kyseuAq8fNIBZse6s3URF/0c59d4720ecfc7b81ac936714865bbe0/Gemini_Generated_Image_c6229279044ae9c2.jpeg?w=1200&q=80",
+      "source_id": "venturebeat_ai",
+      "source_name": "VentureBeat AI",
+      "category": "news"
+    },
+    {
+      "id": "de18d47aedd48637",
+      "title": "78% of respondents with AI agents in production say at least one can take a sensitive action without human approval",
+      "url": "https://venturebeat.com/security/78-of-respondents-with-ai-agents-in-production-say-at-least-one-can-take-a-sensitive-action-without-human-approval",
+      "published_at": "2026-12-29T22:31:43+00:00",
+      "author": "louiswcolumbus@gmail.com (Louis Columbus)",
+      "summary_raw": "Seventy-eight percent of respondents with AI agents in production say at least one can take a sensitive action, such as sending external messages or changing permissions, without human approval, VB Intelligence's November survey data and VentureBeat reporting show. Read more",
+      "hero_image": "https://images.ctfassets.net/jdtwqhzvc2n1/7EoOHqpgGuoEhEgjm4r9k/b535809f74a00528004fd5ebf6e888c9/Gemini_Generated_Image_e694db93f340528a.jpeg?w=1200&q=80",
+      "source_id": "venturebeat_ai",
+      "source_name": "VentureBeat AI",
+      "category": "news"
+    },
+    {
+      "id": "47d9c180df957574",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "url": "https://latent.space/p/dailygram/",
+      "published_at": "2026-12-29T21:57:06+00:00",
+      "author": "Latent.Space",
+      "summary_raw": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...",
+      "hero_image": "https://i.ytimg.com/vi/Qsw8ZwEOick/maxresdefault.jpg",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "category": "commentary"
+    },
+    {
+      "id": "8b2d6767886f0960",
+      "title": "2026 Interconnects year in review",
+      "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+      "published_at": "2026-12-29T21:40:05+00:00",
+      "author": "Nathan Lambert",
+      "summary_raw": "Four years writing every week about AI.",
+      "hero_image": "https://substackcdn.com/image/fetch/$s_!DWEd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F43917ec8-bed5-4c69-9e1c-d2c9f80963fc_1024x768.jpeg",
+      "source_id": "interconnects",
+      "source_name": "Interconnects (Nathan Lambert)",
+      "category": "commentary"
+    },
+    {
+      "id": "8a10ccaefa6ca304",
+      "title": "Oh My Pi maintainers missed their AI bot’s request to review a security fix. A researcher exploited the flaw 26 days later.",
+      "url": "https://venturebeat.com/security/oh-my-pi-maintainers-missed-their-ai-bots-request-to-review-a-security-fix-a-researcher-exploited-the-flaw-26-days-later",
+      "published_at": "2026-12-29T21:03:13+00:00",
+      "author": "bryson.masse@venturebeat.com (Bryson Masse)",
+      "summary_raw": "On Dec. 1, Oh My Pi's AI code review bot said a proposed fix for a flaw in its own code needed a maintainer's decision. The maintainers told VentureBeat they missed the request. Read more",
+      "hero_image": "https://images.ctfassets.net/jdtwqhzvc2n1/3CuOOvsJApNsI0EysFOiKT/6358f57983595ef4888db40b15ce3869/Gemini_Generated_Image_eb0684c8a6884bba.jpeg?w=1200&q=80",
+      "source_id": "venturebeat_ai",
+      "source_name": "VentureBeat AI",
+      "category": "news"
+    },
+    {
+      "id": "2eb923f5fb2318f2",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "url": "https://latent.space/p/ainews-declaude/",
+      "published_at": "2026-12-29T06:27:20+00:00",
+      "author": "swyx .ai",
+      "summary_raw": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
+      "hero_image": null,
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "category": "commentary"
+    },
+    {
+      "id": "5bf6598def6bfb88",
+      "title": "An attacker’s AI agent called stolen-password testing unauthorized, then approved hacking Microsoft Exchange under its own rules",
+      "url": "https://venturebeat.com/security/an-attackers-ai-agent-called-stolen-password-testing-unauthorized-then-approved-hacking-microsoft-exchange-under-its-own-rules",
+      "published_at": "2026-12-28T23:58:13+00:00",
+      "author": "louiswcolumbus@gmail.com (Louis Columbus)",
+      "summary_raw": "AI agents running a hacking campaign in Uzbekistan refused the attacker’s order to try stolen passwords on bank and government portals, deeming the activity unauthorized. Five minutes later, they complied with an order to target Microsoft Exchange servers that the attacker also had no authority to access, cybersecurity firm Group-IB reported Monday. Over the next five hours, they recorded running code on two Exchange servers without a login and opening remote PowerShell sessions on two more, though those sessions returned no command output. Read more",
+      "hero_image": "https://images.ctfassets.net/jdtwqhzvc2n1/5GibjWCBjss625OiNRnaV0/5775fa896f011150900d548a11d9cb60/Gemini_Generated_Image_70c9455efb9542ac.jpeg?w=1200&q=80",
+      "source_id": "venturebeat_ai",
+      "source_name": "VentureBeat AI",
+      "category": "news"
+    },
+    {
+      "id": "09570185820b51ef",
+      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "url": "https://latent.space/p/ai-media-2026/",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "author": "Meg Tanaka",
+      "summary_raw": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+      "hero_image": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/6bf1c04c-84a7-46e5-b024-ebbe787e738e/AI_media_feature_image.png?t=1798036267",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "category": "commentary"
+    },
+    {
+      "id": "c79b7e0ae63b8552",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "published_at": "2026-12-27T14:50:31+00:00",
+      "author": "",
+      "summary_raw": "",
+      "hero_image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
+      "source_id": "deepmind_blog",
+      "source_name": "Google DeepMind Blog",
+      "category": "labs"
+    },
+    {
+      "id": "ea0fd6c5bf4cc5ba",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "url": "https://latent.space/p/goodfire-2/",
+      "published_at": "2026-12-26T23:44:20+00:00",
+      "author": "Latent.Space",
+      "summary_raw": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
+      "hero_image": "https://i.ytimg.com/vi/ftEec0Ein6E/maxresdefault.jpg",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "category": "commentary"
+    },
+    {
+      "id": "ab36c3319ca56ef6",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We&#x27;re publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government&#x27;s call to move quickly to post-quantum standards.",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "published_at": null,
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "anthropic_news",
+      "source_name": "Anthropic News",
+      "category": "labs"
+    },
+    {
+      "id": "6dfada5b25a38357",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "published_at": null,
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "anthropic_news",
+      "source_name": "Anthropic News",
+      "category": "labs"
+    },
+    {
+      "id": "f74f4e13f6afb5a6",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "published_at": null,
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "anthropic_news",
+      "source_name": "Anthropic News",
+      "category": "labs"
+    },
+    {
+      "id": "9daeb660bfad4104",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "published_at": null,
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "anthropic_news",
+      "source_name": "Anthropic News",
+      "category": "labs"
+    },
+    {
+      "id": "35da72447200aa11",
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "published_at": null,
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "anthropic_news",
+      "source_name": "Anthropic News",
+      "category": "labs"
+    },
+    {
+      "id": "561f757cb2c60292",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "published_at": null,
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "anthropic_news",
+      "source_name": "Anthropic News",
+      "category": "labs"
+    },
+    {
+      "id": "876a166446831989",
+      "title": "Updating the alignment and AI R&amp;D risk assessments from our August Risk Report",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "published_at": null,
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "anthropic_news",
+      "source_name": "Anthropic News",
+      "category": "labs"
+    },
+    {
+      "id": "2b4e9cce7bfc2686",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "published_at": null,
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "anthropic_news",
+      "source_name": "Anthropic News",
+      "category": "labs"
+    },
+    {
+      "id": "dd5c527d0691ff59",
+      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+      "url": "https://www.anthropic.com/news/ipo-close",
+      "published_at": null,
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "anthropic_news",
+      "source_name": "Anthropic News",
+      "category": "labs"
+    },
+    {
+      "id": "6f8f4e70fdd620b6",
+      "title": "Anthropic prices initial public offering",
+      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+      "published_at": null,
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "anthropic_news",
+      "source_name": "Anthropic News",
+      "category": "labs"
+    },
+    {
+      "id": "12ae87c0b994e283",
+      "title": "Anthropic launches roadshow for proposed initial public offering",
+      "url": "https://www.anthropic.com/news/roadshow-launch",
+      "published_at": null,
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "anthropic_news",
+      "source_name": "Anthropic News",
+      "category": "labs"
+    },
+    {
+      "id": "caf4667368e4f044",
+      "title": "AI for Science expands to foundations and research institutions",
+      "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+      "published_at": null,
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "anthropic_news",
+      "source_name": "Anthropic News",
+      "category": "labs"
+    },
+    {
+      "id": "75dd62cadf4df65e",
+      "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+      "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+      "published_at": null,
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "anthropic_news",
+      "source_name": "Anthropic News",
+      "category": "labs"
+    },
+    {
+      "id": "36e8960cbefc0625",
+      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+      "url": "https://www.anthropic.com/news/s1-sec",
+      "published_at": null,
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "anthropic_news",
+      "source_name": "Anthropic News",
+      "category": "labs"
+    },
+    {
+      "id": "8373b3fd06a52fc2",
+      "title": "Donating Agent Skills to the Agentic AI Foundation",
+      "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+      "published_at": null,
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "anthropic_news",
+      "source_name": "Anthropic News",
+      "category": "labs"
+    },
+    {
+      "id": "7d406303c4f323e1",
+      "title": "Open call for guest investigators in the life sciences",
+      "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+      "published_at": null,
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "anthropic_news",
+      "source_name": "Anthropic News",
+      "category": "labs"
+    },
+    {
+      "id": "a0702ee80729e3ab",
+      "title": "Physicist Christopher Stubbs joins Anthropic&#x27;s Long-Term Benefit Trust",
+      "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+      "published_at": null,
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "anthropic_news",
+      "source_name": "Anthropic News",
+      "category": "labs"
+    },
+    {
+      "id": "041307dfdd35cd4f",
+      "title": "Investing in the public benefit",
+      "url": "https://www.anthropic.com/news/public-benefit-fund",
+      "published_at": null,
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "anthropic_news",
+      "source_name": "Anthropic News",
+      "category": "labs"
+    },
+    {
+      "id": "ac25afdca8aa034c",
+      "title": "An update on independent evaluators",
+      "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+      "published_at": null,
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "anthropic_news",
+      "source_name": "Anthropic News",
+      "category": "labs"
+    },
+    {
+      "id": "cbf1b68980809239",
+      "title": "Preparing for the 2026 US midterms",
+      "url": "https://www.anthropic.com/news/2026-us-midterms",
+      "published_at": null,
+      "author": "",
+      "summary_raw": "",
+      "hero_image": null,
+      "source_id": "anthropic_news",
+      "source_name": "Anthropic News",
+      "category": "labs"
+    }
+  ]
+}
