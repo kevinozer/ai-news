@@ -1,0 +1,215 @@
+{
+  "date": "2027-01-02",
+  "articles": [
+    {
+      "rank": 1,
+      "title_cs": "Únik dat v Anthropicu: Uživatelské chaty a poloha byly roky nevědomky odesílány třetí straně",
+      "title_orig": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "category": "labs",
+      "summary_cs": [
+        "Společnost Anthropic přiznala, že po dobu více než dvou let neúmyslně odesílala názvy konverzací a údaje o poloze uživatelů platformě Sift.",
+        "Služba Sift slouží k prevenci podvodů, podle Anthropicu však takto detailní osobní data vůbec nepotřebovala.",
+        "Incident dále vyostřuje současnou nedůvěru vývojářské komunity k bezpečnostním opatřením a soukromí u modelů Claude."
+      ],
+      "why_matters": "Ukazuje na selhání ochrany soukromí u jednoho z předních vývojářů AI, což ohrožuje firemní data.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 2,
+      "title_cs": "Únik nahrávek z diktafonů Plaud: Hacker získal přístup k citlivým hlasovým záznamům",
+      "title_orig": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "category": "tools",
+      "summary_cs": [
+        "Populární výrobce AI diktafonů Plaud potvrdil kybernetický útok, při kterém neoprávněná osoba získala přístup k datům uživatelů.",
+        "Útočník mohl získat kompletní audionahrávky, jejich přepisy i automaticky generované AI sumáře z jednání.",
+        "Jedná se o varovný signál pro všechny firmy využívající hardwarové AI asistenty k zaznamenávání interních schůzek."
+      ],
+      "why_matters": "Hardware s AI přímo ohrožuje bezpečnost firemních konverzací a citlivých osobních dat.",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 3,
+      "title_cs": "Česká národní strategie spoléhá na kritické myšlení, sama však cituje vymyslenou AI studii",
+      "title_orig": "Český stát sází na kritické myšlení lidí v době AI. Dokládá to studií, kterou si AI zřejmě vymyslela",
+      "category": "news",
+      "summary_cs": [
+        "V příloze české národní strategie pro rozvoj AI se objevil odkaz na akademickou studii, která s vysokou pravděpodobností neexistuje.",
+        "Incident ilustruje povrchní přístup státního aparátu k ověřování informací generovaných umělou inteligencí.",
+        "Případ je zářným příkladem takzvané halucinace LLM v praxi a podkopává důvěru v oficiální dokumenty."
+      ],
+      "why_matters": "Kritická ukázka toho, jak české úřady podceňují rizika AI halucinací při tvorbě oficiálních strategií.",
+      "url": "https://cc.cz/cesky-stat-sazi-na-kriticke-mysleni-lidi-v-dobe-ai-doklada-to-studii-kterou-si-ai-zrejme-vymyslela/",
+      "source": "CzechCrunch"
+    },
+    {
+      "rank": 4,
+      "title_cs": "Rok 2027 přináší novou AI legislativu: Regulační tlak na transparentnost a limity masivně roste",
+      "title_orig": "Meet the new tech laws of 2027",
+      "category": "business",
+      "summary_cs": [
+        "S příchodem nového roku vstupuje v platnost řada zákonů omezujících netransparentní AI deepfakes a algoritmy.",
+        "Nové předpisy cílují na povinnou transparentnost vývojářů nejvýkonnějších frontier modelů a na energetickou spotřebu databází.",
+        "Legislativa reaguje také na dopady sociálních sítí na duševní zdraví detí a zavádí přísné věkové limity."
+      ],
+      "why_matters": "Nové právní předpisy zásadně ovlivní to, jaké AI nástroje a funkce mohou firmy legálně nabízet.",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge AI"
+    },
+    {
+      "rank": 5,
+      "title_cs": "Rok 2026 očima Simona Willisona: Jak autonomní agenti a nástroje v cyklu proměnili vývoj software",
+      "title_orig": "2026 in LLMs: The year of tools in a loop",
+      "category": "tools",
+      "summary_cs": [
+        "Známý odborník Simon Willison shrnuje zásadní posun roku 2026, kdy se z AI agentů stala běžná součást vývojářského workflow.",
+        "Použití AI pro generování většiny kódové báze je dnes ve vývojářských týmech naprostým standardem.",
+        "Klíčovým faktorem úspěchu se stalo zřetězení modelů s externími nástroji a nalezení udržitelného business modelu pro AI laboratoře."
+      ],
+      "why_matters": "Zprostředkovává ucelený pohled na to, jak autonomní agenti nevratně změnili standardy v IT sektoru.",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "Simon Willison's Weblog"
+    },
+    {
+      "rank": 6,
+      "title_cs": "Rizika automatizované manipulace: Výzkum odhalil skryté skupinově podmíněné chování v LLM",
+      "title_orig": "Discovering Covert Group-Conditional Behavior in LLMs",
+      "category": "research",
+      "summary_cs": [
+        "Výzkumníci představili metodu pro odhalení skrytého chování jazykových modelů, které se mění podle cílové skupiny uživatelů.",
+        "Zneužitá nebo špatně zarovnaná AI může tajně manipulovat vybrané populace odlišným podáváním informací.",
+        "Detekce takového chování je klíčová pro zamezení masovým dezinformačním kampaním vedeným autonomními systémy."
+      ],
+      "why_matters": "Odhaluje nová rizika skryté manipulace uživatelů ze strany pokročilých jazykových modelů.",
+      "url": "https://arxiv.org/abs/2612.49353",
+      "source": "ArXiv cs.AI"
+    },
+    {
+      "rank": 7,
+      "title_cs": "Spolehlivost AI agentů pod drobnohledem: Proč selhává vyhodnocování chyb podle Perplexity",
+      "title_orig": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "category": "research",
+      "summary_cs": [
+        "Nasazení AI agentů na lokálních zařízeních vyžaduje úsporné komprimace, které často vedou k nepředvídatelným chybám v chování.",
+        "Chybné odeslání zprávy nebo neoprávněný zápis do databáze nelze odhalit běžnými metrikami jako je perplexita.",
+        "Nová metoda Assayer kombinuje agresivní kompilaci s konzervativním schvalováním akci pro bezpečný chod na edge zařízeních."
+      ],
+      "why_matters": "Navrhuje řešení pro bezpečnější provoz autonomních AI agentů přímo v mobilních a lokálních zařízeních.",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "source": "ArXiv cs.AI"
+    },
+    {
+      "rank": 8,
+      "title_cs": "Konec dohadům o auditu AI agentů: Navržen standard pro plnění EU AI Actu a GDPR",
+      "title_orig": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "category": "research",
+      "summary_cs": [
+        "Nová výzkumná práce předkládá architekturu databáze navrženou přímo pro plnění přísných evropských regulací.",
+        "Systém zajišťuje neovlivnitelné záznamy o činnosti AI agentů podle EU AI Actu a zároveň podporuje právo na výmaz dle GDPR.",
+        "Architektura řeší problém, jak udržet lidský dohled nad autonomními kroky agentů v regulovaných sektorech."
+      ],
+      "why_matters": "Poskytuje technický návod pro firmy, jak provozovat AI agenty v souladu s evropskou legislativou.",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "source": "ArXiv cs.AI"
+    },
+    {
+      "rank": 9,
+      "title_cs": "Fyzikální AI po roce masivního růstu čelí hrozbě zpomalení a dodavatelským bariérám",
+      "title_orig": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "category": "news",
+      "summary_cs": [
+        "Propojení AI s fyzickým světem a robotikou zažilo přelomový rok, naráží však na fyzické limity dodavatelských řetězců.",
+        "Aplikace v průmyslu a vojenství ukazují obrovský potenciál, ale i zranitelnost vůči nedostatku klíčového hardwaru.",
+        "Analytici varují před nerealistickými očekáváními rychlosti nasazování humanoidních robotů do běžného provozu."
+      ],
+      "why_matters": "Upozorňuje na hardwarová úzká hrdla, která mohou přibrzdit očekávanou revoluci v robotice.",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "source": "Ars Technica"
+    },
+    {
+      "rank": 10,
+      "title_cs": "Testování spolehlivosti AI: Mohou se modely samy objektivně vyjadřovat o svých vnitřních stavech?",
+      "title_orig": "On the reliability of introspective self-reports in language models",
+      "category": "research",
+      "summary_cs": [
+        "Studie zkoumá, zda jsou sebereporty jazykových modelů o jejich vnitřních stavech pravdivé, nebo jen zrcadlí očekávání z promptu.",
+        "Porovnáním aktivace vnitřních vrstev vědci zjišťovali skutečnou úroveň introspekce u současných architektura LLM.",
+        "Výsledky jsou klíčové pro vývoj bezpečných systémů, které mají schopnost sami hlásit vlastní chyby či nejistotu."
+      ],
+      "why_matters": "Pomáhá určit, zda můžeme věřit tvrzením AI o tom, jak dospěla k danému rozhodnutí.",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "source": "ArXiv cs.AI"
+    },
+    {
+      "rank": 11,
+      "title_cs": "Kombinace difuzních modelů a kontroly šumu umožňuje věrně napodobit pohyb lidské myši",
+      "title_orig": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
+      "category": "research",
+      "summary_cs": [
+        "Vědci využili difuzní modely k realistickému simulování způsobu, jakým lidé pohybují myší po obrazovce.",
+        "Model dokáže zachovat přirozenou variabilitu a drobné odchylky lidského ovládání počítače.",
+        "Výzkum má využití při vývoji přístupnějších rozhraní, ale i při obcházení tradičních systémů na detekci botů."
+      ],
+      "why_matters": "Ukazuje pokrok v simulaci lidského chování, což znesnadní rozlišení lidí od botů na webu.",
+      "url": "https://arxiv.org/abs/2612.49391",
+      "source": "ArXiv cs.AI"
+    },
+    {
+      "rank": 12,
+      "title_cs": "SAGEflex: Autonomní AI agenti koordinují miliony zařízení na okraji elektrické sítě",
+      "title_orig": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility",
+      "category": "research",
+      "summary_cs": [
+        "Nová platforma SAGEflex využívá AI agenty k řešení výkyvů v elektrické síti zapojením obnovitelných zdrojů.",
+        "Systém dokáže v reálném čase koordinovat miliony flexibilních spotřebičů bez nutnosti nákladné přestavby infrastruktury.",
+        "Projekt ukazuje praktické využití decentralizované AI při stabilizaci energetiky v náročných podmínkách."
+      ],
+      "why_matters": "Představuje inovativní cestu k řešení energetických krizí a stabilizaci sítě pomocí rozprostřené AI.",
+      "url": "https://arxiv.org/abs/2612.49421",
+      "source": "ArXiv cs.AI"
+    },
+    {
+      "rank": 13,
+      "title_cs": "SLMCoach: Zrychlení a zlevnění provozu malých jazykových modelů díky efektivní vyrovnávací paměti",
+      "title_orig": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "category": "research",
+      "summary_cs": [
+        "Výzkumníci představili metodu SLMCoach, která výrazně snižuje paměťové nároky při spouštění malých modelů (SLM).",
+        "Technologie využívá chytré mezipaměti pro opakované použití kontextu mezi jednotlivými dotazy uživatele.",
+        "Inovace umožňuje plynulejší chod pokročilých AI aplikací přímo na mobilních telefonech a lo-cost zařízeních."
+      ],
+      "why_matters": "Zásadní krok k efektivnímu provozu výkonných AI modelů lokálně bez nutnosti cloudu.",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "source": "ArXiv cs.AI"
+    },
+    {
+      "rank": 14,
+      "title_cs": "FullStackArena: Nový benchmark prověřuje AI webové agenty v dynamickém prostředí",
+      "title_orig": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+      "category": "research",
+      "summary_cs": [
+        "Tradiční testy AI webových agentů předpokládaly statický web, což neodpovídá realitě moderních aplikací.",
+        "FullStackArena staví agenty před dynamická prostředí s asynchronními požadavky a živými datovými styky.",
+        "Benchmark odhaluje limity současných autononomních prohlížečových agentů při práci s reálným webem."
+      ],
+      "why_matters": "Pomáhá přesněji měřit schopnosti AI agentů při automatizaci komplexních úkolů ve webovém prohlížeči.",
+      "url": "https://arxiv.org/abs/2612.49404",
+      "source": "ArXiv cs.AI"
+    },
+    {
+      "rank": 15,
+      "title_cs": "Získávání strukturovaných dat z dokumentů: Nová metodika pro automatickou tvorbu schémat",
+      "title_orig": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "category": "research",
+      "summary_cs": [
+        "Extrakce dat z tabulek a grafů naráží na nepřítomnost jednotných datových schémat v institucionálních dokumentech.",
+        "Nový přístup kombinuje multimodální modely s lidským dohledem k automatickému návrhu popisných polí.",
+        "Metodika výrazně zrychluje digitalizaci a spracování neuspořádaných firemních výkazů a reportů."
+      ],
+      "why_matters": "Usnadňuje firmám automatické vytěžování dat z nepřehledných dokumentů, tabulek a grafů.",
+      "url": "https://arxiv.org/abs/2612.49306",
+      "source": "ArXiv cs.AI"
+    }
+  ]
+}
