@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-02T05:02:03.326420+00:00",
+  "generated_at": "2027-01-02T11:29:46.568062+00:00",
   "date": "2027-01-02",
-  "article_count_unique": 79,
-  "article_count_raw": 79,
+  "article_count_unique": 76,
+  "article_count_raw": 76,
   "source_stats": [
     {
       "source_id": "techcrunch_ai",
@@ -25,14 +25,14 @@
     {
       "source_id": "mit_tech_review",
       "status": "ok",
-      "count": 2,
-      "raw_count": 2
+      "count": 1,
+      "raw_count": 1
     },
     {
       "source_id": "wired_ai",
       "status": "ok",
-      "count": 2,
-      "raw_count": 2
+      "count": 0,
+      "raw_count": 0
     },
     {
       "source_id": "venturebeat_ai",
@@ -103,8 +103,8 @@
     {
       "source_id": "simonw",
       "status": "ok",
-      "count": 4,
-      "raw_count": 4
+      "count": 5,
+      "raw_count": 5
     },
     {
       "source_id": "latent_space",
@@ -163,8 +163,8 @@
     {
       "source_id": "lupa_cz",
       "status": "ok",
-      "count": 1,
-      "raw_count": 4
+      "count": 0,
+      "raw_count": 5
     },
     {
       "source_id": "czechcrunch",
@@ -174,6 +174,30 @@
     }
   ],
   "articles": [
+    {
+      "id": "c0c1eeb379e7772d",
+      "title": "No more trivial problems",
+      "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "published_at": "2027-01-02T09:01:52+00:00",
+      "author": "",
+      "summary_raw": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: programming , coding-agents",
+      "hero_image": null,
+      "source_id": "simonw",
+      "source_name": "Simon Willison's Weblog",
+      "category": "commentary"
+    },
+    {
+      "id": "5fa1130c0be7cb77",
+      "title": "Nástup AI může být jako renesance. Tedy érou moru, války, ale také Mony Lisy, naznačuje Nadella",
+      "url": "https://cc.cz/nastup-ai-muze-byt-jako-renesance-tedy-erou-moru-valky-ale-take-mony-lisy-naznacuje-nadella/",
+      "published_at": "2027-01-02T08:12:42+00:00",
+      "author": "Luboš Kreč",
+      "summary_raw": "Rok 2027 naznačí, kam lidstvo umělá inteligence zavede. Podle šéfa Microsoftu jsou možné různé scénáře. Inspiroval se dobou renesance. Článek Nástup AI může být jako renesance. Tedy érou moru, války, ale také Mony Lisy, naznačuje Nadella se nejdříve objevil na CzechCrunch .",
+      "hero_image": "https://cc.cz/wp-content/uploads/2024/03/satyanadella-815x543.jpg",
+      "source_id": "czechcrunch",
+      "source_name": "CzechCrunch",
+      "category": "cz"
+    },
     {
       "id": "b22061520e677752",
       "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
@@ -655,54 +679,6 @@
       "category": "news"
     },
     {
-      "id": "231bd351c3f4c2b7",
-      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
-      "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
-      "published_at": "2026-12-31T11:00:00+00:00",
-      "author": "Reece Rogers",
-      "summary_raw": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
-      "hero_image": "https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg",
-      "source_id": "wired_ai",
-      "source_name": "Wired AI",
-      "category": "news"
-    },
-    {
-      "id": "f2f1dfa35574b599",
-      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
-      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
-      "published_at": "2026-12-31T10:30:00+00:00",
-      "author": "Joshua Winowiecki",
-      "summary_raw": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
-      "hero_image": "https://media.wired.com/photos/6b1abfd1a3350a7aaacbc3d7/master/pass/GettyImages-1405875628.jpg",
-      "source_id": "wired_ai",
-      "source_name": "Wired AI",
-      "category": "news"
-    },
-    {
-      "id": "97dc674d341ef3bf",
-      "title": "How Copenhagen charts a path forward for clean shipping",
-      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
-      "published_at": "2026-12-31T10:00:00+00:00",
-      "author": "Amy Nordrum",
-      "summary_raw": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions.&#160; Waves spray up the sides of the banana-yellow electric ferry as&#8230;",
-      "hero_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/map-jf27.jpg?w=840",
-      "source_id": "mit_tech_review",
-      "source_name": "MIT Technology Review",
-      "category": "news"
-    },
-    {
-      "id": "76899fe9f23ed134",
-      "title": "AI agenti budou sami vydělávat a řídit firmy. A tím zaplatí boj za svá práva. Takový má být rok 2027",
-      "url": "https://cc.cz/ai-agenti-budou-sami-vydelavat-a-ridit-firmy-a-tim-zaplati-boj-za-sva-prava-takovy-ma-byt-rok-2027/",
-      "published_at": "2026-12-31T07:56:46+00:00",
-      "author": "Luboš Kreč",
-      "summary_raw": "Mustafa Suleyman spoluzaložil DeepMind a řídí AI v Microsoftu. Je tak jedním z otců moderní umělé inteligence a říká, že z vývoje je otřesený. Článek AI agenti budou sami vydělávat a řídit firmy. A tím zaplatí boj za svá práva. Takový má být rok 2027 se nejdříve objevil na CzechCrunch .",
-      "hero_image": "https://cc.cz/wp-content/uploads/2023/07/mustafa_suleyman_web_secondary_2-kopie-815x542.jpg",
-      "source_id": "czechcrunch",
-      "source_name": "CzechCrunch",
-      "category": "cz"
-    },
-    {
       "id": "075715394ef15ab7",
       "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
       "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
@@ -713,18 +689,6 @@
       "source_id": "latent_space",
       "source_name": "Latent Space",
       "category": "commentary"
-    },
-    {
-      "id": "a33c3ec67dcae60b",
-      "title": "Pohled do zákulisí úniků dat: 190 tisíc pokusů na jediný e-shop za měsíc. Hackeři fungují na AI steroidech",
-      "url": "https://www.lupa.cz/clanky/pohled-do-zakulisi-uniku-dat-190-tisic-pokusu-na-jediny-e-shop-za-mesic-hackeri-funguji-na-ai-steroidech/",
-      "published_at": "2026-12-31T05:30:01+00:00",
-      "author": "redakce@lupa.cz (Lupa.cz: Iva Brejlová)",
-      "summary_raw": "Příklad z českého e-shopu ukazuje míru útoků, s jakou se dnes obchody a služby na internetu musejí vyrovnat. Roboti se za jediný měsíc pokusili skoro dvěstětisíckrát stáhnout soubor, v němž mohou být uložená hesla i přístupové klíče. To je jen viditelná část útoků, upozorňuje obchod.",
-      "hero_image": "https://i.iinfo.cz/images/426/kyberneticky-utok-hackeru-na-data.jpg",
-      "source_id": "lupa_cz",
-      "source_name": "Lupa.cz",
-      "category": "cz"
     },
     {
       "id": "18b15d946be0f405",
